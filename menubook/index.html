@@ -205,7 +205,7 @@ let menuKey=store.get('menu')||'smile';
 let flip=null,spread=false,pages=[];
 const RATIO=1600/2264;
 const $=id=>document.getElementById(id);
-const IMGV='20261102b'; /* 画像を差し替えたら値を変える（端末の古いキャッシュを無効化） */
+const IMGV='20261130b'; /* 画像を差し替えたら値を変える（端末の古いキャッシュを無効化） */
 const src=(name,big)=>`${name.includes('/')?name:WEEKS[weekIdx].id+'/'+name}${big?'':'_s'}.webp?v=${IMGV}`;
 let flyerIdx=0;   // 特販など、1つのメニューに複数チラシがあるときの選択
 const curMenu=()=>WEEKS[weekIdx].menus[menuKey];

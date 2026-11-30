@@ -7,5419 +7,6 @@ const COURSES = {
   "global_note": "※ご飯の栄養量は含まれません ※使用の魚はすべて「骨取り魚」となりますが、小骨が取りきれていない場合がございますので、ご注意ください。 ",
   "seasonal_note": null,
   "days": {
-   "2026-11-23": {
-    "short_label": "11/23（月）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "白はんぺんとブロッコリーの炒めもの",
-        "method": "①人参は半月又いちょう切り、白はんぺんは解凍して短冊切りにする。\n②フライパンに油を熱し、人参を炒め、凍ったままのブロッコリー、白はんぺんを加えて更に炒め、塩、こしょうで調味する。",
-        "ingredients": [
-         {
-          "name": "白はんぺん（冷凍）",
-          "qty1_raw": "1/3枚",
-          "qty3_raw": "1枚",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "枚",
-           "approx": false,
-           "raw": "1/3枚"
-          }
-         },
-         {
-          "name": "ブロッコリー（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "納豆",
-        "method": "①流水解凍し、しょうゆをかける。",
-        "ingredients": [
-         {
-          "name": "極小粒納豆（冷凍）",
-          "qty1_raw": "1ﾊﾟｯｸ",
-          "qty3_raw": "3ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（わかめ・玉葱）",
-        "method": "①玉葱は薄切りにする。\n②鍋にだし汁、①を入れて煮立て、わかめを加えて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "乾燥カットわかめ",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "5ｇ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 145.00kcal　蛋白質 8.60g　脂質 7.50g　炭水化物 13.10g　食塩相当量 2.00g",
-      "photo": "photos/1c1cd075f7ef.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "肉じゃが",
-        "method": "①じゃが芋、人参は共に一口大に切り、じゃが芋は水にさらす。玉葱はくし形切りにする。\n②鍋に油を熱して豚肉、①を炒め、だし汁、調味料を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "豚コマ",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "じゃが芋",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "60ｍｌ",
-          "qty3_raw": "180ｍｌ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "60ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "8ｇ",
-          "qty3_raw": "大1 1/3",
-          "qty1_parsed": {
-           "value": 8.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "8ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "9ｇ",
-          "qty3_raw": "大1 1/2",
-          "qty1_parsed": {
-           "value": 9.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "9ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "キャベツのツナあえ",
-        "method": "①ツナフレーク油漬は油をきっておく。\n②凍ったままのキャベツはゆでて水気を絞る。\n③調味料を合わせ、①、②をあえる。",
-        "ingredients": [
-         {
-          "name": "ツナフレーク油漬（70g）",
-          "qty1_raw": "1/3コ",
-          "qty3_raw": "1コ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1/3コ"
-          }
-         },
-         {
-          "name": "キャベツ乱切り（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "　マヨネーズ",
-          "qty1_raw": "5.3ｇ",
-          "qty3_raw": "大1 1/3",
-          "qty1_parsed": {
-           "value": 5.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "「ゆかり（R）」ご飯",
-        "method": "①温かいご飯に、「ゆかり（R）」（お好みで加減）を混ぜ合わせる。",
-        "ingredients": [
-         {
-          "name": "三島の「ゆかり（Ｒ）」",
-          "qty1_raw": "1/3袋",
-          "qty3_raw": "1袋",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1/3袋"
-          }
-         },
-         {
-          "name": "　ご飯",
-          "qty1_raw": "約150ｇ",
-          "qty3_raw": "約450ｇ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｇ",
-           "approx": true,
-           "raw": "約150ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（焼麩・ほうれん草）",
-        "method": "①鍋にだし汁を入れて煮立て、焼麩、凍ったままのほうれん草を加えて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "焼麩",
-          "qty1_raw": "2コ",
-          "qty3_raw": "6コ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2コ"
-          }
-         },
-         {
-          "name": "ほうれん草（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 347.00kcal　蛋白質 16.70g　脂質 19.90g　炭水化物 30.60g　食塩相当量 3.30g",
-      "photo": "photos/b32ff7bd607f.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "ハンバーグ",
-        "method": "①凍ったままの小松菜はゆでて水に取り、水気を絞る。\n②フライパンに油を熱して凍ったままのハンバーグを入れて焼き、裏返して蓋をして蒸し焼く。\n③ケチャップ、ソースは合わせておく。\n④②を器に盛り、①を添え、③の合わせた調味料をかける。",
-        "ingredients": [
-         {
-          "name": "やわらか焼きハンバーグ（冷凍）",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "小松菜（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　トマトケチャップ",
-          "qty1_raw": "12ｇ",
-          "qty3_raw": "大2",
-          "qty1_parsed": {
-           "value": 12.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "12ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　ソース",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "れんこんのかき玉煮",
-        "method": "①鍋にだし汁、調味料を入れて煮立て、凍ったままのれんこんを加えて煮、火が通ったら溶き卵を流し入れて加熱する。",
-        "ingredients": [
-         {
-          "name": "卵",
-          "qty1_raw": "1/3コ",
-          "qty3_raw": "1コ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1/3コ"
-          }
-         },
-         {
-          "name": "れんこん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "60ｍｌ",
-          "qty3_raw": "180ｍｌ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "60ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "卵"
-        ]
-       },
-       {
-        "name": "里芋のドレッシングあえ",
-        "method": "①人参は半月又いちょう切りにしてゆで（途中、凍ったままの里芋を加える）、水気をきる。\n②お好みのドレッシングで①をあえる。",
-        "ingredients": [
-         {
-          "name": "里芋（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　お好みのドレッシング",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "スープ（シェルマカロニ・パセリ）",
-        "method": "①鍋に水、コンソメ、酒を入れて煮立て、シェルマカロニを加えて約10分煮、塩、こしょうで味を調え、パセリを散らす。",
-        "ingredients": [
-         {
-          "name": "シェルマカロニ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "20ｇ",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          }
-         },
-         {
-          "name": "乾燥パセリ",
-          "qty1_raw": "1/3袋",
-          "qty3_raw": "1袋",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1/3袋"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　コンソメ",
-          "qty1_raw": "1.1ｇ",
-          "qty3_raw": "2/3コ",
-          "qty1_parsed": {
-           "value": 1.1,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 369.00kcal　蛋白質 15.40g　脂質 18.60g　炭水化物 33.20g　食塩相当量 3.50g",
-      "photo": "photos/525622b70447.jpg"
-     }
-    },
-    "day_total": "エネルギー 861kcal\n蛋白質 40.7g\n脂質 46.0g\n炭水化物 76.9g\n食塩相当量 8.8g"
-   },
-   "2026-11-24": {
-    "short_label": "11/24（火）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "鶏肉ともやしの煮もの",
-        "method": "①もやしは食べやすく切り、人参は半月又いちょう切りにする。\n②鍋にだし汁、調味料、人参を入れて煮立て、鶏肉、もやしを加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "若鶏コマ",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "もやし（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 1.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "カリフラワーの二色サラダ",
-        "method": "①凍ったままのカリフラワー、コーンは共にゆで、水気をきる。\n②調味料を合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "カリフラワー（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "カーネルコーン（冷凍）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　マヨネーズ",
-          "qty1_raw": "5.3ｇ",
-          "qty3_raw": "大1 1/3",
-          "qty1_parsed": {
-           "value": 5.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（焼麩・太葱）",
-        "method": "①太葱は小口切りにする。\n②鍋にだし汁を入れて煮立て、焼麩を加えて煮、みそを溶かし入れ、①を散らす。",
-        "ingredients": [
-         {
-          "name": "焼麩",
-          "qty1_raw": "2コ",
-          "qty3_raw": "6コ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2コ"
-          }
-         },
-         {
-          "name": "太葱（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 128.00kcal　蛋白質 8.80g　脂質 5.90g　炭水化物 12.10g　食塩相当量 2.00g",
-      "photo": "photos/e35397f6e1ac.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "【和食の日】刻みうなぎの蒲焼丼",
-        "method": "①鰻は凍ったまま袋ごと沸騰したお湯に入れて加熱する（約5分）。\n②温かいご飯に①をのせる。\n\n※うなぎは小骨に注意してお召し上がりください。",
-        "ingredients": [
-         {
-          "name": "鰻蒲焼刻み（40ｇ）（冷凍）",
-          "qty1_raw": "1ﾊﾟｯｸ",
-          "qty3_raw": "3ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1ﾊﾟｯｸ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "油揚げと大根の煮もの",
-        "method": "①大根、人参は共に一口大に切り、油揚げは短冊切りにする。\n②鍋に油を熱して①を炒め、だし汁、調味料を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "油揚げ",
-          "qty1_raw": "1/3枚",
-          "qty3_raw": "1枚",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "枚",
-           "approx": false,
-           "raw": "1/3枚"
-          }
-         },
-         {
-          "name": "大根（冷蔵）",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "60ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.5ｇ",
-          "qty3_raw": "小 1/4",
-          "qty1_parsed": {
-           "value": 0.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "いんげんのあえもの",
-        "method": "①玉葱は薄切りにしてゆで（途中、凍ったままのいんげんを加える）、水気をきる。\n②味付けポン酢で、①をあえる。",
-        "ingredients": [
-         {
-          "name": "いんげん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　味付けポン酢",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "すまし汁（白菜・細葱）",
-        "method": "①細葱は小口切りにし、白菜は食べやすく切る。\n②鍋にだし汁、調味料を煮立て、白菜を加えて煮、細葱を散らす。",
-        "ingredients": [
-         {
-          "name": "白菜（冷蔵）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "細葱（冷蔵）",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 225.00kcal　蛋白質 13.20g　脂質 14.80g　炭水化物 11.60g　食塩相当量 2.30g",
-      "photo": "photos/9c2e126e3211.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "温野菜豚しゃぶ～生姜ドレッシング～",
-        "method": "①生姜（お好みで加減）はすりおろし、さとう、酢、しょうゆ、ごま油、黒こしょうと合わせておく。\n②キャベツは食べやすく切り、人参は短冊切りにし、共にゆでて水気を絞る。\n③豚肉は食べやすく切り、酒を加えた熱湯でゆでて冷ます。\n④②、③を盛り、①をかける。",
-        "ingredients": [
-         {
-          "name": "豚モモ薄切り肉しゃぶしゃぶ用",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "キャベツ（冷蔵）",
-          "qty1_raw": "70ｇ",
-          "qty3_raw": "210ｇ",
-          "qty1_parsed": {
-           "value": 70.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "70ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "生姜",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "10ｇ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          }
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酢",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　ごま油",
-          "qty1_raw": "8ｇ",
-          "qty3_raw": "大2",
-          "qty1_parsed": {
-           "value": 8.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "8ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　粗びき黒こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "ちくわとかぼちゃの炒めもの",
-        "method": "①かぼちゃは薄切り、ちくわは縦半分に切って斜め切りにする。\n②フライパンに油を熱して①を炒め、調味料で調味する。",
-        "ingredients": [
-         {
-          "name": "ちくわ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "かぼちゃ（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "3.3ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 3.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "オクラのだしじょうゆあえ",
-        "method": "①玉葱は薄切りにしてゆで（途中、凍ったままのオクラを加える）、水気をきる。\n②だし汁、しょうゆを合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "オクラ刻み（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "3.3ｍｌ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 3.3,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "3.3ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（なす・わかめ）",
-        "method": "①なすは半月切りにし、水にさらす。\n②鍋にだし汁を入れて煮立て、①、わかめを加えて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "なす",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "乾燥カットわかめ",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "5ｇ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 307.00kcal　蛋白質 16.10g　脂質 17.80g　炭水化物 24.20g　食塩相当量 2.80g",
-      "photo": "photos/01edde561d0d.jpg"
-     }
-    },
-    "day_total": "エネルギー 660kcal\n蛋白質 38.1g\n脂質 38.5g\n炭水化物 47.9g\n食塩相当量 7.1g"
-   },
-   "2026-11-25": {
-    "short_label": "11/25（水）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "れんこんの炒めもの",
-        "method": "①人参は半月又いちょう切りにする。\n②フライパンに油を熱して①、豚肉、凍ったままのれんこんを加えて炒め、調味料で調味する。",
-        "ingredients": [
-         {
-          "name": "豚コマ",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "れんこん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "刻み昆布の煮もの",
-        "method": "①刻み昆布は水につけて戻し、食べやすく切る。玉葱は薄切りにする。\n②鍋にだし汁、調味料、玉葱を入れて煮立て、刻み昆布を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "刻み昆布",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "15ｇ",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "40ｍｌ",
-          "qty3_raw": "120ｍｌ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "40ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（大根・細葱）",
-        "method": "①細葱は小口切り、大根はいちょう切りにする。\n②鍋にだし汁、大根を入れて煮、みそを溶かし入れ、細葱を散らす。",
-        "ingredients": [
-         {
-          "name": "大根（冷蔵）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "細葱（冷蔵）",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 145.00kcal　蛋白質 6.60g　脂質 7.30g　炭水化物 15.00g　食塩相当量 2.10g",
-      "photo": "photos/f91e477a9bd8.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "鶏肉の黒酢ソース炒め",
-        "method": "①鶏肉は解凍する。\n②玉葱は薄切りにする。\n③フライパンに油を熱して①、②を炒め、凍ったままのピーマンスライスを加えて更に炒める。",
-        "ingredients": [
-         {
-          "name": "鶏肉の黒酢ソース炒め（冷凍）",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "２色ピーマンスライス（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "ブロッコリーの煮もの",
-        "method": "①五目揚げは短冊切りにする。\n②鍋にだし汁、調味料を入れて煮立て、①、凍ったままのブロッコリーを加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "五目揚げ",
-          "qty1_raw": "1/3枚",
-          "qty3_raw": "1枚",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "枚",
-           "approx": false,
-           "raw": "1/3枚"
-          }
-         },
-         {
-          "name": "ブロッコリー（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "レタスサラダ",
-        "method": "①レタス、貝割大根は共に食べやすく切り、貝割大根は塩もみして水気を絞る。\n②お好みのドレッシングで、①をあえる。",
-        "ingredients": [
-         {
-          "name": "レタス又葉野菜（冷蔵）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "貝割大根（冷蔵）",
-          "qty1_raw": "1/12ﾊﾟｯｸ",
-          "qty3_raw": "1/4ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 0.08333333333333333,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1/12ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "　お好みのドレッシング",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "鶏がらスープ（卵・太葱）",
-        "method": "①太葱は小口切りにする。\n②鍋に水、鶏がらスープの素を入れて煮立て、こしょうで味を調え、溶き卵を流し入れて加熱し、太葱を散らす。",
-        "ingredients": [
-         {
-          "name": "卵",
-          "qty1_raw": "1/3コ",
-          "qty3_raw": "1コ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1/3コ"
-          }
-         },
-         {
-          "name": "太葱（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　鶏がらスープの素",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "卵"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 239.00kcal　蛋白質 17.90g　脂質 9.30g　炭水化物 22.20g　食塩相当量 3.00g",
-      "photo": "photos/6de3a18c4303.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "揚げ豆腐の野菜あんかけ",
-        "method": "①玉葱は薄切りにする。\n②鍋に水、鶏がらスープの素、酒、しょうゆ、①を入れて煮立て、凍ったままのチンゲン菜を加えて煮、倍量の水で溶いた片栗粉でとろみをつける。\n③揚げ豆腐は凍ったまま約170～180℃の揚げ油で3分半～4分揚げて、食べやすく切って器に盛り、②をかける。\n\n\n◎水溶き片栗粉はとろみの様子をみながら調節してください。",
-        "ingredients": [
-         {
-          "name": "揚げ豆腐（野菜入）（冷凍）",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         },
-         {
-          "name": "　揚げ油",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         },
-         {
-          "name": "チンゲン菜（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　鶏がらスープの素",
-          "qty1_raw": "0.8ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 0.8,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.8ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "0.6ｇ",
-          "qty3_raw": "小 1/3",
-          "qty1_parsed": {
-           "value": 0.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　片栗粉",
-          "qty1_raw": "1.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 1.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.5ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "カリカリベーコンとさつま芋のサラダ",
-        "method": "①さつま芋は半月又いちょう切りにして水にさらしてゆで、水気をきる。\n②ベーコンは短冊切りにし、フライパンで炒める。\n③調味料で①、②をあえる。",
-        "ingredients": [
-         {
-          "name": "ベーコン",
-          "qty1_raw": "2/3枚",
-          "qty3_raw": "2枚",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "枚",
-           "approx": false,
-           "raw": "2/3枚"
-          }
-         },
-         {
-          "name": "さつま芋",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "　マヨネーズ",
-          "qty1_raw": "5.3ｇ",
-          "qty3_raw": "大1 1/3",
-          "qty1_parsed": {
-           "value": 5.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "乳成分 卵"
-        ]
-       },
-       {
-        "name": "白菜の煮もの",
-        "method": "①白菜は食べやすく切り、人参（みそ汁にも使用）は半月又いちょう切りにする。\n②鍋にだし汁、調味料、人参を入れて煮立て、白菜を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "白菜（冷蔵）",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "60ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（焼麩・人参）",
-        "method": "①人参（煮ものにも使用）はいちょう切りにする。\n②鍋にだし汁、①を入れて煮立て、焼麩を加えて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "焼麩",
-          "qty1_raw": "2コ",
-          "qty3_raw": "6コ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2コ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 425.00kcal　蛋白質 9.20g　脂質 29.20g　炭水化物 34.30g　食塩相当量 3.30g",
-      "photo": "photos/8ef07cdaaf30.jpg"
-     }
-    },
-    "day_total": "エネルギー 809kcal\n蛋白質 33.7g\n脂質 45.8g\n炭水化物 71.5g\n食塩相当量 8.4g"
-   },
-   "2026-11-26": {
-    "short_label": "11/26（木）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "スクランブルエッグ",
-        "method": "①玉葱は薄切りにする。\n②卵を溶きほぐし、塩、こしょうする。\n③フライパンに油を熱して、①、枝豆を炒め、火が通ったら②の溶き卵を加え、ふんわりと炒め合わせる。",
-        "ingredients": [
-         {
-          "name": "卵",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "むき枝豆（冷凍）",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "20ｇ",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "卵"
-        ]
-       },
-       {
-        "name": "じゃが芋のケチャップ煮",
-        "method": "①じゃが芋、人参は共に一口大に切り、じゃが芋は水にさらす。\n②鍋に水、コンソメ、ケチャップ、①を入れて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "じゃが芋",
-          "qty1_raw": "2/3コ",
-          "qty3_raw": "2コ",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2/3コ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　コンソメ",
-          "qty1_raw": "0.8ｇ",
-          "qty3_raw": "1/2コ",
-          "qty1_parsed": {
-           "value": 0.8,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.8ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　トマトケチャップ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "スープ（えのき茸・パセリ）",
-        "method": "①えのき茸は食べやすく切る。\n②鍋に水、コンソメ、酒を入れて煮立て、①を加えて煮、塩、こしょうで味を調え、パセリを振る。",
-        "ingredients": [
-         {
-          "name": "えのき茸（冷蔵）",
-          "qty1_raw": "16.66ｇ",
-          "qty3_raw": "50ｇ",
-          "qty1_parsed": {
-           "value": 16.66,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "16.66ｇ"
-          }
-         },
-         {
-          "name": "乾燥パセリ",
-          "qty1_raw": "1/3袋",
-          "qty3_raw": "1袋",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1/3袋"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　コンソメ",
-          "qty1_raw": "1.1ｇ",
-          "qty3_raw": "2/3コ",
-          "qty1_parsed": {
-           "value": 1.1,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 183.00kcal　蛋白質 9.20g　脂質 9.90g　炭水化物 17.90g　食塩相当量 1.90g",
-      "photo": "photos/a72828ed9d11.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "豚肉のにんにく焼き",
-        "method": "①グリーンリーフは食べやすく切る。\n②にんにく（お好みで加減）はみじん切りにする。\n③豚肉は食べやすく切り、酒、しょうゆ、みりんを合わせた中につけておく。\n④フライパンに油、②を入れて弱火にかけ、香りがでたら③を炒めて器に盛り、①を添える。",
-        "ingredients": [
-         {
-          "name": "豚切り落とし肉",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "60ｇ"
-          }
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "3.3ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 3.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "にんにく",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "10ｇ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "ｸﾞﾘｰﾝﾘｰﾌ又葉野菜（冷蔵）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "大根のかに風味あえ",
-        "method": "①大根は薄い半月又いちょう切り、かに風味かまぼこは半分に切ってほぐして共にゆで、水気を絞る。\n②調味料を合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "かに風味かまぼこ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "大根（冷蔵）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.5ｇ",
-          "qty3_raw": "小 1/4",
-          "qty1_parsed": {
-           "value": 0.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　ｵﾘｰﾌﾞ油又ｻﾗﾀﾞ油",
-          "qty1_raw": "2.6ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 2.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酢",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵 かに"
-        ]
-       },
-       {
-        "name": "里芋の煮もの",
-        "method": "①人参は半月又いちょう切りにする。\n②鍋にだし汁、調味料、人参を入れて煮立て、凍ったままの里芋を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "里芋（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "40ｍｌ",
-          "qty3_raw": "120ｍｌ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "40ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（わかめ・細葱）",
-        "method": "①細葱は小口切りにする。\n②鍋にだし汁を入れて煮立て、わかめを加えて煮、みそを溶かし入れ、細葱を散らす。",
-        "ingredients": [
-         {
-          "name": "乾燥カットわかめ",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "5ｇ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          }
-         },
-         {
-          "name": "細葱（冷蔵）",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 259.00kcal　蛋白質 14.90g　脂質 15.90g　炭水化物 14.10g　食塩相当量 2.80g",
-      "photo": "photos/cbff538ccc89.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "XO醤の肉みそ焼きそば",
-        "method": "①もやし、にらは共に食べやすく切り、人参は短冊切りにする。\n②焼きそばはよくほぐしておく。\n③ソース（お好みで加減）、調味料を合わせておく。\n④フライパンにごま油を熱してひき肉、人参、もやしを炒め、にら、②を加えて炒め合わせ、③で調味する。\n\n◎焼きそばは袋に数ヵ所穴を開け、電子レンジで1袋につき20～30秒加熱するとほぐれやすくなります。",
-        "ingredients": [
-         {
-          "name": "焼きそば",
-          "qty1_raw": "1玉",
-          "qty3_raw": "3玉",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "玉",
-           "approx": false,
-           "raw": "1玉"
-          }
-         },
-         {
-          "name": "鶏ひき肉",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "もやし（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "にら（冷蔵）",
-          "qty1_raw": "1/12ワ",
-          "qty3_raw": "1/4ワ",
-          "qty1_parsed": {
-           "value": 0.08333333333333333,
-           "unit": "ワ",
-           "approx": false,
-           "raw": "1/12ワ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　ごま油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "ＸＯ醤ソース",
-          "qty1_raw": "2/3袋",
-          "qty3_raw": "2袋",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "袋",
-           "approx": false,
-           "raw": "2/3袋"
-          }
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 1.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "9ｇ",
-          "qty3_raw": "大1 1/2",
-          "qty1_parsed": {
-           "value": 9.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "9ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 小麦 えび"
-        ]
-       },
-       {
-        "name": "ウインナーとカリフラワーの煮もの",
-        "method": "①ウインナーは斜め切りにする。\n②鍋にだし汁、調味料を入れて煮立て、①、凍ったままのカリフラワーを加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "ウインナー",
-          "qty1_raw": "2/3本",
-          "qty3_raw": "2本",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "本",
-           "approx": false,
-           "raw": "2/3本"
-          }
-         },
-         {
-          "name": "カリフラワー（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "40ｍｌ",
-          "qty3_raw": "120ｍｌ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "40ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "胡瓜の甘酢あえ",
-        "method": "①胡瓜は小口切りにして塩もみし、水気を絞る。玉葱は薄切りにしてゆで、水気を絞る。\n②調味料を合わせ、①をあえる。\n\n◎酸味が気になる場合は調味料を煮立て、冷ましてからあえてください。",
-        "ingredients": [
-         {
-          "name": "胡瓜（冷蔵）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 1.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酢",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 487.00kcal　蛋白質 20.10g　脂質 14.90g　炭水化物 73.70g　食塩相当量 3.50g ※麺の栄養量を含む",
-      "photo": "photos/47810492764e.jpg"
-     }
-    },
-    "day_total": "エネルギー 929kcal\n蛋白質 44.2g\n脂質 40.7g\n炭水化物 105.7g\n食塩相当量 8.2g"
-   },
-   "2026-11-27": {
-    "short_label": "11/27（金）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "いんげんの煮もの",
-        "method": "①玉葱は薄切り、焼ちくわは縦半分に切って斜め切りにする。\n②鍋に油を熱して①、凍ったままのいんげんを炒め、だし汁、調味料を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "焼ちくわ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "いんげん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "白菜のナムル",
-        "method": "①白菜は食べやすく切り、人参は半月又いちょう切りにして共にゆで、水気を絞る。\n②調味料を合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "白菜（冷蔵）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　ごま油",
-          "qty1_raw": "1.3ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（わかめ・太葱）",
-        "method": "①太葱は小口切りにする。\n②鍋にだし汁を入れて煮立て、わかめを加えて煮、みそを溶かし入れ、太葱を散らす。",
-        "ingredients": [
-         {
-          "name": "乾燥カットわかめ",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "5ｇ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          }
-         },
-         {
-          "name": "太葱（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 128.00kcal　蛋白質 4.40g　脂質 6.50g　炭水化物 14.70g　食塩相当量 2.30g",
-      "photo": "photos/d1336cf4b2c5.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "鶏ごぼうの煮もの",
-        "method": "①ごぼうは泥を洗って皮をたわしでこそげ取り、縦半分に切って斜め切りにし、水にさらす。人参は一口大に切る。鶏肉は食べやすく切る。\n②鍋に油を熱して①を炒め、だし汁、調味料を加えて蓋をして煮る。\n③ごぼうが柔らかくなったら蓋を外し、煮汁が少なくなるまで煮詰める。",
-        "ingredients": [
-         {
-          "name": "若鶏モモ肉",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "ごぼう（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "9ｇ",
-          "qty3_raw": "大1 1/2",
-          "qty1_parsed": {
-           "value": 9.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "9ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "五目揚げとキャベツの炒めもの",
-        "method": "①キャベツは食べやすく切り、五目揚げは短冊切りにする。\n②フライパンに油を熱して①を炒め、調味料で調味する。",
-        "ingredients": [
-         {
-          "name": "五目揚げ",
-          "qty1_raw": "1/3枚",
-          "qty3_raw": "1枚",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "枚",
-           "approx": false,
-           "raw": "1/3枚"
-          }
-         },
-         {
-          "name": "キャベツ（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "なすのサラダ",
-        "method": "①なすは縦半分に切って斜め切りにして水にさらし、玉葱（みそ汁にも使用）は薄切りにして共にゆで、水気を絞る。\n②味付けポン酢で①をあえる。",
-        "ingredients": [
-         {
-          "name": "なす",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　味付けポン酢",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（焼麩・玉葱）",
-        "method": "①玉葱（サラダにも使用）は薄切りにする。\n②鍋にだし汁、①を入れて煮立て、焼麩を加えて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "焼麩",
-          "qty1_raw": "2コ",
-          "qty3_raw": "6コ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2コ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 285.00kcal　蛋白質 14.20g　脂質 16.00g　炭水化物 24.50g　食塩相当量 3.20g ※麺の栄養量を含む・汁の塩分は1/2で算出",
-      "photo": "photos/5362afd46935.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "さばのしょうゆマヨ焼き",
-        "method": "①凍ったままのほうれん草はゆでて水に取り、水気を絞る。\n②凍ったままの魚に酒、塩を振る。\n③しょうゆ、みりん、マヨネーズを合わせておく。\n④フライパンに油を熱し、水気を押さえた魚の両面を焼き、火が通ったら③を加えてからめ、①と共に盛る。",
-        "ingredients": [
-         {
-          "name": "真さば切身（冷凍）",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "1.3ｇ",
-          "qty3_raw": "小 2/3",
-          "qty1_parsed": {
-           "value": 1.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "1.3ｇ",
-          "qty3_raw": "小 2/3",
-          "qty1_parsed": {
-           "value": 1.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　マヨネーズ",
-          "qty1_raw": "5.3ｇ",
-          "qty3_raw": "大1 1/3",
-          "qty1_parsed": {
-           "value": 5.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "ほうれん草（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "たぬき温やっこ",
-        "method": "①豆腐は食べやすく切って湯通しし、揚げ玉、削り節を散らし、合わせただし汁、しょうゆをかける。",
-        "ingredients": [
-         {
-          "name": "豆腐",
-          "qty1_raw": "1/3ﾊﾟｯｸ",
-          "qty3_raw": "1ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1/3ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "揚げ玉",
-          "qty1_raw": "1/3袋",
-          "qty3_raw": "1袋",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1/3袋"
-          }
-         },
-         {
-          "name": "　削り節",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "3.3ｍｌ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 3.3,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "3.3ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 えび"
-        ]
-       },
-       {
-        "name": "れんこんサラダ",
-        "method": "①人参は半月又いちょう切りにしてゆで（途中、凍ったままのれんこんを加える）、水気をきる。\n②調味料を合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "れんこん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.5ｇ",
-          "qty3_raw": "小 1/4",
-          "qty1_parsed": {
-           "value": 0.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酢",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　ｵﾘｰﾌﾞ油又ｻﾗﾀﾞ油",
-          "qty1_raw": "2.6ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 2.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "すまし汁（とろろ昆布・細葱）",
-        "method": "①細葱は小口切りにする。\n②鍋にだし汁、調味料を入れて煮、細葱を散らして椀に盛り、とろろ昆布をのせる。",
-        "ingredients": [
-         {
-          "name": "とろろ昆布（粉末）",
-          "qty1_raw": "2/3袋",
-          "qty3_raw": "2袋",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "袋",
-           "approx": false,
-           "raw": "2/3袋"
-          }
-         },
-         {
-          "name": "細葱（冷蔵）",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 344.00kcal　蛋白質 20.40g　脂質 25.20g　炭水化物 14.10g　食塩相当量 2.70g",
-      "photo": "photos/7689dfd1cd8b.jpg"
-     }
-    },
-    "day_total": "エネルギー 757kcal\n蛋白質 39.0g\n脂質 47.7g\n炭水化物 53.3g\n食塩相当量 8.2g"
-   },
-   "2026-11-28": {
-    "short_label": "11/28（土）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "ひじきのそぼろ煮",
-        "method": "①ひじきはたっぷりの水につけて戻す。\n②人参は半月又いちょう切りにする。\n③鍋にだし汁、調味料、②を入れて煮立て、ひき肉、①を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "鶏ひき肉",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "小芽ひじき",
-          "qty1_raw": "3.33ｇ",
-          "qty3_raw": "10ｇ",
-          "qty1_parsed": {
-           "value": 3.33,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3.33ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 1.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "里芋のあえもの",
-        "method": "①凍ったままの里芋、コーンは共にゆで、水気をきる。\n②調味料を合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "里芋（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "カーネルコーン（冷凍）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　マヨネーズ",
-          "qty1_raw": "5.3ｇ",
-          "qty3_raw": "大1 1/3",
-          "qty1_parsed": {
-           "value": 5.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（ぶなしめじ・焼麩）",
-        "method": "①ぶなしめじは食べやすく切る。\n②鍋にだし汁を入れて煮立て、①、焼麩を加えて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "ぶなしめじ（冷蔵）",
-          "qty1_raw": "1/6ﾊﾟｯｸ",
-          "qty3_raw": "1/2ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 0.16666666666666666,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1/6ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "焼麩",
-          "qty1_raw": "2コ",
-          "qty3_raw": "6コ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2コ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 136.00kcal　蛋白質 7.20g　脂質 7.30g　炭水化物 13.60g　食塩相当量 2.20g",
-      "photo": "photos/0acc71d5801d.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "メバルと白菜の葱塩炒め",
-        "method": "①魚は解凍して食べやすく切り、酒、塩、こしょうを振っておく。\n②白菜は食べやすく切り、太葱は斜め切りにする。\n③塩だれ（お好みで加減）、しょうゆを合わせておく。\n④フライパンに油を熱して魚を焼き、取り出す。\n⑤続いてごま油を足して②を炒め、魚を戻し入れ、③で調味する。\n\n◎魚は解凍後、速やかに調理をお願いします。",
-        "ingredients": [
-         {
-          "name": "メバル切身（60ｇ）（冷凍）",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "白菜（冷蔵）",
-          "qty1_raw": "70ｇ",
-          "qty3_raw": "210ｇ",
-          "qty1_parsed": {
-           "value": 70.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "70ｇ"
-          }
-         },
-         {
-          "name": "太葱（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　ごま油",
-          "qty1_raw": "1.3ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "塩だれ",
-          "qty1_raw": "1/3袋",
-          "qty3_raw": "1袋",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1/3袋"
-          }
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "乳成分"
-        ]
-       },
-       {
-        "name": "ブロッコリーの信田あえ",
-        "method": "①油揚げは短冊切りにし、凍ったままのブロッコリーと共にゆで、水気をきる。\n②だし汁、しょうゆを合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "油揚げ",
-          "qty1_raw": "1/3枚",
-          "qty3_raw": "1枚",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "枚",
-           "approx": false,
-           "raw": "1/3枚"
-          }
-         },
-         {
-          "name": "ブロッコリー（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "3.3ｍｌ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 3.3,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "3.3ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "チンゲン菜のさっと煮",
-        "method": "①玉葱は薄切りにする。\n②鍋にだし汁、調味料、①を入れて煮立て、凍ったままのチンゲン菜を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "チンゲン菜（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "40ｍｌ",
-          "qty3_raw": "120ｍｌ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "40ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（わかめ・人参）",
-        "method": "①人参はいちょう切りにする。\n②鍋にだし汁、①を入れて煮立て、わかめを加えて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "乾燥カットわかめ",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "5ｇ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 201.00kcal　蛋白質 17.20g　脂質 10.50g　炭水化物 12.60g　食塩相当量 3.00g",
-      "photo": "photos/836782126eac.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "大根のチキンクリームシチュー",
-        "method": "①大根、人参は共に一口大に切る。\n②鍋にバターを熱して鶏肉、①を炒め、枝豆を加えて更に炒め、水を加えて蓋をして煮る。\n③野菜に火が通ったら火を止めてシチューミックスを加えて混ぜ、再び弱火にかけてとろみがつくまで煮、こしょうを振る。",
-        "ingredients": [
-         {
-          "name": "若鶏コマ",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "大根（冷蔵）",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "むき枝豆（冷凍）",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "20ｇ",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          }
-         },
-         {
-          "name": "　バター又マーガリン",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "233.3ｍｌ",
-          "qty3_raw": "700ｍｌ",
-          "qty1_parsed": {
-           "value": 233.3,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "233.3ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "シチューミックス＜クリーム＞",
-          "qty1_raw": "23.33ｇ",
-          "qty3_raw": "70ｇ",
-          "qty1_parsed": {
-           "value": 23.33,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "23.33ｇ"
-          }
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "さつま芋のソテー",
-        "method": "①さつま芋は半月又いちょう切りにし、水にさらして固めにゆでる。ウインナーは斜め切りにする。\n②フライパンに油を熱して①を炒め、調味料で調味する。",
-        "ingredients": [
-         {
-          "name": "ウインナー",
-          "qty1_raw": "2/3本",
-          "qty3_raw": "2本",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "本",
-           "approx": false,
-           "raw": "2/3本"
-          }
-         },
-         {
-          "name": "さつま芋",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "キャベツのサラダ",
-        "method": "①キャベツは食べやすく切り、玉葱は薄切りにして共にゆで、水気を絞る。\n②お好みのドレッシングで、①をあえる。",
-        "ingredients": [
-         {
-          "name": "キャベツ（冷蔵）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　お好みのドレッシング",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 356.00kcal　蛋白質 16.20g　脂質 17.20g　炭水化物 38.20g　食塩相当量 3.20g",
-      "photo": "photos/f8eb7e0c9676.jpg"
-     }
-    },
-    "day_total": "エネルギー 693kcal\n蛋白質 40.6g\n脂質 35.0g\n炭水化物 64.4g\n食塩相当量 8.4g"
-   },
-   "2026-11-29": {
-    "short_label": "11/29（日）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "豆腐チャンプルー",
-        "method": "①豆腐は適当な大きさに切り、水きりする。\n②玉葱は薄切りにする。\n③フライパンに油を熱して玉葱、グリンピースを炒め、豆腐をちぎりながら加えて更に炒め、調味料で調味する。",
-        "ingredients": [
-         {
-          "name": "豆腐",
-          "qty1_raw": "1/3ﾊﾟｯｸ",
-          "qty3_raw": "1ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1/3ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "グリンピース（冷凍）",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "20ｇ",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "胡瓜のポン酢あえ",
-        "method": "①胡瓜は小口切り、人参は薄い半月又いちょう切りにして共に塩もみし、水気を絞る。\n②味付けポン酢で①をあえる。",
-        "ingredients": [
-         {
-          "name": "胡瓜（冷蔵）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　味付けポン酢",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（大根・太葱）",
-        "method": "①太葱は小口切り、大根はいちょう切りにする。\n②鍋にだし汁、大根を入れて煮、みそを溶かし入れ、太葱を散らす。",
-        "ingredients": [
-         {
-          "name": "大根（冷蔵）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "太葱（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 156.00kcal　蛋白質 9.80g　脂質 9.30g　炭水化物 9.90g　食塩相当量 1.80g",
-      "photo": "photos/3f88835f469b.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "チキンステーキ",
-        "method": "①鶏肉は食べやすく切り、塩、こしょうする。\n②フライパンにバターを熱して小麦粉をまぶした鶏肉を焼き、ステーキソース（お好みで加減）を加えてからめて盛り、ミニトマトを添える。",
-        "ingredients": [
-         {
-          "name": "若鶏ムネ肉",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         },
-         {
-          "name": "　小麦粉",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         },
-         {
-          "name": "　バター又マーガリン",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "ステーキソース",
-          "qty1_raw": "1/3袋",
-          "qty3_raw": "1袋",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1/3袋"
-          }
-         },
-         {
-          "name": "ミニトマト（冷蔵）",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "いんげんのミモザサラダ",
-        "method": "①卵は固ゆでにし（沸騰後約10分）、粗みじん切りにする。\n②凍ったままのいんげんはゆでて水気をきる。\n③お好みのドレッシングで①、②をあえる。",
-        "ingredients": [
-         {
-          "name": "卵",
-          "qty1_raw": "1/3コ",
-          "qty3_raw": "1コ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1/3コ"
-          }
-         },
-         {
-          "name": "いんげん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "　お好みのドレッシング",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "卵"
-        ]
-       },
-       {
-        "name": "かぼちゃの煮もの",
-        "method": "①かぼちゃはところどころ皮をむいて一口大に切る。玉葱は薄切りにする。\n②鍋にだし汁、調味料、①を入れて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "かぼちゃ（冷蔵）",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "60ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "スープ（焼麩・えのき茸）",
-        "method": "①えのき茸は食べやすく切る。\n②鍋に水、コンソメ、酒を入れて煮立て、①、焼麩を加えて煮、塩、こしょうで味を調える。",
-        "ingredients": [
-         {
-          "name": "焼麩",
-          "qty1_raw": "2コ",
-          "qty3_raw": "6コ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2コ"
-          }
-         },
-         {
-          "name": "えのき茸（冷蔵）",
-          "qty1_raw": "16.66ｇ",
-          "qty3_raw": "50ｇ",
-          "qty1_parsed": {
-           "value": 16.66,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "16.66ｇ"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　コンソメ",
-          "qty1_raw": "1.1ｇ",
-          "qty3_raw": "2/3コ",
-          "qty1_parsed": {
-           "value": 1.1,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 261.00kcal　蛋白質 22.30g　脂質 9.90g　炭水化物 23.10g　食塩相当量 2.50g",
-      "photo": "photos/2945a5decb84.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "豚肉と小松菜の炒めもの",
-        "method": "①玉葱は薄切りにする。\n②フライパンに油を熱して豚肉、①を炒め、凍ったままの小松菜を加えて更に炒め、調味料で調味する。",
-        "ingredients": [
-         {
-          "name": "豚コマ",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "小松菜（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "白菜の煮もの",
-        "method": "①白菜は食べやすく切り、かに風味かまぼこは半分に切ってほぐす。\n②鍋にだし汁、調味料を入れて煮立て、①を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "かに風味かまぼこ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "白菜（冷蔵）",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "60ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵 かに"
-        ]
-       },
-       {
-        "name": "ごぼうサラダ",
-        "method": "①ごぼうは泥を洗って皮をたわしでこそげ取り、縦半分に切って斜め切りにし、水にさらす。人参は半月又いちょう切りにしてごぼうと共にゆで、水気をきる。\n②調味料で①をあえる。",
-        "ingredients": [
-         {
-          "name": "ごぼう（冷蔵）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　マヨネーズ",
-          "qty1_raw": "5.3ｇ",
-          "qty3_raw": "大1 1/3",
-          "qty1_parsed": {
-           "value": 5.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "鶏がらスープ（春雨・わかめ）",
-        "method": "①鍋に水、鶏がらスープの素を入れて煮立て、春雨、わかめを加えて約4分煮、こしょうで味を調える。",
-        "ingredients": [
-         {
-          "name": "春雨",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "20ｇ",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          }
-         },
-         {
-          "name": "乾燥カットわかめ",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "5ｇ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　鶏がらスープの素",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 251.00kcal　蛋白質 12.80g　脂質 15.60g　炭水化物 17.40g　食塩相当量 2.50g",
-      "photo": "photos/e938578ead0f.jpg"
-     }
-    },
-    "day_total": "エネルギー 668kcal\n蛋白質 44.9g\n脂質 34.8g\n炭水化物 50.4g\n食塩相当量 6.8g"
-   },
    "2026-11-30": {
     "short_label": "11/30（月）",
     "meals": {
@@ -27245,93 +21832,87 @@ const COURSES = {
      }
     },
     "day_total": "エネルギー 613kcal\n蛋白質 43.9g\n脂質 30.4g\n炭水化物 41.7g\n食塩相当量 7.2g"
-   }
-  }
- },
- "kantan": {
-  "label": "簡単おかず",
-  "color": "FFC000",
-  "has_recipe": true,
-  "global_note": "※ご飯の栄養量は含まれません　※写真は盛付例です ※使用の魚はすべて「骨取り魚」となりますが、小骨が取りきれていない場合がございますので、ご注意ください。 ",
-  "seasonal_note": null,
-  "days": {
-   "2026-11-23": {
-    "short_label": "11/23（月）",
+   },
+   "2026-12-28": {
+    "short_label": "12/28（月）",
     "meals": {
      "朝食": {
       "dishes": [
        {
-        "name": "豆腐ナゲット",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10～12分）、ケチャップをかける。",
+        "name": "刻み昆布の煮もの",
+        "method": "①刻み昆布は水につけて戻し、食べやすく切る。\n②鍋にだし汁、調味料を入れて煮立て、鶏肉、刻み昆布、枝豆を加えて蓋をして煮る。",
         "ingredients": [
          {
-          "name": "豆腐入りナゲット（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
+          "name": "若鶏コマ",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
           "qty1_parsed": {
-           "value": 40.0,
+           "value": 20.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "40ｇ"
+           "raw": "20ｇ"
           }
          },
          {
-          "name": "　トマトケチャップ",
+          "name": "刻み昆布",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "15ｇ",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          }
+         },
+         {
+          "name": "むき枝豆（冷凍）",
           "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
+          "qty3_raw": "20ｇ",
           "qty1_parsed": {
            "value": 6.0,
            "unit": "ｇ",
            "approx": false,
            "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "ブロッコリーのあえもの",
-        "method": "①人参は半月又いちょう切りにしてゆで（途中、凍ったままのブロッコリーを加える）、水気をきる。\n②だし汁、しょうゆを合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "ブロッコリー（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
           }
          },
          {
           "name": "　だし汁",
-          "qty1_raw": "5ｍｌ",
-          "qty3_raw": "大1",
+          "qty1_raw": "40ｍｌ",
+          "qty3_raw": "120ｍｌ",
           "qty1_parsed": {
-           "value": 5.0,
+           "value": 40.0,
            "unit": "ｍｌ",
            "approx": false,
-           "raw": "5ｍｌ"
+           "raw": "40ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
           },
           "own": true
          },
          {
           "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
           "qty1_raw": "2ｇ",
           "qty3_raw": "小1",
           "qty1_parsed": {
@@ -27346,18 +21927,18 @@ const COURSES = {
         "allergens": []
        },
        {
-        "name": "みそ汁（わかめ・玉葱）",
-        "method": "①玉葱は薄切りにする。\n②鍋にだし汁、①を入れて煮立て、わかめを加えて煮、みそを溶かし入れる。",
+        "name": "ほうれん草のあえもの",
+        "method": "①玉葱は薄切りにしてゆで（途中、凍ったままのほうれん草を加える）、水に取って水気を絞る。\n②お好みのドレッシングで①をあえる。",
         "ingredients": [
          {
-          "name": "乾燥カットわかめ",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "5ｇ",
+          "name": "ほうれん草（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
           "qty1_parsed": {
-           "value": 1.0,
+           "value": 40.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "1ｇ"
+           "raw": "40ｇ"
           }
          },
          {
@@ -27369,6 +21950,341 @@ const COURSES = {
            "unit": "ｇ",
            "approx": false,
            "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　お好みのドレッシング",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "適量",
+           "approx": false,
+           "raw": "適量"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "たぬき汁",
+        "method": "①鍋にだし汁を入れて煮立て、凍ったままのオクラを加えて煮、みそを溶かし入れ、食べる直前に揚げ玉を散らす。",
+        "ingredients": [
+         {
+          "name": "揚げ玉",
+          "qty1_raw": "1/3袋",
+          "qty3_raw": "1袋",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/3袋"
+          }
+         },
+         {
+          "name": "オクラ刻み（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 えび"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 115.00kcal　蛋白質 9.70g　脂質 3.70g　炭水化物 13.90g　食塩相当量 1.80g",
+      "photo": "photos/3cb61e7b5084.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "さわらと小松菜の炒めもの",
+        "method": "①魚は解凍して食べやすく切り、酒、塩、こしょうを振っておく。\n②玉葱は薄切りにする。\n③フライパンに油を熱して魚を焼き、取り出す。\n④続いて油を足して②、凍ったままの小松菜を炒め、魚を戻し入れ、酒、しょうゆで調味する。\n\n◎魚は解凍後、速やかに調理をお願いします。",
+        "ingredients": [
+         {
+          "name": "さわら（60ｇ）（冷凍）",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "1切"
+          }
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "小松菜（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "1.3ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "3.3ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 3.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "カリフラワーの煮もの",
+        "method": "①焼ちくわは縦半分に切って斜め切りにする。\n②鍋にだし汁、調味料を入れて煮立て、①、凍ったままのカリフラワーを加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "焼ちくわ",
+          "qty1_raw": "1/3本",
+          "qty3_raw": "1本",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "本",
+           "approx": false,
+           "raw": "1/3本"
+          }
+         },
+         {
+          "name": "カリフラワー（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "40ｍｌ",
+          "qty3_raw": "120ｍｌ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "40ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "「ゆかり（R）」ご飯",
+        "method": "①温かいご飯に、「ゆかり（R）」（お好みで加減）を混ぜ合わせる。",
+        "ingredients": [
+         {
+          "name": "三島の「ゆかり（Ｒ）」",
+          "qty1_raw": "1/3袋",
+          "qty3_raw": "1袋",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/3袋"
+          }
+         },
+         {
+          "name": "　ご飯",
+          "qty1_raw": "約150ｇ",
+          "qty3_raw": "約450ｇ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｇ",
+           "approx": true,
+           "raw": "約150ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "そぼろ汁",
+        "method": "①鍋にだし汁を入れて煮立て、ひき肉、わかめを加えて煮、みそを溶かし入れる。",
+        "ingredients": [
+         {
+          "name": "豚ひき肉",
+          "qty1_raw": "15ｇ",
+          "qty3_raw": "45ｇ",
+          "qty1_parsed": {
+           "value": 15.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "15ｇ"
+          }
+         },
+         {
+          "name": "乾燥カットわかめ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "5ｇ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
           }
          },
          {
@@ -27399,106 +22315,40 @@ const COURSES = {
         "allergens": []
        }
       ],
-      "nutrition": "エネルギー 161.00kcal　蛋白質 9.30g　脂質 8.20g　炭水化物 14.10g　食塩相当量 2.20g",
-      "photo": "photos/4fb1ffcf368a.jpg"
+      "nutrition": "エネルギー 271.00kcal　蛋白質 20.00g　脂質 15.00g　炭水化物 13.80g　食塩相当量 3.60g",
+      "photo": "photos/2e03c0797dfc.jpg"
      },
-     "昼食": {
+     "夕食": {
       "dishes": [
        {
-        "name": "豚から揚げ黒酢炒め",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "name": "鶏肉のから揚げ",
+        "method": "①凍ったままのブロッコリーはゆでて水気をきる。\n②鶏肉は食べやすく切り、酒、しょうゆをもみ込む。\n③約170℃～180℃の揚げ油で片栗粉をまぶした鶏肉を揚げ、①を添える。",
         "ingredients": [
          {
-          "name": "豚唐の黒酢炒め（冷凍）",
-          "qty1_raw": "100ｇ",
-          "qty3_raw": "300ｇ",
+          "name": "若鶏ムネ肉",
+          "qty1_raw": "80ｇ",
+          "qty3_raw": "240ｇ",
           "qty1_parsed": {
-           "value": 100.0,
+           "value": 80.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "100ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "焼ちくわといんげんの煮もの",
-        "method": "①玉葱は薄切り、焼ちくわは縦半分に切って斜め切りにする。\n②鍋にだし汁、調味料、玉葱を入れて煮立て、焼ちくわ、凍ったままのいんげんを加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "焼ちくわ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
+           "raw": "80ｇ"
           }
          },
          {
-          "name": "いんげん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
+          "name": "　酒",
+          "qty1_raw": "3.3ｇ",
+          "qty3_raw": "大 2/3",
           "qty1_parsed": {
-           "value": 30.0,
+           "value": 3.3,
            "unit": "ｇ",
            "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
+           "raw": "3.3ｇ"
           },
           "own": true
          },
          {
           "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
           "qty1_raw": "4ｇ",
           "qty3_raw": "大 2/3",
           "qty1_parsed": {
@@ -27508,84 +22358,33 @@ const COURSES = {
            "raw": "4ｇ"
           },
           "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "じゃが芋の金平風",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
-         {
-          "name": "じゃが芋の金平風（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 201.00kcal　蛋白質 6.90g　脂質 5.90g　炭水化物 29.00g　食塩相当量 2.50g",
-      "photo": "photos/91c9f780c24e.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "さばの塩焼き",
-        "method": "①凍ったままのカリフラワーはゆで、水気をきる。\n②魚は凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約8分）、①を添える。",
-        "ingredients": [
-         {
-          "name": "さば塩焼き（調理済）(冷凍)",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
          },
          {
-          "name": "カリフラワー（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
+          "name": "　片栗粉",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
           "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
+           "value": null,
+           "unit": "適量",
            "approx": false,
-           "raw": "40ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "れんこんの炒めもの",
-        "method": "①人参は半月又いちょう切りにする。\n②フライパンに油を熱して①を炒め、鶏肉、凍ったままのれんこんを加えて更に炒め、調味料で調味する。",
-        "ingredients": [
-         {
-          "name": "若鶏コマ",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
+           "raw": "適量"
+          },
+          "own": true
          },
          {
-          "name": "れんこん（冷凍）",
+          "name": "　揚げ油",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "適量",
+           "approx": false,
+           "raw": "適量"
+          },
+          "own": true
+         },
+         {
+          "name": "ブロッコリー（冷凍）",
           "qty1_raw": "30ｇ",
           "qty3_raw": "90ｇ",
           "qty1_parsed": {
@@ -27593,273 +22392,6 @@ const COURSES = {
            "unit": "ｇ",
            "approx": false,
            "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "菜の花の辛し和え",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "菜の花の辛し和え(冷凍)",
-          "qty1_raw": "35ｇ",
-          "qty3_raw": "105ｇ",
-          "qty1_parsed": {
-           "value": 35.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "35ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 263.00kcal　蛋白質 15.70g　脂質 18.50g　炭水化物 11.50g　食塩相当量 1.90g",
-      "photo": "photos/28bd54f6dbb8.jpg"
-     }
-    },
-    "day_total": "エネルギー 625kcal\n蛋白質 31.9g\n脂質 32.6g\n炭水化物 54.6g\n食塩相当量 6.6g"
-   },
-   "2026-11-24": {
-    "short_label": "11/24（火）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "肉団子の白味噌煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～7分）。",
-        "ingredients": [
-         {
-          "name": "肉団子の白味噌煮（冷凍）",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "60ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "もやしの炒めもの",
-        "method": "①もやしは食べやすく切り、人参は半月又いちょう切りにする。\n②フライパンに油を熱して人参を炒め、もやしを加えて更に炒め、塩、こしょうで調味する。",
-        "ingredients": [
-         {
-          "name": "もやし（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "すまし汁（焼麩・太葱）",
-        "method": "①太葱は小口切りにする。\n②鍋にだし汁、調味料を入れて煮立て、焼麩を加えて煮、①を散らす。",
-        "ingredients": [
-         {
-          "name": "焼麩",
-          "qty1_raw": "2コ",
-          "qty3_raw": "6コ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2コ"
-          }
-         },
-         {
-          "name": "太葱（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 124.00kcal　蛋白質 7.00g　脂質 4.60g　炭水化物 14.20g　食塩相当量 1.80g",
-      "photo": "photos/95b3e31ac0da.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "銀ヒラスのマリナーラソース（ガーリックトマト）",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8分）。",
-        "ingredients": [
-         {
-          "name": "銀ひらすのマリナーラソース煮（冷凍）",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
           }
          }
         ],
@@ -27886,144 +22418,18 @@ const COURSES = {
         ]
        },
        {
-        "name": "大根のサラダ",
-        "method": "①大根は薄い半月又いちょう切り、貝割大根は食べやすく切って共にゆで、水気を絞る。\n②調味料を合わせ、①をあえる。",
+        "name": "じゃが芋のマヨあえ",
+        "method": "①じゃが芋は半月又いちょう切りにして水にさらし、玉葱は薄切りにして共にゆで、水気をきる。\n②調味料で①をあえる。",
         "ingredients": [
          {
-          "name": "大根（冷蔵）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "貝割大根（冷蔵）",
-          "qty1_raw": "1/12ﾊﾟｯｸ",
-          "qty3_raw": "1/4ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 0.08333333333333333,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1/12ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酢",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　ｵﾘｰﾌﾞ油又ｻﾗﾀﾞ油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 156.00kcal　蛋白質 8.50g　脂質 8.30g　炭水化物 10.70g　食塩相当量 1.70g",
-      "photo": "photos/c11d3be93d93.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "チキンカツ煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約7～8分）。",
-        "ingredients": [
-         {
-          "name": "チキンカツ煮（冷凍）",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "ウインナーとかぼちゃのソテー",
-        "method": "①かぼちゃ、玉葱は共に薄切り、ウインナーは斜め切りにする。\n②フライパンに油を熱してかぼちゃ、玉葱を炒め、ウインナーを加えて更に炒め、塩、こしょうで調味する。",
-        "ingredients": [
-         {
-          "name": "ウインナー",
-          "qty1_raw": "2/3本",
-          "qty3_raw": "2本",
+          "name": "じゃが芋",
+          "qty1_raw": "2/3コ",
+          "qty3_raw": "2コ",
           "qty1_parsed": {
            "value": 0.6666666666666666,
-           "unit": "本",
+           "unit": "コ",
            "approx": false,
-           "raw": "2/3本"
-          }
-         },
-         {
-          "name": "かぼちゃ（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
+           "raw": "2/3コ"
           }
          },
          {
@@ -28038,14 +22444,14 @@ const COURSES = {
           }
          },
          {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
+          "name": "　マヨネーズ",
+          "qty1_raw": "5.3ｇ",
+          "qty3_raw": "大1 1/3",
           "qty1_parsed": {
-           "value": 4.0,
+           "value": 5.3,
            "unit": "ｇ",
            "approx": false,
-           "raw": "4ｇ"
+           "raw": "5.3ｇ"
           },
           "own": true
          },
@@ -28077,548 +22483,29 @@ const COURSES = {
         "allergens": []
        },
        {
-        "name": "モロヘイヤのお浸し",
-        "method": "①流水解凍する。",
+        "name": "鶏がらスープ（焼麩・コーン）",
+        "method": "①鍋に水、鶏がらスープの素を入れて煮立て、焼麩、コーンを加えて煮、こしょうで味を調える。",
         "ingredients": [
          {
-          "name": "モロヘイヤのお浸し(冷凍)",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 202.00kcal　蛋白質 6.90g　脂質 10.10g　炭水化物 23.30g　食塩相当量 1.30g",
-      "photo": "photos/4dd2f7b81bfe.jpg"
-     }
-    },
-    "day_total": "エネルギー 482kcal\n蛋白質 22.4g\n脂質 23.0g\n炭水化物 48.2g\n食塩相当量 4.8g"
-   },
-   "2026-11-25": {
-    "short_label": "11/25（水）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "豚肉とキャベツの煮もの",
-        "method": "①キャベツは食べやすく切り、玉葱は薄切りにする。\n②鍋にだし汁、調味料、玉葱を入れて煮立て、豚肉、キャベツを加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "豚コマ",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "キャベツ（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "60ｍｌ",
-          "qty3_raw": "180ｍｌ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "60ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "黒豆",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "黒豆煮（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "みそ汁（えのき茸・細葱）",
-        "method": "①細葱は小口切り、えのき茸は食べやすく切る。\n②鍋にだし汁を入れて煮立て、えのき茸を加えて煮、みそを溶かし入れ、細葱を散らす。",
-        "ingredients": [
-         {
-          "name": "えのき茸（冷蔵）",
-          "qty1_raw": "16.66ｇ",
-          "qty3_raw": "50ｇ",
-          "qty1_parsed": {
-           "value": 16.66,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "16.66ｇ"
-          }
-         },
-         {
-          "name": "細葱（冷蔵）",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 168.00kcal　蛋白質 9.20g　脂質 4.70g　炭水化物 23.80g　食塩相当量 2.10g",
-      "photo": "photos/98b49a985d74.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "炭火焼き風チキン",
-        "method": "①凍ったままのいんげんはゆで、水気をきる。\n②チキンは凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10～12分）、①を添える。",
-        "ingredients": [
-         {
-          "name": "グリルチキン（炭火焼き風）（冷凍）",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "いんげん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "ハムとブロッコリーのソテー",
-        "method": "①人参は半月又いちょう切り、ハムは短冊切りにする。\n②フライパンにバターを熱して人参を炒め、ハム、凍ったままのブロッコリーを加えて更に炒め、しょうゆで調味する。",
-        "ingredients": [
-         {
-          "name": "ポークハム",
-          "qty1_raw": "2/3枚",
-          "qty3_raw": "2枚",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "枚",
-           "approx": false,
-           "raw": "2/3枚"
-          }
-         },
-         {
-          "name": "ブロッコリー（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　バター又マーガリン",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "乳成分 卵"
-        ]
-       },
-       {
-        "name": "コーンコロッケ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約15分）。",
-        "ingredients": [
-         {
-          "name": "コーンコロッケ（油調済）（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 281.00kcal　蛋白質 19.90g　脂質 14.20g　炭水化物 18.40g　食塩相当量 2.10g",
-      "photo": "photos/e3a3b97d351e.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "ブリの生姜煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8分）。",
-        "ingredients": [
-         {
-          "name": "ブリ生姜煮（冷凍）",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "野菜と高野豆腐のうま煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
-        "ingredients": [
-         {
-          "name": "野菜と高野豆腐のうま煮（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "白菜のあえもの",
-        "method": "①白菜は食べやすく切り、人参は半月又いちょう切りにして共にゆで、水気を絞る。\n②調味料を合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "白菜（冷蔵）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　ごま油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
+          "name": "焼麩",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
           "qty1_parsed": {
            "value": 2.0,
-           "unit": "ｇ",
+           "unit": "コ",
            "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 179.00kcal　蛋白質 9.80g　脂質 11.30g　炭水化物 11.40g　食塩相当量 1.50g",
-      "photo": "photos/519972feaa6c.jpg"
-     }
-    },
-    "day_total": "エネルギー 628kcal\n蛋白質 38.9g\n脂質 30.2g\n炭水化物 53.6g\n食塩相当量 5.7g"
-   },
-   "2026-11-26": {
-    "short_label": "11/26（木）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "鶏肉とさつま芋の塩バター炒め",
-        "method": "①さつま芋は半月又いちょう切りにして水にさらし、固めにゆでる。玉葱は薄切りにする。\n②フライパンにバターを熱し、玉葱を炒め、鶏肉、さつま芋を加えて更に炒め、塩、こしょうで調味する。",
-        "ingredients": [
-         {
-          "name": "若鶏コマ",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
+           "raw": "2コ"
           }
          },
          {
-          "name": "さつま芋",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
+          "name": "カーネルコーン（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
           "qty1_parsed": {
-           "value": 50.0,
+           "value": 10.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　バター又マーガリン",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "いんげんの洋風あえ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
-         {
-          "name": "いんげんの洋風あえ（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "鶏がらスープ（シェルマカロニ・パセリ）",
-        "method": "①鍋に水、鶏がらスープの素を入れて煮立て、シェルマカロニを加えて約10分煮、こしょうで味を調え、パセリを散らす。",
-        "ingredients": [
-         {
-          "name": "シェルマカロニ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "20ｇ",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          }
-         },
-         {
-          "name": "乾燥パセリ",
-          "qty1_raw": "1/3袋",
-          "qty3_raw": "1袋",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1/3袋"
+           "raw": "10ｇ"
           }
          },
          {
@@ -28663,75 +22550,63 @@ const COURSES = {
         ]
        }
       ],
-      "nutrition": "エネルギー 168.00kcal　蛋白質 6.50g　脂質 5.70g　炭水化物 24.60g　食塩相当量 1.40g",
-      "photo": "photos/6d395d05f48f.jpg"
-     },
-     "昼食": {
+      "nutrition": "エネルギー 286.00kcal　蛋白質 21.90g　脂質 14.10g　炭水化物 22.80g　食塩相当量 2.30g",
+      "photo": "photos/5e50720239ad.jpg"
+     }
+    },
+    "day_total": "エネルギー 672kcal\n蛋白質 51.6g\n脂質 32.8g\n炭水化物 50.5g\n食塩相当量 7.7g"
+   },
+   "2026-12-29": {
+    "short_label": "12/29（火）",
+    "meals": {
+     "朝食": {
       "dishes": [
        {
-        "name": "豚肉と大根のみそ煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約18～20分）。",
+        "name": "チンゲン菜のそぼろ炒め",
+        "method": "①玉葱（みそ汁にも使用）は薄切りにする。\n②フライパンに油を熱してひき肉、①を炒め、凍ったままのチンゲン菜を加えて更に炒め、塩、こしょうで調味する。",
         "ingredients": [
          {
-          "name": "豚肉と大根のみそ煮（冷凍）",
-          "qty1_raw": "100ｇ",
-          "qty3_raw": "300ｇ",
+          "name": "豚ひき肉",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
           "qty1_parsed": {
-           "value": 100.0,
+           "value": 20.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "100ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "レタスサラダ",
-        "method": "①レタスは食べやすく切る。人参は半月又いちょう切り、かに風味かまぼこは半分に切ってほぐして共にゆで、水気をきる。\n②調味料を合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "かに風味かまぼこ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
+           "raw": "20ｇ"
           }
          },
          {
-          "name": "レタス又葉野菜（冷蔵）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
+          "name": "チンゲン菜（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
           "qty1_parsed": {
-           "value": 30.0,
+           "value": 40.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "30ｇ"
+           "raw": "40ｇ"
           }
          },
          {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
           "qty1_parsed": {
-           "value": 10.0,
+           "value": 20.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "10ｇ"
+           "raw": "20ｇ"
           }
          },
          {
-          "name": "　さとう",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小1",
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
           "qty1_parsed": {
-           "value": 1.0,
+           "value": 4.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "1ｇ"
+           "raw": "4ｇ"
           },
           "own": true
          },
@@ -28748,30 +22623,6 @@ const COURSES = {
           "own": true
          },
          {
-          "name": "　酢",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　ｵﾘｰﾌﾞ油又ｻﾗﾀﾞ油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
           "name": "　こしょう",
           "qty1_raw": "少々",
           "qty3_raw": "少々",
@@ -28784,16 +22635,14 @@ const COURSES = {
           "own": true
          }
         ],
-        "allergens": [
-         "小麦 卵 かに"
-        ]
+        "allergens": []
        },
        {
-        "name": "豆腐干の中華あんかけ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6分）。",
+        "name": "れんこんの煮もの",
+        "method": "①鍋にだし汁、調味料を入れて煮立て、凍ったままのれんこん、グリンピースを加えて蓋をして煮る。",
         "ingredients": [
          {
-          "name": "豆腐干の中華あんかけ（冷凍）",
+          "name": "れんこん（冷凍）",
           "qty1_raw": "30ｇ",
           "qty3_raw": "90ｇ",
           "qty1_parsed": {
@@ -28801,63 +22650,6 @@ const COURSES = {
            "unit": "ｇ",
            "approx": false,
            "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 175.00kcal　蛋白質 10.00g　脂質 10.50g　炭水化物 11.30g　食塩相当量 1.50g",
-      "photo": "photos/13e93ab11120.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "新宿中村屋ビーフカレーライス",
-        "method": "①袋ごと沸騰したお湯に入れ、加熱する（約5～7分）。\n②①を温かいご飯にかける。",
-        "ingredients": [
-         {
-          "name": "新宿中村屋プチカレービーフマイルド（120g）",
-          "qty1_raw": "1袋",
-          "qty3_raw": "3袋",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1袋"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "カリフラワーのコンソメ煮",
-        "method": "①ベーコンは短冊切りにする。\n②鍋に水、コンソメを入れて煮立て、①、凍ったままのカリフラワー、グリンピースを加えて蓋をして煮、塩、こしょうで味を調える。",
-        "ingredients": [
-         {
-          "name": "ベーコン",
-          "qty1_raw": "2/3枚",
-          "qty3_raw": "2枚",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "枚",
-           "approx": false,
-           "raw": "2/3枚"
-          }
-         },
-         {
-          "name": "カリフラワー（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
           }
          },
          {
@@ -28872,162 +22664,43 @@ const COURSES = {
           }
          },
          {
-          "name": "　水",
-          "qty1_raw": "60ｍｌ",
-          "qty3_raw": "180ｍｌ",
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
           "qty1_parsed": {
-           "value": 60.0,
+           "value": 50.0,
            "unit": "ｍｌ",
            "approx": false,
-           "raw": "60ｍｌ"
+           "raw": "50ｍｌ"
           },
           "own": true
-         },
-         {
-          "name": "　コンソメ",
-          "qty1_raw": "1.1ｇ",
-          "qty3_raw": "2/3コ",
-          "qty1_parsed": {
-           "value": 1.1,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "乳成分 卵"
-        ]
-       },
-       {
-        "name": "オクラの信田あえ",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "オクラの信田あえ(冷凍）",
-          "qty1_raw": "25ｇ",
-          "qty3_raw": "75ｇ",
-          "qty1_parsed": {
-           "value": 25.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "25ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 242.00kcal　蛋白質 10.20g　脂質 15.10g　炭水化物 17.20g　食塩相当量 3.10g ※麺の栄養量を含む",
-      "photo": "photos/d06e40904db3.jpg"
-     }
-    },
-    "day_total": "エネルギー 585kcal\n蛋白質 26.7g\n脂質 31.3g\n炭水化物 53.1g\n食塩相当量 6.0g"
-   },
-   "2026-11-27": {
-    "short_label": "11/27（金）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "春雨の炒めもの",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12分）。",
-        "ingredients": [
-         {
-          "name": "春雨の炒めもの（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "白菜の蒸し焼き",
-        "method": "①白菜は食べやすく切り、人参は半月又いちょう切りにする。\n②フライパンに①を入れ、上から酒、塩を振りかけ、蓋をして中火にかける。蒸気が出てきたら弱火にして蒸し焼く。\n③火が通ったら、しょうゆを回しかける。",
-        "ingredients": [
-         {
-          "name": "白菜（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
          },
          {
           "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "小1",
           "qty1_parsed": {
-           "value": 2.5,
+           "value": 1.6,
            "unit": "ｇ",
            "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
+           "raw": "1.6ｇ"
           },
           "own": true
          },
          {
           "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
           "qty1_raw": "2ｇ",
           "qty3_raw": "小1",
           "qty1_parsed": {
@@ -29042,8 +22715,8 @@ const COURSES = {
         "allergens": []
        },
        {
-        "name": "みそ汁（わかめ・太葱）",
-        "method": "①太葱は小口切りにする。\n②鍋にだし汁を入れて煮立て、わかめを加えて煮、みそを溶かし入れ、太葱を散らす。",
+        "name": "みそ汁（わかめ・玉葱）",
+        "method": "①玉葱（炒めにも使用）は薄切りにする。\n②鍋にだし汁、①を入れて煮立て、わかめを加えて煮、みそを溶かし入れる。",
         "ingredients": [
          {
           "name": "乾燥カットわかめ",
@@ -29057,14 +22730,14 @@ const COURSES = {
           }
          },
          {
-          "name": "太葱（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
           "qty1_parsed": {
-           "value": 10.0,
+           "value": 20.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "10ｇ"
+           "raw": "20ｇ"
           }
          },
          {
@@ -29095,48 +22768,17 @@ const COURSES = {
         "allergens": []
        }
       ],
-      "nutrition": "エネルギー 86.00kcal　蛋白質 4.20g　脂質 2.40g　炭水化物 13.30g　食塩相当量 2.10g",
-      "photo": "photos/0b8baf5801ad.jpg"
+      "nutrition": "エネルギー 144.00kcal　蛋白質 6.90g　脂質 7.80g　炭水化物 13.60g　食塩相当量 1.90g",
+      "photo": "photos/051b2ebe81a9.jpg"
      },
      "昼食": {
       "dishes": [
        {
-        "name": "牛肉と野菜のジェノベーゼソース",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約18～20分）。",
+        "name": "鶏肉といんげんの煮もの",
+        "method": "①玉葱は薄切り、鶏肉は食べやすく切る。\n②鍋にだし汁、調味料、玉葱を入れて煮立て、鶏肉、凍ったままのいんげんを加えて蓋をして煮る。",
         "ingredients": [
          {
-          "name": "牛肉と野菜のジェノベーゼソース(冷凍)",
-          "qty1_raw": "100ｇ",
-          "qty3_raw": "300ｇ",
-          "qty1_parsed": {
-           "value": 100.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "100ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "もやしの煮もの",
-        "method": "①もやしは食べやすく切り、人参は半月又いちょう切り、五目揚げは短冊切りにする。\n②鍋に水、鶏がらスープの素、しょうゆ、人参を入れて煮立て、五目揚げ、もやしを加えて蓋をして煮、こしょうで味を調える。",
-        "ingredients": [
-         {
-          "name": "五目揚げ",
-          "qty1_raw": "1/3枚",
-          "qty3_raw": "1枚",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "枚",
-           "approx": false,
-           "raw": "1/3枚"
-          }
-         },
-         {
-          "name": "もやし（冷蔵）",
+          "name": "若鶏モモ肉",
           "qty1_raw": "50ｇ",
           "qty3_raw": "150ｇ",
           "qty1_parsed": {
@@ -29147,7 +22789,115 @@ const COURSES = {
           }
          },
          {
-          "name": "人参（冷蔵）",
+          "name": "いんげん（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "3.3ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 3.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "9ｇ",
+          "qty3_raw": "大1 1/2",
+          "qty1_parsed": {
+           "value": 9.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "9ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "野菜さつま揚げ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10～15分）。",
+        "ingredients": [
+         {
+          "name": "野菜さつま揚げ（冷凍）",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2コ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵 えび"
+        ]
+       },
+       {
+        "name": "ひじきのサラダ",
+        "method": "①ひじきはたっぷりの水につけて戻し、洗って水気をきってコーンと共に約2分ゆで、水にさらし、水気をきる。\n②調味料を合わせ、①をあえる。",
+        "ingredients": [
+         {
+          "name": "小芽ひじき",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "10ｇ",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          }
+         },
+         {
+          "name": "カーネルコーン（冷凍）",
           "qty1_raw": "10ｇ",
           "qty3_raw": "30ｇ",
           "qty1_parsed": {
@@ -29158,38 +22908,151 @@ const COURSES = {
           }
          },
          {
-          "name": "　水",
-          "qty1_raw": "60ｍｌ",
-          "qty3_raw": "180ｍｌ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "60ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　鶏がらスープの素",
-          "qty1_raw": "0.8ｇ",
+          "name": "　ごま油",
+          "qty1_raw": "1.3ｇ",
           "qty3_raw": "小1",
           "qty1_parsed": {
-           "value": 0.8,
+           "value": 1.3,
            "unit": "ｇ",
            "approx": false,
-           "raw": "0.8ｇ"
+           "raw": "1.3ｇ"
           },
           "own": true
          },
          {
           "name": "　しょうゆ",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小 1/2",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
           "qty1_parsed": {
-           "value": 1.0,
+           "value": 2.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "1ｇ"
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "みそ汁（ほうれん草・焼麩）",
+        "method": "①鍋にだし汁を入れて煮立て、凍ったままのほうれん草、焼麩を加えて煮、みそを溶かし入れる。",
+        "ingredients": [
+         {
+          "name": "ほうれん草（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "焼麩",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2コ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 257.00kcal　蛋白質 15.90g　脂質 13.60g　炭水化物 21.40g　食塩相当量 3.50g",
+      "photo": "photos/1034c4caedfc.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "豚肉のデミソース炒め",
+        "method": "①豚肉は解凍する。\n②玉葱は薄切りにする。\n③フライパンに油を熱して①、②を炒め、凍ったままのピーマンスライスを加えて更に炒め、塩、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "豚肉のデミソース漬け（冷凍）",
+          "qty1_raw": "66.33ｇ",
+          "qty3_raw": "200ｇ",
+          "qty1_parsed": {
+           "value": 66.33,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "66.33ｇ"
+          }
+         },
+         {
+          "name": "２色ピーマンスライス（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
           },
           "own": true
          },
@@ -29207,65 +23070,27 @@ const COURSES = {
          }
         ],
         "allergens": [
-         "小麦 卵"
+         "小麦 乳成分"
         ]
        },
        {
-        "name": "なすのおかかあえ",
+        "name": "かに風味サラダ",
         "method": "①流水解凍する。",
         "ingredients": [
          {
-          "name": "なすのおかか和え（冷凍）",
-          "qty1_raw": "31ｇ",
-          "qty3_raw": "93ｇ",
+          "name": "かに風味サラダ（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
           "qty1_parsed": {
-           "value": 31.0,
+           "value": 50.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "31ｇ"
+           "raw": "50ｇ"
           }
          }
         ],
         "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 207.00kcal　蛋白質 7.60g　脂質 11.70g　炭水化物 20.50g　食塩相当量 2.00g ※麺の栄養量を含む・汁の塩分は1/2で算出",
-      "photo": "photos/260e82395b26.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "白身魚のピカタ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。\n②①を器に盛り、ケチャップをかける。",
-        "ingredients": [
-         {
-          "name": "白身魚のピカタ（冷凍）",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
-         },
-         {
-          "name": "　トマトケチャップ",
-          "qty1_raw": "12ｇ",
-          "qty3_raw": "大2",
-          "qty1_parsed": {
-           "value": 12.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "12ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "乳成分 卵"
+         "小麦 卵 かに"
         ]
        },
        {
@@ -29296,6 +23121,601 @@ const COURSES = {
          },
          {
           "name": "　だし汁",
+          "qty1_raw": "40ｍｌ",
+          "qty3_raw": "120ｍｌ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "40ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "スープ（シェルマカロニ・パセリ）",
+        "method": "①鍋に水、コンソメ、酒を入れて煮立て、シェルマカロニを加えて約10分煮、塩、こしょうで味を調え、パセリを散らす。",
+        "ingredients": [
+         {
+          "name": "シェルマカロニ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "乾燥パセリ",
+          "qty1_raw": "1/3袋",
+          "qty3_raw": "1袋",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/3袋"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　コンソメ",
+          "qty1_raw": "1.1ｇ",
+          "qty3_raw": "2/3コ",
+          "qty1_parsed": {
+           "value": 1.1,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 271.00kcal　蛋白質 14.30g　脂質 13.60g　炭水化物 22.50g　食塩相当量 2.50g",
+      "photo": "photos/f84c31fc4f3b.jpg"
+     }
+    },
+    "day_total": "エネルギー 672kcal\n蛋白質 37.1g\n脂質 35.0g\n炭水化物 57.5g\n食塩相当量 7.9g"
+   },
+   "2026-12-30": {
+    "short_label": "12/30（水）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "オクラの煮もの",
+        "method": "①玉葱は薄切り、白はんぺんは解凍して短冊切りにする。\n②鍋にだし汁、調味料、玉葱を入れて煮立て、白はんぺん、凍ったままのオクラを加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "白はんぺん（冷凍）",
+          "qty1_raw": "1/3枚",
+          "qty3_raw": "1枚",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "枚",
+           "approx": false,
+           "raw": "1/3枚"
+          }
+         },
+         {
+          "name": "オクラ刻み（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "60ｍｌ",
+          "qty3_raw": "180ｍｌ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "60ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "3.3ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 3.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.5ｇ",
+          "qty3_raw": "小 1/4",
+          "qty1_parsed": {
+           "value": 0.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "ビーフンサラダ",
+        "method": "①ビーフンはゆでて水にさらし、食べやすく切り、水気をよくきる。\n②コーンはゆでて水気をきる。\n③鶏がらスープの素、調味料を合わせ、①、②をあえる。",
+        "ingredients": [
+         {
+          "name": "ビーフン",
+          "qty1_raw": "8ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 8.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "8ｇ"
+          }
+         },
+         {
+          "name": "カーネルコーン（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
+          }
+         },
+         {
+          "name": "　鶏がらスープの素",
+          "qty1_raw": "少々",
+          "qty3_raw": "小 1/2",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "0.5ｇ",
+          "qty3_raw": "小 1/2",
+          "qty1_parsed": {
+           "value": 0.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酢",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　ごま油",
+          "qty1_raw": "1.3ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "そぼろ汁",
+        "method": "①鍋にだし汁を入れて煮立て、ひき肉、凍ったままのほうれん草を加えて煮、みそを溶かし入れる。",
+        "ingredients": [
+         {
+          "name": "鶏ひき肉",
+          "qty1_raw": "15ｇ",
+          "qty3_raw": "45ｇ",
+          "qty1_parsed": {
+           "value": 15.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "15ｇ"
+          }
+         },
+         {
+          "name": "ほうれん草（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 153.00kcal　蛋白質 8.00g　脂質 4.10g　炭水化物 20.90g　食塩相当量 2.40g",
+      "photo": "photos/299a7a9510de.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "豚肉のゆずこしょうマヨ丼",
+        "method": "①玉葱は薄切りにする。\n②豚肉は食べやすく切り、塩、こしょうを振る。\n③酒、しょうゆ、みりんを合わせておく。\n④フライパンに油を熱して、片栗粉をまぶした豚肉、玉葱を炒め、火が通ったら③を加えてからめる。\n⑤ゆずこしょう（お好みで加減）、マヨネーズを合わせておく。\n⑥丼に温かいご飯を盛り、④をのせ、⑤をかける。",
+        "ingredients": [
+         {
+          "name": "豚切り落とし肉",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         },
+         {
+          "name": "　片栗粉",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "適量",
+           "approx": false,
+           "raw": "適量"
+          },
+          "own": true
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "ゆずこしょう",
+          "qty1_raw": "1/2袋",
+          "qty3_raw": "1 1/2袋",
+          "qty1_parsed": {
+           "value": 0.5,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/2袋"
+          }
+         },
+         {
+          "name": "　マヨネーズ",
+          "qty1_raw": "8ｇ",
+          "qty3_raw": "大2",
+          "qty1_parsed": {
+           "value": 8.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "8ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "小松菜のツナあえ",
+        "method": "①凍ったままの小松菜はゆでて水に取り、水気を絞る。\n②ツナフレーク油漬は油をきっておく。\n③お好みのドレッシングで①、②をあえる。",
+        "ingredients": [
+         {
+          "name": "ツナフレーク油漬（70g）",
+          "qty1_raw": "1/3コ",
+          "qty3_raw": "1コ",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1/3コ"
+          }
+         },
+         {
+          "name": "小松菜（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "　お好みのドレッシング",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "適量",
+           "approx": false,
+           "raw": "適量"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "じゃが芋のほっくり煮",
+        "method": "①じゃが芋は一口大に切って水にさらす。\n②鍋にだし汁、調味料、①を入れて煮立て、グリンピースを加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "じゃが芋",
+          "qty1_raw": "2/3コ",
+          "qty3_raw": "2コ",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2/3コ"
+          }
+         },
+         {
+          "name": "グリンピース（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
           "qty1_raw": "50ｍｌ",
           "qty3_raw": "150ｍｌ",
           "qty1_parsed": {
@@ -29303,6 +23723,1347 @@ const COURSES = {
            "unit": "ｍｌ",
            "approx": false,
            "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "たぬき汁",
+        "method": "①鍋にだし汁を入れて煮立て、わかめを加えて煮、みそを溶かし入れ、食べる直前に揚げ玉を散らす。",
+        "ingredients": [
+         {
+          "name": "揚げ玉",
+          "qty1_raw": "1/3袋",
+          "qty3_raw": "1袋",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/3袋"
+          }
+         },
+         {
+          "name": "乾燥カットわかめ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "5ｇ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 えび"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 408.00kcal　蛋白質 19.60g　脂質 26.20g　炭水化物 25.80g　食塩相当量 3.70g",
+      "photo": "photos/2453497c2465.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "鶏肉の照り焼き",
+        "method": "①凍ったままのチンゲン菜はゆでて水に取り、水気を絞る。\n②鶏肉は食べやすく切り、塩、こしょうを振る。\n③酒、しょうゆ、みりんを合わせておく。\n④フライパンに油を熱して、片栗粉をまぶした鶏肉を焼き、火が通ったら③を加えてからめ、①を添える。",
+        "ingredients": [
+         {
+          "name": "若鶏ムネ肉",
+          "qty1_raw": "80ｇ",
+          "qty3_raw": "240ｇ",
+          "qty1_parsed": {
+           "value": 80.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "80ｇ"
+          }
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         },
+         {
+          "name": "　片栗粉",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "適量",
+           "approx": false,
+           "raw": "適量"
+          },
+          "own": true
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "チンゲン菜（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "かぼちゃのそぼろ煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10～12分）。",
+        "ingredients": [
+         {
+          "name": "かぼちゃのそぼろ煮(冷凍)",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "ブロッコリーのあえもの",
+        "method": "①玉葱（みそ汁にも使用）は薄切りにしてゆで（途中、凍ったままのブロッコリーを加える）、水気をきる。\n②調味料を合わせ、①をあえる。",
+        "ingredients": [
+         {
+          "name": "ブロッコリー（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　マヨネーズ",
+          "qty1_raw": "5.3ｇ",
+          "qty3_raw": "大1 1/3",
+          "qty1_parsed": {
+           "value": 5.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　味付けポン酢",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "みそ汁（焼麩・玉葱）",
+        "method": "①玉葱（あえものにも使用）は薄切りにする。\n②鍋にだし汁、①を入れて煮立て、焼麩を加えて煮、みそを溶かし入れる。",
+        "ingredients": [
+         {
+          "name": "焼麩",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2コ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 293.00kcal　蛋白質 22.00g　脂質 13.40g　炭水化物 22.80g　食塩相当量 2.70g",
+      "photo": "photos/3ef0112d4196.jpg"
+     }
+    },
+    "day_total": "エネルギー 854kcal\n蛋白質 49.6g\n脂質 43.7g\n炭水化物 69.5g\n食塩相当量 8.8g"
+   },
+   "2026-12-31": {
+    "short_label": "12/31（木）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "いんげんのそぼろ炒め",
+        "method": "①玉葱は薄切りにする。\n②フライパンに油を熱して①、ひき肉、凍ったままのいんげんを炒め、調味料で調味する。",
+        "ingredients": [
+         {
+          "name": "豚ひき肉",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "いんげん（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "菜の花の辛し和え",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "菜の花の辛し和え(冷凍)",
+          "qty1_raw": "35ｇ",
+          "qty3_raw": "105ｇ",
+          "qty1_parsed": {
+           "value": 35.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "35ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "鶏がらスープ（春雨・わかめ）",
+        "method": "①鍋に水、鶏がらスープの素を入れて煮立て、春雨、わかめを加えて約4分煮、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "春雨",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "乾燥カットわかめ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "5ｇ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　鶏がらスープの素",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 135.00kcal　蛋白質 5.90g　脂質 7.50g　炭水化物 11.70g　食塩相当量 1.70g",
+      "photo": "photos/87c972bcbf7a.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "鶏肉となすのごまだれ炒め",
+        "method": "①玉葱（みそ汁にも使用）は薄切り、鶏肉は食べやすく切る。\n②ごまだれ（お好みで加減）、しょうゆを合わせておく。\n③フライパンに油を熱して①を炒め、凍ったままの揚げナスを加えて更に炒め、②で調味する。",
+        "ingredients": [
+         {
+          "name": "若鶏ムネ肉",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         },
+         {
+          "name": "揚げナス（冷凍）",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "ごまだれ",
+          "qty1_raw": "1/3袋",
+          "qty3_raw": "1袋",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/3袋"
+          }
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "かぶと油揚げの煮もの",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "かぶと油揚げの煮物（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "れんこんのサラダ",
+        "method": "①凍ったままのれんこん、枝豆は共にゆで、水気をきる。\n②味付けポン酢で①をあえる。",
+        "ingredients": [
+         {
+          "name": "れんこん（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "むき枝豆（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　味付けポン酢",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "みそ汁（とろろ昆布・玉葱）",
+        "method": "①玉葱（炒めにも使用）は薄切りにする。\n②鍋にだし汁、①を入れて煮、みそを溶かし入れて椀に盛り、とろろ昆布をのせる。",
+        "ingredients": [
+         {
+          "name": "とろろ昆布（粉末）",
+          "qty1_raw": "2/3袋",
+          "qty3_raw": "2袋",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "袋",
+           "approx": false,
+           "raw": "2/3袋"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 320.00kcal　蛋白質 16.30g　脂質 20.10g　炭水化物 21.90g　食塩相当量 3.00g",
+      "photo": "photos/63bb46119553.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "年越しそば",
+        "method": "①玉葱は薄切りにする。\n②鍋にだし汁、調味料、①を入れて煮立て、豚肉、凍ったままのほうれん草を加えて煮る。\n③そばはたっぷりの熱湯で約5分ゆで、流水でもみ洗いして水気をきる。\n④③を器に盛り、②のつゆをかける。",
+        "ingredients": [
+         {
+          "name": "とろろそば（乾麺）",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         },
+         {
+          "name": "豚コマ",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "ほうれん草（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "300ｍｌ",
+          "qty3_raw": "900ｍｌ",
+          "qty1_parsed": {
+           "value": 300.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "300ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.6ｇ",
+          "qty3_raw": "小 1/3",
+          "qty1_parsed": {
+           "value": 0.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "18ｇ",
+          "qty3_raw": "大3",
+          "qty1_parsed": {
+           "value": 18.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "18ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "18ｇ",
+          "qty3_raw": "大3",
+          "qty1_parsed": {
+           "value": 18.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "18ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 そば"
+        ]
+       },
+       {
+        "name": "コーンクリーミーコロッケ",
+        "method": "①コロッケは凍ったまま約170～175℃の揚げ油で揚げる（5人用約4分）。",
+        "ingredients": [
+         {
+          "name": "コーンクリーミーコロッケ（冷凍）",
+          "qty1_raw": "1コ",
+          "qty3_raw": "3コ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1コ"
+          }
+         },
+         {
+          "name": "　揚げ油",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "適量",
+           "approx": false,
+           "raw": "適量"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "カリフラワーの炒めもの",
+        "method": "①フライパンに油を熱して凍ったままのカリフラワー、グリンピースを炒め、調味料で調味する。",
+        "ingredients": [
+         {
+          "name": "カリフラワー（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "グリンピース（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 586.00kcal　蛋白質 26.50g　脂質 16.30g　炭水化物 83.90g　食塩相当量 4.60g ※麺の栄養量を含む・汁の塩分は1/2で算出",
+      "photo": "photos/b9e8ae0aa3a5.jpg"
+     }
+    },
+    "day_total": "エネルギー 1041kcal\n蛋白質 48.7g\n脂質 43.9g\n炭水化物 117.5g\n食塩相当量 9.3g"
+   },
+   "2027-01-01": {
+    "short_label": "1/1（金）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "お雑煮風",
+        "method": "①おからパウダー、片栗粉、水を混ぜ合わせてよくこねる。\n②鍋にだし汁、調味料を入れて煮立て、鶏肉、凍ったままの小松菜、1人2コ当てになるように①を握りながら加えて蓋をして煮る。\n\n◎①を加える際はしっかりと握り、よく煮立ててから加えてください。\n※握りが弱い場合、加えた際に形が崩れてしまうおそれがございます。",
+        "ingredients": [
+         {
+          "name": "若鶏コマ",
+          "qty1_raw": "15ｇ",
+          "qty3_raw": "45ｇ",
+          "qty1_parsed": {
+           "value": 15.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "15ｇ"
+          }
+         },
+         {
+          "name": "おからパウダー",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "15ｇ",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          }
+         },
+         {
+          "name": "　片栗粉",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "40ｍｌ",
+          "qty3_raw": "120ｍｌ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "40ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "小松菜（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "キャベツの炒めもの",
+        "method": "①玉葱は薄切りにする。\n②フライパンに油を熱して①を炒め、凍ったままのキャベツを加えて更に炒め、調味料で調味する。",
+        "ingredients": [
+         {
+          "name": "キャベツ乱切り（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "みかんなます",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "みかんなます（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 192.00kcal　蛋白質 6.50g　脂質 5.80g　炭水化物 29.20g　食塩相当量 1.90g",
+      "photo": "photos/897507c53753.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "松風焼き",
+        "method": "①凍ったままのほうれん草はゆでて水に取り、水気を絞る。\n②玉葱はみじん切りにする。\n③ボウルにひき肉、②、片栗粉、しょうゆ、みりん、みそを入れて粘り気がでるまで練る。\n④フライパンの大きさに合わせ、③を四角になる様にアルミホイルで包み、フライパンに入れて蓋をして焼き、食べやすい大きさに切り、①と共に盛る。\n\n◎松風焼きに焼き目が付きにくい場合は、アルミホイルをはがして、焼き目を付けてください。",
+        "ingredients": [
+         {
+          "name": "鶏ひき肉",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　片栗粉",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "1.3ｇ",
+          "qty3_raw": "小 2/3",
+          "qty1_parsed": {
+           "value": 1.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "ほうれん草（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "人参とツナの卵炒め",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～8分）。",
+        "ingredients": [
+         {
+          "name": "人参とツナの卵炒め（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "乳成分 卵"
+        ]
+       },
+       {
+        "name": "里芋のあえもの",
+        "method": "①凍ったままの里芋、コーンは共にゆで、水気をきる。\n②調味料を合わせ、①をあえる。",
+        "ingredients": [
+         {
+          "name": "里芋（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "カーネルコーン（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
+          }
+         },
+         {
+          "name": "　ごま油",
+          "qty1_raw": "1.3ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "すまし汁（花麩･わかめ）",
+        "method": "①鍋にだし汁、調味料を入れて煮立て、花麩、わかめを加えて煮る。",
+        "ingredients": [
+         {
+          "name": "花麩",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2コ"
+          }
+         },
+         {
+          "name": "乾燥カットわかめ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "5ｇ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
           },
           "own": true
          },
@@ -29320,6 +25081,18 @@ const COURSES = {
          },
          {
           "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
           "qty1_raw": "2ｇ",
           "qty3_raw": "小1",
           "qty1_parsed": {
@@ -29329,9 +25102,223 @@ const COURSES = {
            "raw": "2ｇ"
           },
           "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 242.00kcal　蛋白質 14.90g　脂質 12.90g　炭水化物 18.10g　食塩相当量 2.60g",
+      "photo": "photos/4a37028e6b78.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "メバルのホイル蒸し",
+        "method": "①凍ったままの魚に酒、塩を振っておく。\n②玉葱（みそ汁にも使用）は薄切りにする。\n③アルミホイルを広げて魚、凍ったままのブロッコリー、②をのせ、酒、しょうゆをかけ、バターをのせて包む。\n④フライパンに③を並べて水少々を入れ、蓋をして中火で魚に火が通るまで蒸し焼く。",
+        "ingredients": [
+         {
+          "name": "メバル切身（60ｇ）（冷凍）",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "1切"
+          }
          },
          {
-          "name": "　みりん",
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "ブロッコリー（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "3.3ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 3.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　バター又マーガリン",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "厚揚げとオクラのサラダ",
+        "method": "①凍ったままのオクラ、厚揚げは共にゆでて水気をきる。\n②味付けポン酢で①をあえる。",
+        "ingredients": [
+         {
+          "name": "厚揚げ（冷凍）",
+          "qty1_raw": "3コ",
+          "qty3_raw": "9コ",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "3コ"
+          }
+         },
+         {
+          "name": "オクラ刻み（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "　味付けポン酢",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "ひじきの煮もの",
+        "method": "①ひじきはたっぷりの水につけて戻す。\n②鍋にだし汁、調味料を入れて煮立て、ひじき、枝豆を加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "小芽ひじき",
+          "qty1_raw": "3.33ｇ",
+          "qty3_raw": "10ｇ",
+          "qty1_parsed": {
+           "value": 3.33,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3.33ｇ"
+          }
+         },
+         {
+          "name": "むき枝豆（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 1.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
           "qty1_raw": "4ｇ",
           "qty3_raw": "大 2/3",
           "qty1_parsed": {
@@ -29346,43 +25333,22 @@ const COURSES = {
         "allergens": []
        },
        {
-        "name": "菜の花のごまあえ",
-        "method": "①流水解凍する。",
+        "name": "みそ汁（じゃが芋・玉葱）",
+        "method": "①じゃが芋はいちょう切りにして水にさらし、玉葱（ホイル蒸しにも使用）は薄切りにする。\n②鍋にだし汁、①を入れて煮、みそを溶かし入れる。",
         "ingredients": [
          {
-          "name": "菜の花のごまあえ(冷凍)",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
+          "name": "じゃが芋",
+          "qty1_raw": "1/3コ",
+          "qty3_raw": "1コ",
           "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
+           "value": 0.3333333333333333,
+           "unit": "コ",
            "approx": false,
-           "raw": "30ｇ"
+           "raw": "1/3コ"
           }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 122.00kcal　蛋白質 11.40g　脂質 2.20g　炭水化物 14.40g　食塩相当量 1.70g",
-      "photo": "photos/7188c26b32bb.jpg"
-     }
-    },
-    "day_total": "エネルギー 415kcal\n蛋白質 23.2g\n脂質 16.3g\n炭水化物 48.2g\n食塩相当量 5.8g"
-   },
-   "2026-11-28": {
-    "short_label": "11/28（土）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "かぼちゃのそぼろ炒め",
-        "method": "①かぼちゃは薄切り、人参は半月又いちょう切りにする。\n②フライパンに油を熱して人参を炒め、ひき肉、かぼちゃを加えて更に炒め、調味料を加えて汁気がなくなるまで炒りつける。",
-        "ingredients": [
+         },
          {
-          "name": "鶏ひき肉",
+          "name": "玉葱",
           "qty1_raw": "20ｇ",
           "qty3_raw": "60ｇ",
           "qty1_parsed": {
@@ -29393,25 +25359,79 @@ const COURSES = {
           }
          },
          {
-          "name": "かぼちゃ（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
           "qty1_parsed": {
-           "value": 50.0,
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "50ｇ"
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 208.00kcal　蛋白質 18.40g　脂質 7.60g　炭水化物 18.80g　食塩相当量 3.70g",
+      "photo": "photos/f31b4f23cc2f.jpg"
+     }
+    },
+    "day_total": "エネルギー 642kcal\n蛋白質 39.8g\n脂質 26.3g\n炭水化物 66.1g\n食塩相当量 8.2g"
+   },
+   "2027-01-02": {
+    "short_label": "1/2（土）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "焼ちくわとれんこんの炒め煮",
+        "method": "①玉葱は薄切り、焼ちくわは縦半分に切って斜め切りにする。\n②鍋に油を熱して①、凍ったままのれんこんを炒め、だし汁、調味料を加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "焼ちくわ",
+          "qty1_raw": "1/3本",
+          "qty3_raw": "1本",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "本",
+           "approx": false,
+           "raw": "1/3本"
           }
          },
          {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
+          "name": "れんこん（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
           "qty1_parsed": {
-           "value": 10.0,
+           "value": 30.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "10ｇ"
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
           }
          },
          {
@@ -29427,7 +25447,553 @@ const COURSES = {
           "own": true
          },
          {
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          },
+          "own": true
+         },
+         {
           "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "スパゲティサラダ",
+        "method": "①スパゲティは半分に折り、塩少々を加えた熱湯で約7分ゆで（途中、コーンを加える）、水気をきる。\n②調味料で①をあえる。",
+        "ingredients": [
+         {
+          "name": "スパゲティ",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "カーネルコーン（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
+          }
+         },
+         {
+          "name": "　マヨネーズ",
+          "qty1_raw": "5.3ｇ",
+          "qty3_raw": "大1 1/3",
+          "qty1_parsed": {
+           "value": 5.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "みそ汁（焼麩・ほうれん草）",
+        "method": "①鍋にだし汁を入れて煮立て、焼麩、凍ったままのほうれん草を加えて煮、みそを溶かし入れる。",
+        "ingredients": [
+         {
+          "name": "焼麩",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2コ"
+          }
+         },
+         {
+          "name": "ほうれん草（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 240.00kcal　蛋白質 7.00g　脂質 10.00g　炭水化物 32.50g　食塩相当量 2.20g",
+      "photo": "photos/058d7de5d6d5.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "豚肉とごぼうの土佐煮",
+        "method": "①玉葱（すまし汁にも使用）は薄切りにする。\n②鍋に油を熱して豚肉、①、凍ったままのごぼうを炒め、だし汁、調味料を加えて蓋をして煮、ごぼうが柔らかくなったら削り節を加えて煮からめる。",
+        "ingredients": [
+         {
+          "name": "豚コマ",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         },
+         {
+          "name": "ささがき牛蒡（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "9ｇ",
+          "qty3_raw": "大1 1/2",
+          "qty1_parsed": {
+           "value": 9.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "9ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　削り節",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "適量",
+           "approx": false,
+           "raw": "適量"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "チンゲン菜の炒めもの",
+        "method": "①フライパンに油を熱し、ひき肉、凍ったままのチンゲン菜を炒め、調味料で調味する。",
+        "ingredients": [
+         {
+          "name": "鶏ひき肉",
+          "qty1_raw": "15ｇ",
+          "qty3_raw": "45ｇ",
+          "qty1_parsed": {
+           "value": 15.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "15ｇ"
+          }
+         },
+         {
+          "name": "チンゲン菜（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "カリフラワーの二色サラダ",
+        "method": "①凍ったままのカリフラワー、グリンピースは共にゆで、水気をきる。\n②お好みのドレッシングで①をあえる。",
+        "ingredients": [
+         {
+          "name": "カリフラワー（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "グリンピース（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　お好みのドレッシング",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "適量",
+           "approx": false,
+           "raw": "適量"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "すまし汁（とろろ昆布・玉葱）",
+        "method": "①玉葱（土佐煮にも使用）は薄切りにする。\n②鍋にだし汁、調味料、①を入れて煮、椀に盛り、とろろ昆布をのせる。",
+        "ingredients": [
+         {
+          "name": "とろろ昆布（粉末）",
+          "qty1_raw": "2/3袋",
+          "qty3_raw": "2袋",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "袋",
+           "approx": false,
+           "raw": "2/3袋"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 290.00kcal　蛋白質 17.10g　脂質 17.20g　炭水化物 19.30g　食塩相当量 2.80g",
+      "photo": "photos/98e09ffe0bc5.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "塩焼き鳥丼",
+        "method": "①玉葱は薄切り、鶏肉は食べやすく切る。\n②鶏がらスープの素、調味料は合わせておく。\n③フライパンに油を熱して①を炒め、②で調味する。\n④丼に温かいご飯を盛り、③をのせる。",
+        "ingredients": [
+         {
+          "name": "若鶏ムネ肉",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　鶏がらスープの素",
+          "qty1_raw": "少々",
+          "qty3_raw": "小 1/2",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "3.3ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 3.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
           "qty1_raw": "4ｇ",
           "qty3_raw": "大 2/3",
           "qty1_parsed": {
@@ -29439,7 +26005,237 @@ const COURSES = {
           "own": true
          },
          {
-          "name": "　みりん",
+          "name": "　塩",
+          "qty1_raw": "1.3ｇ",
+          "qty3_raw": "小 2/3",
+          "qty1_parsed": {
+           "value": 1.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　ごま油",
+          "qty1_raw": "1.3ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "白はんぺんといんげんのあえもの",
+        "method": "①白はんぺんは解凍して短冊切りにする。凍ったままのいんげんはゆで、水気をきる。\n②調味料を合わせ、①をあえる。",
+        "ingredients": [
+         {
+          "name": "白はんぺん（冷凍）",
+          "qty1_raw": "1/3枚",
+          "qty3_raw": "1枚",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "枚",
+           "approx": false,
+           "raw": "1/3枚"
+          }
+         },
+         {
+          "name": "いんげん（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "　ごま油",
+          "qty1_raw": "1.3ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "白菜の煮浸し",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～7分）。",
+        "ingredients": [
+         {
+          "name": "白菜の煮浸し（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "たぬき汁",
+        "method": "①鍋にだし汁を入れて煮立て、わかめを加えて煮、みそを溶かし入れ、食べる直前に揚げ玉を散らす。",
+        "ingredients": [
+         {
+          "name": "揚げ玉",
+          "qty1_raw": "1/3袋",
+          "qty3_raw": "1袋",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/3袋"
+          }
+         },
+         {
+          "name": "乾燥カットわかめ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "5ｇ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 えび"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 241.00kcal　蛋白質 17.20g　脂質 12.90g　炭水化物 14.70g　食塩相当量 3.90g",
+      "photo": "photos/b15bb41bc1d0.jpg"
+     }
+    },
+    "day_total": "エネルギー 771kcal\n蛋白質 41.3g\n脂質 40.1g\n炭水化物 66.5g\n食塩相当量 8.9g"
+   },
+   "2027-01-03": {
+    "short_label": "1/3（日）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "じゃが芋の炒めもの",
+        "method": "①じゃが芋は半月又いちょう切りにし、水にさらして固めにゆでる。玉葱（煮ものにも使用）は薄切りにする。\n②フライパンに油を熱して鶏肉、玉葱を炒め、じゃが芋を加えて更に炒め、調味料で調味する。",
+        "ingredients": [
+         {
+          "name": "若鶏コマ",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "じゃが芋",
+          "qty1_raw": "2/3コ",
+          "qty3_raw": "2コ",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2/3コ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
           "qty1_raw": "3ｇ",
           "qty3_raw": "大 1/2",
           "qty1_parsed": {
@@ -29454,11 +26250,11 @@ const COURSES = {
         "allergens": []
        },
        {
-        "name": "なすの生姜煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "name": "チンゲン菜の煮もの",
+        "method": "①玉葱（炒めものにも使用）は薄切りにする。\n②鍋にだし汁、調味料、①を入れて煮立て、凍ったままのチンゲン菜を加えて蓋をして煮る。",
         "ingredients": [
          {
-          "name": "なすの生姜煮（冷凍）",
+          "name": "チンゲン菜（冷凍）",
           "qty1_raw": "40ｇ",
           "qty3_raw": "120ｇ",
           "qty1_parsed": {
@@ -29467,11 +26263,700 @@ const COURSES = {
            "approx": false,
            "raw": "40ｇ"
           }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "40ｍｌ",
+          "qty3_raw": "120ｍｌ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "40ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "鶏がらスープ（春雨・グリンピース）",
+        "method": "①鍋に水、鶏がらスープの素を入れて煮立て、春雨、グリンピースを加えて約4分煮、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "春雨",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "グリンピース（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　鶏がらスープの素",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 159.00kcal　蛋白質 7.20g　脂質 5.30g　炭水化物 23.00g　食塩相当量 1.60g",
+      "photo": "photos/22da01f5c3e4.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "骨取りたらフライ",
+        "method": "①コーンはゆでて水気をきる。\n②フライパンに多めの油（1cmくらい）を熱し、凍ったままのフライを揚げ焼き、①を添える。",
+        "ingredients": [
+         {
+          "name": "骨取りたらフライ（冷凍）",
+          "qty1_raw": "2切",
+          "qty3_raw": "6切",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "2切"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "適量",
+           "approx": false,
+           "raw": "適量"
+          },
+          "own": true
+         },
+         {
+          "name": "カーネルコーン（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
+          }
          }
         ],
         "allergens": [
          "小麦"
         ]
+       },
+       {
+        "name": "ほぐし鶏と小松菜のサラダ",
+        "method": "①鶏肉は厚みを平均にして酒を加えた熱湯でゆでて、手で裂く。\n②凍ったままの小松菜はゆでて水に取り、水気を絞る。\n③調味料を合わせ、①、②をあえる。",
+        "ingredients": [
+         {
+          "name": "若鶏ムネ肉",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "小松菜（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.5ｇ",
+          "qty3_raw": "小 1/4",
+          "qty1_parsed": {
+           "value": 0.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　ｵﾘｰﾌﾞ油又ｻﾗﾀﾞ油",
+          "qty1_raw": "2.6ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 2.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酢",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "オクラのさっと煮",
+        "method": "①玉葱は薄切りにする。\n②鍋にだし汁、調味料、①を入れて煮立て、凍ったままのオクラを加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "オクラ刻み（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "40ｍｌ",
+          "qty3_raw": "120ｍｌ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "40ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "スープ（シェルマカロニ・パセリ）",
+        "method": "①鍋に水、コンソメ、酒を入れて煮立て、シェルマカロニを加えて約10分煮、塩、こしょうで味を調え、パセリを散らす。",
+        "ingredients": [
+         {
+          "name": "シェルマカロニ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "乾燥パセリ",
+          "qty1_raw": "1/3袋",
+          "qty3_raw": "1袋",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/3袋"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　コンソメ",
+          "qty1_raw": "1.1ｇ",
+          "qty3_raw": "2/3コ",
+          "qty1_parsed": {
+           "value": 1.1,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 279.00kcal　蛋白質 18.30g　脂質 12.60g　炭水化物 21.50g　食塩相当量 2.40g",
+      "photo": "photos/fa85e28ca453.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "豚肉の甘酢焼き",
+        "method": "①凍ったままのほうれん草はゆでて水に取り、水気を絞る。\n②豚肉は食べやすく切り、塩、こしょうを振る。\n③さとう、酢、しょうゆ、みりんを合わせておく。\n④フライパンに油を熱して、豚肉を焼き、火が通ったら③を加えてからめて器に盛り、①を添える。",
+        "ingredients": [
+         {
+          "name": "豚切り落とし肉",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "0.6ｇ",
+          "qty3_raw": "小 2/3",
+          "qty1_parsed": {
+           "value": 0.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酢",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "ほうれん草（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "ツナとブロッコリーの煮もの",
+        "method": "①ツナフレーク油漬は油をきっておく。\n②鍋にだし汁、調味料を入れて煮立て、①、凍ったままのブロッコリーを加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "ツナフレーク油漬（70g）",
+          "qty1_raw": "1/3コ",
+          "qty3_raw": "1コ",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1/3コ"
+          }
+         },
+         {
+          "name": "ブロッコリー（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "おからサラダ",
+        "method": "①鍋におからパウダー、水を入れて弱火で水気がなくなるまで炒り、冷ましておく。\n②枝豆はゆでて水気をきる。\n③マヨネーズで①、②をあえ、塩、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "おからパウダー",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "15ｇ",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "20ｍｌ",
+          "qty3_raw": "60ｍｌ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "20ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "むき枝豆（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　マヨネーズ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
        },
        {
         "name": "みそ汁（焼麩・玉葱）",
@@ -29529,698 +27014,21 @@ const COURSES = {
         ]
        }
       ],
-      "nutrition": "エネルギー 154.00kcal　蛋白質 6.90g　脂質 6.90g　炭水化物 18.40g　食塩相当量 1.60g",
-      "photo": "photos/3e941dd326be.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "あじのみりん焼き",
-        "method": "①凍ったままのカリフラワーはゆで、水気をきる。\n②魚は凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10分）、①を添える。",
-        "ingredients": [
-         {
-          "name": "あじみりん焼き(冷凍)",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
-         },
-         {
-          "name": "カリフラワー（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "チンゲン菜の煮もの",
-        "method": "①人参は半月又いちょう切りにする。\n②鍋にだし汁、調味料、①を入れて煮立て、凍ったままのチンゲン菜を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "チンゲン菜（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "60ｍｌ",
-          "qty3_raw": "180ｍｌ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "60ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "金時豆",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "金時豆煮（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 154.00kcal　蛋白質 11.40g　脂質 1.90g　炭水化物 20.50g　食塩相当量 1.40g",
-      "photo": "photos/8c5dea0fa773.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "鶏肉の照り煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約18～20分）。",
-        "ingredients": [
-         {
-          "name": "鶏肉の照り煮（冷凍）",
-          "qty1_raw": "100ｇ",
-          "qty3_raw": "300ｇ",
-          "qty1_parsed": {
-           "value": 100.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "100ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "キャベツの炒めもの",
-        "method": "①キャベツは食べやすく切り、玉葱は薄切り、ちくわは縦半分に切って斜め切りにする。\n②フライパンにバターを熱して玉葱を炒め、ちくわ、キャベツを炒め、しょうゆで調味する。",
-        "ingredients": [
-         {
-          "name": "ちくわ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "キャベツ（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　バター又マーガリン",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "青菜のくるみあえ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
-         {
-          "name": "青菜のくるみあえ（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 くるみ"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 232.00kcal　蛋白質 12.90g　脂質 12.20g　炭水化物 18.40g　食塩相当量 1.70g",
-      "photo": "photos/cb1f8a560273.jpg"
+      "nutrition": "エネルギー 348.00kcal　蛋白質 21.20g　脂質 23.00g　炭水化物 15.30g　食塩相当量 3.30g",
+      "photo": "photos/be5471c9d051.jpg"
      }
     },
-    "day_total": "エネルギー 540kcal\n蛋白質 31.2g\n脂質 21.0g\n炭水化物 57.3g\n食塩相当量 4.7g"
-   },
-   "2026-11-29": {
-    "short_label": "11/29（日）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "チャンプルー",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12分）。",
-        "ingredients": [
-         {
-          "name": "チャンプルー（冷凍）",
-          "qty1_raw": "56ｇ",
-          "qty3_raw": "168ｇ",
-          "qty1_parsed": {
-           "value": 56.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "56ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "胡瓜のあえもの",
-        "method": "①胡瓜は小口切りにし、塩もみして水気を絞る。玉葱は薄切りにし、ゆでて水気を絞る。\n②調味料で①をあえる。",
-        "ingredients": [
-         {
-          "name": "胡瓜（冷蔵）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　ごま油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（オクラ・人参）",
-        "method": "①人参はいちょう切りにする。\n②鍋にだし汁、①を入れて煮立て、凍ったままのオクラを加えて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "オクラ刻み（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 114.00kcal　蛋白質 4.10g　脂質 6.10g　炭水化物 12.60g　食塩相当量 1.70g",
-      "photo": "photos/453d50974acf.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "焼き鳥丼",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約15分）、温かいご飯にのせる。",
-        "ingredients": [
-         {
-          "name": "炭火焼鶏モモ肉(タレ付)(冷凍)",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "いんげんの炒めもの",
-        "method": "①人参は半月又いちょう切り、油揚げは短冊切りにする。\n②フライパンに油を熱して人参を炒め、油揚げ、凍ったままのいんげんを加えて更に炒め、調味料で調味する。",
-        "ingredients": [
-         {
-          "name": "油揚げ",
-          "qty1_raw": "1/3枚",
-          "qty3_raw": "1枚",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "枚",
-           "approx": false,
-           "raw": "1/3枚"
-          }
-         },
-         {
-          "name": "いんげん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "ほうれん草と人参の白あえ",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "ほうれん草と人参の白和え(冷凍)",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 241.00kcal　蛋白質 18.80g　脂質 13.50g　炭水化物 12.60g　食塩相当量 2.30g",
-      "photo": "photos/b76779ee9c20.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "エビカツ＆ピザ風味コロッケ",
-        "method": "①コーンはゆでて水気をきる。\n②エビカツとピザ風味コロッケは凍ったまま袋ごと沸騰したお湯に入れ、加熱し（エビカツ5人用約10～15分、ピザ風味コロッケ5人用約15分）、器に盛り、ソースをかけ、①を添える。",
-        "ingredients": [
-         {
-          "name": "エビカツ(油調済)(冷凍)",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         },
-         {
-          "name": "ピザ風味コロッケ（油調済）（冷凍）",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         },
-         {
-          "name": "　ソース",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "カーネルコーン（冷凍）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 えび 小麦"
-        ]
-       },
-       {
-        "name": "ブロッコリーの煮もの",
-        "method": "①玉葱は薄切り、かに風味かまぼこは半分に切ってほぐす。\n②鍋にだし汁、調味料、玉葱を入れて煮立て、かに風味かまぼこ、凍ったままのブロッコリーを加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "かに風味かまぼこ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "ブロッコリー（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 1.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵 かに"
-        ]
-       },
-       {
-        "name": "小松菜のお浸し",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "小松菜のおひたし(冷凍)",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 195.00kcal　蛋白質 8.30g　脂質 4.80g　炭水化物 30.90g　食塩相当量 2.30g",
-      "photo": "photos/5ba9c35ad44b.jpg"
-     }
-    },
-    "day_total": "エネルギー 550kcal\n蛋白質 31.2g\n脂質 24.4g\n炭水化物 56.1g\n食塩相当量 6.3g"
-   },
+    "day_total": "エネルギー 786kcal\n蛋白質 46.7g\n脂質 40.9g\n炭水化物 59.8g\n食塩相当量 7.3g"
+   }
+  }
+ },
+ "kantan": {
+  "label": "簡単おかず",
+  "color": "FFC000",
+  "has_recipe": true,
+  "global_note": "※ご飯の栄養量は含まれません　※写真は盛付例です ※使用の魚はすべて「骨取り魚」となりますが、小骨が取りきれていない場合がございますので、ご注意ください。 ",
+  "seasonal_note": null,
+  "days": {
    "2026-11-30": {
     "short_label": "11/30（月）",
     "meals": {
@@ -41997,45 +38805,192 @@ const COURSES = {
      }
     },
     "day_total": "エネルギー 625kcal\n蛋白質 38.6g\n脂質 29.2g\n炭水化物 53.0g\n食塩相当量 5.6g"
-   }
-  }
- },
- "chokantan": {
-  "label": "超簡単おかず",
-  "color": "FF9966",
-  "has_recipe": true,
-  "global_note": "※ご飯の栄養量は含まれません　※写真は盛付例です ※使用の魚はすべて「骨取り魚」となりますが、小骨が取りきれていない場合がございますので、ご注意ください。 ",
-  "seasonal_note": null,
-  "days": {
-   "2026-11-23": {
-    "short_label": "11/23（月）",
+   },
+   "2026-12-28": {
+    "short_label": "12/28（月）",
     "meals": {
      "朝食": {
       "dishes": [
        {
-        "name": "豆腐ナゲット",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10～12分）、ケチャップをかける。",
+        "name": "ウインナー",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
         "ingredients": [
          {
-          "name": "豆腐入りナゲット（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
+          "name": "皮なしウインナー(冷凍)",
+          "qty1_raw": "2本",
+          "qty3_raw": "6本",
           "qty1_parsed": {
-           "value": 40.0,
+           "value": 2.0,
+           "unit": "本",
+           "approx": false,
+           "raw": "2本"
+          }
+         }
+        ],
+        "allergens": [
+         "乳成分"
+        ]
+       },
+       {
+        "name": "オクラの洋風煮",
+        "method": "①玉葱は薄切りにする。\n②鍋に水、コンソメ、①を入れて煮立て、凍ったままのオクラを加えて蓋をして煮、塩、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "オクラ刻み（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "40ｇ"
+           "raw": "30ｇ"
           }
          },
          {
-          "name": "　トマトケチャップ",
-          "qty1_raw": "12ｇ",
-          "qty3_raw": "大2",
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
           "qty1_parsed": {
-           "value": 12.0,
+           "value": 20.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "12ｇ"
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "60ｍｌ",
+          "qty3_raw": "180ｍｌ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "60ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　コンソメ",
+          "qty1_raw": "1.1ｇ",
+          "qty3_raw": "2/3コ",
+          "qty1_parsed": {
+           "value": 1.1,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "ミネストローネ",
+        "method": "①鍋に水、コンソメを加えて煮立て、マカロニ、枝豆を加えて約4分煮、ケチャップ、塩、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "マカロニ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "むき枝豆（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　コンソメ",
+          "qty1_raw": "1.1ｇ",
+          "qty3_raw": "2/3コ",
+          "qty1_parsed": {
+           "value": 1.1,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　トマトケチャップ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
           },
           "own": true
          }
@@ -42043,13 +38998,39 @@ const COURSES = {
         "allergens": [
          "小麦"
         ]
+       }
+      ],
+      "nutrition": "エネルギー 189.00kcal　蛋白質 7.30g　脂質 13.00g　炭水化物 12.80g　食塩相当量 2.60g",
+      "photo": "photos/14d4413eccea.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "さばのカレー煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8分）。",
+        "ingredients": [
+         {
+          "name": "さばカレー煮（冷凍）",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "1切"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
        },
        {
-        "name": "切干大根とわかめの酢のもの",
+        "name": "キャベツのツナあえ",
         "method": "①流水解凍する。",
         "ingredients": [
          {
-          "name": "切干大根とわかめの酢のもの（冷凍）",
+          "name": "キャベツのツナあえ（冷凍）",
           "qty1_raw": "50ｇ",
           "qty3_raw": "150ｇ",
           "qty1_parsed": {
@@ -42065,11 +39046,22 @@ const COURSES = {
         ]
        },
        {
-        "name": "ブロッコリーのくるみあえ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "name": "小松菜のバターソテー",
+        "method": "①玉葱は薄切りにする。\n②フライパンにバターを熱して玉葱を炒め、凍ったままの小松菜を加えて更に炒め、調味料で調味する。",
         "ingredients": [
          {
-          "name": "ブロッコリーのくるみあえ（冷凍）",
+          "name": "小松菜（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
           "qty1_raw": "20ｇ",
           "qty3_raw": "60ｇ",
           "qty1_parsed": {
@@ -42078,24 +39070,58 @@ const COURSES = {
            "approx": false,
            "raw": "20ｇ"
           }
+         },
+         {
+          "name": "　バター又マーガリン",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
          }
         ],
-        "allergens": [
-         "小麦 くるみ"
-        ]
+        "allergens": []
        }
       ],
-      "nutrition": "エネルギー 179.00kcal　蛋白質 7.60g　脂質 8.30g　炭水化物 19.90g　食塩相当量 2.00g",
-      "photo": "photos/6c8642202ce3.jpg"
+      "nutrition": "エネルギー 154.00kcal　蛋白質 10.70g　脂質 9.50g　炭水化物 7.90g　食塩相当量 1.60g",
+      "photo": "photos/2c5ab7c4ac51.jpg"
      },
-     "昼食": {
+     "夕食": {
       "dishes": [
        {
-        "name": "豚から揚げ黒酢炒め",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "name": "豚肉と野菜の蒲焼風",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約18～20分）。",
         "ingredients": [
          {
-          "name": "豚唐の黒酢炒め（冷凍）",
+          "name": "豚肉と野菜の蒲焼風(冷凍)",
           "qty1_raw": "100ｇ",
           "qty3_raw": "300ｇ",
           "qty1_parsed": {
@@ -42107,15 +39133,15 @@ const COURSES = {
          }
         ],
         "allergens": [
-         "小麦 乳成分"
+         "小麦"
         ]
        },
        {
-        "name": "じゃが芋の金平風",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "name": "大根とベーコンの洋風煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
         "ingredients": [
          {
-          "name": "じゃが芋の金平風（冷凍）",
+          "name": "大根とベーコンの洋風煮（冷凍）",
           "qty1_raw": "50ｇ",
           "qty3_raw": "150ｇ",
           "qty1_parsed": {
@@ -42127,50 +39153,13 @@ const COURSES = {
          }
         ],
         "allergens": [
-         "小麦"
+         "小麦 乳成分 卵"
         ]
        },
        {
-        "name": "いんげんのごまあえ",
-        "method": "①流水解凍する。",
+        "name": "カリフラワーのマリネ",
+        "method": "①凍ったままのカリフラワー、ミックスベジタブルは共にゆで、水気をきる。\n②調味料を合わせ、①をあえる。",
         "ingredients": [
-         {
-          "name": "いんげんのごまあえ(冷凍)",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 172.00kcal　蛋白質 5.70g　脂質 5.90g　炭水化物 23.70g　食塩相当量 1.80g",
-      "photo": "photos/3db814d2293f.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "さばの塩焼き",
-        "method": "①凍ったままのカリフラワーはゆで、水気をきる。\n②魚は凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約8分）、①を添える。",
-        "ingredients": [
-         {
-          "name": "さば塩焼き（調理済）(冷凍)",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
-         },
          {
           "name": "カリフラワー（冷凍）",
           "qty1_raw": "40ｇ",
@@ -42181,23 +39170,182 @@ const COURSES = {
            "approx": false,
            "raw": "40ｇ"
           }
+         },
+         {
+          "name": "ミックスベジタブル（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
+          }
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酢",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　ｵﾘｰﾌﾞ油又ｻﾗﾀﾞ油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 218.00kcal　蛋白質 9.20g　脂質 11.20g　炭水化物 22.30g　食塩相当量 1.30g",
+      "photo": "photos/26fa818b888a.jpg"
+     }
+    },
+    "day_total": "エネルギー 561kcal\n蛋白質 27.2g\n脂質 33.7g\n炭水化物 43.0g\n食塩相当量 5.5g"
+   },
+   "2026-12-29": {
+    "short_label": "12/29（火）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "豚肉とれんこんの炒めもの",
+        "method": "①フライパンに油を熱して豚肉、凍ったままのれんこん、グリンピースを炒め、塩、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "豚コマ",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "れんこん（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "グリンピース（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
          }
         ],
         "allergens": []
        },
        {
-        "name": "かぼちゃのそぼろ煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10～12分）。",
+        "name": "かぼちゃの煮もの",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
         "ingredients": [
          {
-          "name": "かぼちゃのそぼろ煮(冷凍)",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
+          "name": "かぼちゃの煮物(冷凍)",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
           "qty1_parsed": {
-           "value": 60.0,
+           "value": 40.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "60ｇ"
+           "raw": "40ｇ"
           }
          }
         ],
@@ -42206,63 +39354,247 @@ const COURSES = {
         ]
        },
        {
-        "name": "菜の花の辛し和え",
-        "method": "①流水解凍する。",
+        "name": "みそ汁（わかめ・玉葱）",
+        "method": "①玉葱は薄切りにする。\n②鍋にだし汁、①を入れて煮立て、わかめを加えて煮、みそを溶かし入れる。",
         "ingredients": [
          {
-          "name": "菜の花の辛し和え(冷凍)",
-          "qty1_raw": "35ｇ",
-          "qty3_raw": "105ｇ",
+          "name": "乾燥カットわかめ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "5ｇ",
           "qty1_parsed": {
-           "value": 35.0,
+           "value": 1.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "35ｇ"
+           "raw": "1ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 158.00kcal　蛋白質 6.90g　脂質 7.40g　炭水化物 17.80g　食塩相当量 1.40g",
+      "photo": "photos/92df0e057ab8.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "鶏肉野菜巻フライ＆ピザ風味コロッケ",
+        "method": "①コーンはゆでて水気をきる。\n②鶏肉野菜巻きフライとピザ風味コロッケは凍ったまま袋ごと沸騰したお湯に入れ、加熱し（鶏肉野菜巻きフライ5人用約10～15分、ピザ風味コロッケ5人用約15分）、器に盛り、ソースをかけ、①を添える。",
+        "ingredients": [
+         {
+          "name": "鶏肉野菜巻きフライ（油調済み）（冷凍）",
+          "qty1_raw": "1コ",
+          "qty3_raw": "3コ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1コ"
+          }
+         },
+         {
+          "name": "ピザ風味コロッケ（油調済）（冷凍）",
+          "qty1_raw": "1コ",
+          "qty3_raw": "3コ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1コ"
+          }
+         },
+         {
+          "name": "　ソース",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "カーネルコーン（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
           }
          }
         ],
         "allergens": [
-         "小麦"
+         "小麦 小麦"
+        ]
+       },
+       {
+        "name": "ほうれん草のコンソメ煮",
+        "method": "①玉葱は薄切りにする。\n②鍋に水、コンソメ、①を入れて煮立て、凍ったままのほうれん草を加えて蓋をして煮、塩、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "ほうれん草（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "60ｍｌ",
+          "qty3_raw": "180ｍｌ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "60ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　コンソメ",
+          "qty1_raw": "1.1ｇ",
+          "qty3_raw": "2/3コ",
+          "qty1_parsed": {
+           "value": 1.1,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "ひじきとくわいのサラダ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "ひじきとくわいのサラダ（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
         ]
        }
       ],
-      "nutrition": "エネルギー 213.00kcal　蛋白質 11.90g　脂質 13.40g　炭水化物 13.80g　食塩相当量 1.80g",
-      "photo": "photos/366f842e16d8.jpg"
-     }
-    },
-    "day_total": "エネルギー 564kcal\n蛋白質 25.2g\n脂質 27.6g\n炭水化物 57.4g\n食塩相当量 5.6g"
-   },
-   "2026-11-24": {
-    "short_label": "11/24（火）",
-    "meals": {
-     "朝食": {
+      "nutrition": "エネルギー 223.00kcal　蛋白質 8.10g　脂質 10.90g　炭水化物 24.80g　食塩相当量 2.10g",
+      "photo": "photos/de4ef09b2f65.jpg"
+     },
+     "夕食": {
       "dishes": [
        {
-        "name": "肉団子の白味噌煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～7分）。",
+        "name": "あじの生姜煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
         "ingredients": [
          {
-          "name": "肉団子の白味噌煮（冷凍）",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
+          "name": "あじの生姜煮（冷凍）",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
           "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｇ",
+           "value": 1.0,
+           "unit": "切",
            "approx": false,
-           "raw": "60ｇ"
+           "raw": "1切"
           }
          }
         ],
         "allergens": [
-         "小麦 乳成分"
+         "小麦"
         ]
        },
        {
-        "name": "甘酢あえ",
-        "method": "①流水解凍する。",
+        "name": "油揚げとザーサイ煮",
+        "method": "①流水解凍する。※温める場合は、凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～7分）。",
         "ingredients": [
          {
-          "name": "甘酢あえ（冷凍）",
+          "name": "油揚げとザーサイ煮（冷凍）",
           "qty1_raw": "50ｇ",
           "qty3_raw": "150ｇ",
           "qty1_parsed": {
@@ -42278,28 +39610,262 @@ const COURSES = {
         ]
        },
        {
-        "name": "れんこんサラダ",
+        "name": "里芋のあえもの",
+        "method": "①凍ったままの里芋、枝豆は共にゆで、水気をきる。\n②調味料を合わせ、①をあえる。",
+        "ingredients": [
+         {
+          "name": "里芋（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "むき枝豆（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　ごま油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 171.00kcal　蛋白質 12.10g　脂質 9.10g　炭水化物 10.10g　食塩相当量 1.80g",
+      "photo": "photos/e373c47e3c51.jpg"
+     }
+    },
+    "day_total": "エネルギー 552kcal\n蛋白質 27.1g\n脂質 27.4g\n炭水化物 52.7g\n食塩相当量 5.3g"
+   },
+   "2026-12-30": {
+    "short_label": "12/30（水）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "白はんぺんとオクラの煮もの",
+        "method": "①玉葱は薄切り、白はんぺんは解凍して短冊切りにする。\n②鍋にだし汁、調味料、玉葱を入れて煮立て、白はんぺん、凍ったままのオクラを加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "白はんぺん（冷凍）",
+          "qty1_raw": "1/3枚",
+          "qty3_raw": "1枚",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "枚",
+           "approx": false,
+           "raw": "1/3枚"
+          }
+         },
+         {
+          "name": "オクラ刻み（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "40ｍｌ",
+          "qty3_raw": "120ｍｌ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "40ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 1.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "胡瓜の浅漬け",
         "method": "①流水解凍する。",
         "ingredients": [
          {
-          "name": "れんこんサラダ（冷凍）",
-          "qty1_raw": "35ｇ",
-          "qty3_raw": "105ｇ",
+          "name": "胡瓜の浅漬け（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
           "qty1_parsed": {
-           "value": 35.0,
+           "value": 20.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "35ｇ"
+           "raw": "20ｇ"
           }
          }
         ],
         "allergens": [
-         "小麦 乳成分 卵 かに"
+         "小麦 卵 かに"
+        ]
+       },
+       {
+        "name": "すまし汁（とろろ昆布・チンゲン菜）",
+        "method": "①鍋にだし汁、調味料を入れて煮立て、凍ったままのチンゲン菜を加えて煮、椀に盛り、とろろ昆布をのせる。",
+        "ingredients": [
+         {
+          "name": "とろろ昆布（粉末）",
+          "qty1_raw": "2/3袋",
+          "qty3_raw": "2袋",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "袋",
+           "approx": false,
+           "raw": "2/3袋"
+          }
+         },
+         {
+          "name": "チンゲン菜（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
         ]
        }
       ],
-      "nutrition": "エネルギー 143.00kcal　蛋白質 6.70g　脂質 3.80g　炭水化物 21.20g　食塩相当量 1.40g",
-      "photo": "photos/7b19798d3399.jpg"
+      "nutrition": "エネルギー 77.00kcal　蛋白質 3.90g　脂質 0.20g　炭水化物 14.60g　食塩相当量 2.30g",
+      "photo": "photos/cb21d79de962.jpg"
      },
      "昼食": {
       "dishes": [
@@ -42322,475 +39888,18 @@ const COURSES = {
         "allergens": []
        },
        {
-        "name": "厚揚げのおかか煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
-         {
-          "name": "厚揚げのおかか煮（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "刻み大根の梅肉あえ",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "刻み大根の梅肉和え（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 106.00kcal　蛋白質 8.20g　脂質 3.10g　炭水化物 11.40g　食塩相当量 1.50g",
-      "photo": "photos/45dce5935084.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "チキンカツ煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約7～8分）。",
-        "ingredients": [
-         {
-          "name": "チキンカツ煮（冷凍）",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "ブロッコリーのくず煮",
+        "name": "肉団子の白味噌煮",
         "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～7分）。",
         "ingredients": [
          {
-          "name": "ブロッコリーのくず煮（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
+          "name": "肉団子の白味噌煮（冷凍）",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
           "qty1_parsed": {
-           "value": 50.0,
+           "value": 60.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分 卵"
-        ]
-       },
-       {
-        "name": "モロヘイヤのお浸し",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "モロヘイヤのお浸し(冷凍)",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 128.00kcal　蛋白質 6.20g　脂質 5.10g　炭水化物 15.10g　食塩相当量 1.40g",
-      "photo": "photos/c52262fa0f37.jpg"
-     }
-    },
-    "day_total": "エネルギー 377kcal\n蛋白質 21.1g\n脂質 12.0g\n炭水化物 47.7g\n食塩相当量 4.3g"
-   },
-   "2026-11-25": {
-    "short_label": "11/25（水）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "なすのそぼろ煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
-         {
-          "name": "なすのそぼろ煮（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "金時人参入りなます",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "金時人参入りなます（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "黒豆",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "黒豆煮（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 186.00kcal　蛋白質 4.50g　脂質 7.80g　炭水化物 24.50g　食塩相当量 1.40g",
-      "photo": "photos/9161c0f100e4.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "炭火焼き風チキン",
-        "method": "①凍ったままのいんげんをゆで、水気をきる。\n②チキンは凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10～12分）、①を添える。",
-        "ingredients": [
-         {
-          "name": "グリルチキン（炭火焼き風）（冷凍）",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "いんげん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "コーンコロッケ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約15分）。",
-        "ingredients": [
-         {
-          "name": "コーンコロッケ（油調済）（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "春菊と油揚げのあえもの",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "春菊と油揚げの和え物（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 240.00kcal　蛋白質 17.80g　脂質 10.90g　炭水化物 17.00g　食塩相当量 1.50g",
-      "photo": "photos/f40ddf6b9ef0.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "ブリの生姜煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8分）。",
-        "ingredients": [
-         {
-          "name": "ブリ生姜煮（冷凍）",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "野菜と高野豆腐のうま煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
-        "ingredients": [
-         {
-          "name": "野菜と高野豆腐のうま煮（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "胡瓜めかぶ",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "胡瓜めかぶ（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 136.00kcal　蛋白質 9.60g　脂質 7.40g　炭水化物 10.30g　食塩相当量 1.70g",
-      "photo": "photos/cc9651af51a2.jpg"
-     }
-    },
-    "day_total": "エネルギー 562kcal\n蛋白質 31.9g\n脂質 26.1g\n炭水化物 51.8g\n食塩相当量 4.6g"
-   },
-   "2026-11-26": {
-    "short_label": "11/26（木）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "ミートオムレツ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約5～7分）。",
-        "ingredients": [
-         {
-          "name": "ミートオムレツ(冷凍)",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分 卵"
-        ]
-       },
-       {
-        "name": "いんげんの洋風あえ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
-         {
-          "name": "いんげんの洋風あえ（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "ブロッコリーのナムル",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "ブロッコリーのナムル（冷凍）",
-          "qty1_raw": "35ｇ",
-          "qty3_raw": "105ｇ",
-          "qty1_parsed": {
-           "value": 35.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "35ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 卵 かに"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 129.00kcal　蛋白質 5.40g　脂質 4.30g　炭水化物 10.00g　食塩相当量 1.20g",
-      "photo": "photos/424e4429a000.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "豚肉と大根のみそ煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約18～20分）。",
-        "ingredients": [
-         {
-          "name": "豚肉と大根のみそ煮（冷凍）",
-          "qty1_raw": "100ｇ",
-          "qty3_raw": "300ｇ",
-          "qty1_parsed": {
-           "value": 100.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "100ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "焼売",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用8～10分）。",
-        "ingredients": [
-         {
-          "name": "シューマイ（冷凍）",
-          "qty1_raw": "2コ",
-          "qty3_raw": "6コ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2コ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "豆腐干の中華あんかけ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6分）。",
-        "ingredients": [
-         {
-          "name": "豆腐干の中華あんかけ（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 179.00kcal　蛋白質 12.10g　脂質 9.10g　炭水化物 13.50g　食塩相当量 1.40g",
-      "photo": "photos/a3f6507fbebe.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "新宿中村屋ビーフカレーライス",
-        "method": "①袋ごと沸騰したお湯に入れ、加熱する（約5～7分）。\n②①を温かいご飯にかける。",
-        "ingredients": [
-         {
-          "name": "新宿中村屋プチカレービーフマイルド（120g）",
-          "qty1_raw": "1袋",
-          "qty3_raw": "3袋",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1袋"
+           "raw": "60ｇ"
           }
          }
         ],
@@ -42799,149 +39908,11 @@ const COURSES = {
         ]
        },
        {
-        "name": "ビーフンと野菜の炒め煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10～12分）。",
+        "name": "小松菜のあえもの",
+        "method": "①玉葱は薄切りにしてゆで（途中、凍ったままの小松菜を加える）、水に取って水気を絞る。\n②調味料を合わせ、①をあえる。",
         "ingredients": [
          {
-          "name": "ビーフンと野菜の炒め煮（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分 卵"
-        ]
-       },
-       {
-        "name": "オクラの信田あえ",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "オクラの信田あえ(冷凍）",
-          "qty1_raw": "25ｇ",
-          "qty3_raw": "75ｇ",
-          "qty1_parsed": {
-           "value": 25.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "25ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 224.00kcal　蛋白質 8.80g　脂質 12.30g　炭水化物 20.20g　食塩相当量 2.60g ※麺の栄養量を含む",
-      "photo": "photos/2e7d18a58853.jpg"
-     }
-    },
-    "day_total": "エネルギー 532kcal\n蛋白質 26.3g\n脂質 25.7g\n炭水化物 43.7g\n食塩相当量 5.2g"
-   },
-   "2026-11-27": {
-    "short_label": "11/27（金）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "春雨の炒めもの",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12分）。",
-        "ingredients": [
-         {
-          "name": "春雨の炒めもの（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "白菜の煮浸し",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～7分）。",
-        "ingredients": [
-         {
-          "name": "白菜の煮浸し（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "春菊とピーナッツのあえもの",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "春菊とピーナッツの和え物(冷凍)",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 落花生"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 87.00kcal　蛋白質 3.50g　脂質 2.90g　炭水化物 13.30g　食塩相当量 1.20g",
-      "photo": "photos/30cfb2a24e23.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "牛肉と野菜のジェノベーゼソース",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約18～20分）。",
-        "ingredients": [
-         {
-          "name": "牛肉と野菜のジェノベーゼソース(冷凍)",
-          "qty1_raw": "100ｇ",
-          "qty3_raw": "300ｇ",
-          "qty1_parsed": {
-           "value": 100.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "100ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "冬瓜の生姜あんかけ",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "冬瓜の生姜あんかけ(冷凍)",
+          "name": "小松菜（冷凍）",
           "qty1_raw": "40ｇ",
           "qty3_raw": "120ｇ",
           "qty1_parsed": {
@@ -42950,62 +39921,154 @@ const COURSES = {
            "approx": false,
            "raw": "40ｇ"
           }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "なすのおかかあえ",
-        "method": "①流水解凍する。",
-        "ingredients": [
+         },
          {
-          "name": "なすのおかか和え（冷凍）",
-          "qty1_raw": "31ｇ",
-          "qty3_raw": "93ｇ",
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
           "qty1_parsed": {
-           "value": 31.0,
+           "value": 20.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "31ｇ"
+           "raw": "20ｇ"
           }
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酢",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　ｵﾘｰﾌﾞ油又ｻﾗﾀﾞ油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
          }
         ],
-        "allergens": [
-         "小麦"
-        ]
+        "allergens": []
        }
       ],
-      "nutrition": "エネルギー 191.00kcal　蛋白質 5.40g　脂質 11.30g　炭水化物 19.00g　食塩相当量 1.60g ※麺の栄養量を含む・汁の塩分は1/2で算出",
-      "photo": "photos/16567fe8acbf.jpg"
+      "nutrition": "エネルギー 185.00kcal　蛋白質 12.70g　脂質 6.90g　炭水化物 18.10g　食塩相当量 1.70g",
+      "photo": "photos/2f3623afc636.jpg"
      },
      "夕食": {
       "dishes": [
        {
-        "name": "白身魚のピカタ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。\n②マヨネーズ、しょうゆを合わせる。\n③①を器に盛り、②をかける。",
+        "name": "牛丼",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約7分）、温かいご飯にのせる。",
         "ingredients": [
          {
-          "name": "白身魚のピカタ（冷凍）",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
+          "name": "牛丼（冷凍）",
+          "qty1_raw": "76ｇ",
+          "qty3_raw": "228ｇ",
           "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
+           "value": 76.0,
+           "unit": "ｇ",
            "approx": false,
-           "raw": "1切"
+           "raw": "76ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "ブロッコリーの炒めもの",
+        "method": "①玉葱は薄切りにする。\n②フライパンに油を熱して①を炒め、凍ったままのブロッコリーを炒め、調味料で調味する。",
+        "ingredients": [
+         {
+          "name": "ブロッコリー（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
           }
          },
          {
-          "name": "　マヨネーズ",
-          "qty1_raw": "8ｇ",
-          "qty3_raw": "大2",
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
           "qty1_parsed": {
-           "value": 8.0,
+           "value": 20.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "8ｇ"
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
           },
           "own": true
          },
@@ -43022,16 +40085,224 @@ const COURSES = {
           "own": true
          }
         ],
+        "allergens": []
+       },
+       {
+        "name": "なすのみぞれ煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "なすのみぞれ煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
         "allergens": [
-         "乳成分 卵"
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 244.00kcal　蛋白質 7.70g　脂質 18.00g　炭水化物 12.80g　食塩相当量 1.60g",
+      "photo": "photos/95e9fc4b83e9.jpg"
+     }
+    },
+    "day_total": "エネルギー 506kcal\n蛋白質 24.3g\n脂質 25.1g\n炭水化物 45.5g\n食塩相当量 5.6g"
+   },
+   "2026-12-31": {
+    "short_label": "12/31（木）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "あらびきチキンスティック",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "あらびきチキンスティック（冷凍）",
+          "qty1_raw": "2本",
+          "qty3_raw": "6本",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "本",
+           "approx": false,
+           "raw": "2本"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
         ]
        },
        {
-        "name": "ナポリタン",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約5分）。",
+        "name": "いんげんの炒めもの",
+        "method": "①玉葱は薄切りにする。\n②フライパンにごま油を熱して①を炒め、凍ったままのいんげんを加えて更に炒め、調味料で調味する。",
         "ingredients": [
          {
-          "name": "ナポリタン（冷凍）",
+          "name": "いんげん（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　ごま油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "鶏がらスープ（シェルマカロニ・わかめ）",
+        "method": "①鍋に水、鶏がらスープの素を入れて煮立て、シェルマカロニ、わかめを加えて約10分煮、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "シェルマカロニ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "乾燥カットわかめ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "5ｇ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　鶏がらスープの素",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 149.00kcal　蛋白質 8.80g　脂質 7.40g　炭水化物 10.60g　食塩相当量 2.10g",
+      "photo": "photos/11a84a740499.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "ロールキャベツ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約20分）。",
+        "ingredients": [
+         {
+          "name": "煮込みロールキャベツ（冷凍）",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2コ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "ペペロンチーノ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "ペペロンチーノ（冷凍）",
           "qty1_raw": "60ｇ",
           "qty3_raw": "180ｇ",
           "qty1_parsed": {
@@ -43047,11 +40318,11 @@ const COURSES = {
         ]
        },
        {
-        "name": "菜の花のごまあえ",
-        "method": "①流水解凍する。",
+        "name": "里芋の煮もの",
+        "method": "①玉葱は薄切りにする。\n②鍋にだし汁、調味料、①を入れて煮立て、凍ったままの里芋を加えて蓋をして煮る。",
         "ingredients": [
          {
-          "name": "菜の花のごまあえ(冷凍)",
+          "name": "里芋（冷凍）",
           "qty1_raw": "30ｇ",
           "qty3_raw": "90ｇ",
           "qty1_parsed": {
@@ -43060,96 +40331,81 @@ const COURSES = {
            "approx": false,
            "raw": "30ｇ"
           }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 226.00kcal　蛋白質 12.00g　脂質 11.50g　炭水化物 19.00g　食塩相当量 2.00g",
-      "photo": "photos/31bb11b3dfe6.jpg"
-     }
-    },
-    "day_total": "エネルギー 504kcal\n蛋白質 20.9g\n脂質 25.7g\n炭水化物 51.3g\n食塩相当量 4.8g"
-   },
-   "2026-11-28": {
-    "short_label": "11/28（土）",
-    "meals": {
-     "朝食": {
-      "dishes": [
-       {
-        "name": "野菜さつま揚げ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10～15分）。",
-        "ingredients": [
+         },
          {
-          "name": "野菜さつま揚げ（冷凍）",
-          "qty1_raw": "2コ",
-          "qty3_raw": "6コ",
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
           "qty1_parsed": {
            "value": 2.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2コ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 卵 えび"
-        ]
-       },
-       {
-        "name": "ひじきとくわいのサラダ",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "ひじきとくわいのサラダ（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "40ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "なすの生姜煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
+           "raw": "2ｇ"
+          },
+          "own": true
+         },
          {
-          "name": "なすの生姜煮（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
+          "name": "　みりん",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
           "qty1_parsed": {
-           "value": 40.0,
+           "value": 4.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "40ｇ"
-          }
+           "raw": "4ｇ"
+          },
+          "own": true
          }
         ],
-        "allergens": [
-         "小麦"
-        ]
+        "allergens": []
        }
       ],
-      "nutrition": "エネルギー 136.00kcal　蛋白質 4.30g　脂質 7.60g　炭水化物 14.10g　食塩相当量 1.20g",
-      "photo": "photos/007d97261571.jpg"
+      "nutrition": "エネルギー 186.00kcal　蛋白質 8.30g　脂質 4.60g　炭水化物 28.70g　食塩相当量 2.90g",
+      "photo": "photos/160a202aed2f.jpg"
      },
-     "昼食": {
+     "夕食": {
       "dishes": [
        {
-        "name": "あじのみりん焼き",
-        "method": "①凍ったままのカリフラワーはゆで、水気をきる。\n②魚は凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10分）、①を添える。",
+        "name": "白身魚の揚げ煮（黒酢ソース）",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8分）。",
         "ingredients": [
          {
-          "name": "あじみりん焼き(冷凍)",
+          "name": "助宗たら揚げ煮（黒酢）（冷凍）",
           "qty1_raw": "1切",
           "qty3_raw": "3切",
           "qty1_parsed": {
@@ -43158,7 +40414,347 @@ const COURSES = {
            "approx": false,
            "raw": "1切"
           }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "冬瓜のかに風味餡かけ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "冬瓜のかに風味あんかけ(冷凍)",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵 かに"
+        ]
+       },
+       {
+        "name": "ごぼうの炒めもの",
+        "method": "①玉葱は薄切りにする。\n②フライパンに油を熱して①を炒め、凍ったままのごぼうを加えて更に炒め、調味料で調味する。",
+        "ingredients": [
+         {
+          "name": "ささがき牛蒡（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
          },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 151.00kcal　蛋白質 8.30g　脂質 7.30g　炭水化物 13.80g　食塩相当量 1.20g ※麺の栄養量を含む・汁の塩分は1/2で算出",
+      "photo": "photos/6c931a1e8bdd.jpg"
+     }
+    },
+    "day_total": "エネルギー 486kcal\n蛋白質 25.4g\n脂質 19.3g\n炭水化物 53.1g\n食塩相当量 6.2g"
+   },
+   "2027-01-01": {
+    "short_label": "1/1（金）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "八幡巻き",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12～15分）。",
+        "ingredients": [
+         {
+          "name": "八幡巻き（冷凍）",
+          "qty1_raw": "3コ",
+          "qty3_raw": "9コ",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "3コ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "じゃが芋の煮もの",
+        "method": "①じゃが芋は半月又いちょう切りにして水にさらす。玉葱は薄切りにする。\n②鍋にだし汁、調味料、①を入れて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "じゃが芋",
+          "qty1_raw": "2/3コ",
+          "qty3_raw": "2コ",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2/3コ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "60ｍｌ",
+          "qty3_raw": "180ｍｌ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "60ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "すまし汁（とろろ昆布・焼麩）",
+        "method": "①鍋にだし汁、調味料を入れて煮立て、焼麩を加えて煮、椀に盛り、とろろ昆布をのせる。",
+        "ingredients": [
+         {
+          "name": "とろろ昆布（粉末）",
+          "qty1_raw": "2/3袋",
+          "qty3_raw": "2袋",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "袋",
+           "approx": false,
+           "raw": "2/3袋"
+          }
+         },
+         {
+          "name": "焼麩",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2コ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 140.00kcal　蛋白質 6.60g　脂質 3.00g　炭水化物 24.30g　食塩相当量 2.30g",
+      "photo": "photos/ee26bfefa0f9.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "牛プルコギ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約9分）。",
+        "ingredients": [
+         {
+          "name": "牛プルコギ（冷凍）",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "ほうれん草のお浸し",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "ほうれん草のお浸し（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "カリフラワーの炒めもの",
+        "method": "①フライパンに油を熱して凍ったままのカリフラワー、グリンピースを炒め、塩、こしょうで調味する。",
+        "ingredients": [
          {
           "name": "カリフラワー（冷凍）",
           "qty1_raw": "40ｇ",
@@ -43169,6 +40765,77 @@ const COURSES = {
            "approx": false,
            "raw": "40ｇ"
           }
+         },
+         {
+          "name": "グリンピース（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 225.00kcal　蛋白質 6.40g　脂質 16.80g　炭水化物 12.10g　食塩相当量 1.90g",
+      "photo": "photos/d7aa64f3b2ef.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "鶏肉のみそ煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約18～20分）。",
+        "ingredients": [
+         {
+          "name": "鶏肉のみそ煮（冷凍）",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
          }
         ],
         "allergens": [
@@ -43176,11 +40843,137 @@ const COURSES = {
         ]
        },
        {
-        "name": "かぶと油揚げの煮もの",
+        "name": "ひじきのマヨサラダ",
+        "method": "①玉葱は薄切りにする。\n②ひじきはたっぷりの水につけて戻し、洗って水気をきり、①、枝豆と共に熱湯で約2分ゆで、水にさらし、水気をきる。\n③調味料を合わせ、②をあえる。",
+        "ingredients": [
+         {
+          "name": "小芽ひじき",
+          "qty1_raw": "3.33ｇ",
+          "qty3_raw": "10ｇ",
+          "qty1_parsed": {
+           "value": 3.33,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3.33ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "むき枝豆（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　マヨネーズ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1 1/2",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "小 1/2",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "オクラのごまあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "オクラのごま和え（冷凍）",
+          "qty1_raw": "25ｇ",
+          "qty3_raw": "75ｇ",
+          "qty1_parsed": {
+           "value": 25.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "25ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 259.00kcal　蛋白質 12.30g　脂質 17.70g　炭水化物 14.40g　食塩相当量 1.60g",
+      "photo": "photos/eb3e1abc6930.jpg"
+     }
+    },
+    "day_total": "エネルギー 624kcal\n蛋白質 25.3g\n脂質 37.5g\n炭水化物 50.8g\n食塩相当量 5.8g"
+   },
+   "2027-01-02": {
+    "short_label": "1/2（土）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "納豆",
+        "method": "①流水解凍し、しょうゆをかける。",
+        "ingredients": [
+         {
+          "name": "極小粒納豆（冷凍）",
+          "qty1_raw": "1ﾊﾟｯｸ",
+          "qty3_raw": "3ﾊﾟｯｸ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ﾊﾟｯｸ",
+           "approx": false,
+           "raw": "1ﾊﾟｯｸ"
+          }
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "豆腐のそぼろ煮",
         "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
         "ingredients": [
          {
-          "name": "かぶと油揚げの煮物（冷凍）",
+          "name": "豆腐のそぼろ煮（冷凍）",
           "qty1_raw": "50ｇ",
           "qty3_raw": "150ｇ",
           "qty1_parsed": {
@@ -43196,11 +40989,11 @@ const COURSES = {
         ]
        },
        {
-        "name": "金時豆",
-        "method": "①流水解凍する。",
+        "name": "みそ汁（小松菜・玉葱）",
+        "method": "①玉葱は薄切りにする。\n②鍋にだし汁、①を入れて煮立て、凍ったままの小松菜を加えて煮、みそを溶かし入れる。",
         "ingredients": [
          {
-          "name": "金時豆煮（冷凍）",
+          "name": "小松菜（冷凍）",
           "qty1_raw": "20ｇ",
           "qty3_raw": "60ｇ",
           "qty1_parsed": {
@@ -43209,34 +41002,192 @@ const COURSES = {
            "approx": false,
            "raw": "20ｇ"
           }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
          }
         ],
         "allergens": []
        }
       ],
-      "nutrition": "エネルギー 156.00kcal　蛋白質 11.50g　脂質 2.80g　炭水化物 18.70g　食塩相当量 1.10g",
-      "photo": "photos/ce4d6aaa75ff.jpg"
+      "nutrition": "エネルギー 125.00kcal　蛋白質 9.40g　脂質 5.40g　炭水化物 10.70g　食塩相当量 1.70g",
+      "photo": "photos/39a90592a508.jpg"
      },
-     "夕食": {
+     "昼食": {
       "dishes": [
        {
-        "name": "鶏肉の照り煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約18～20分）。",
+        "name": "豚丼",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10分）、温かいご飯にのせる。",
         "ingredients": [
          {
-          "name": "鶏肉の照り煮（冷凍）",
-          "qty1_raw": "100ｇ",
-          "qty3_raw": "300ｇ",
+          "name": "豚丼(冷凍)",
+          "qty1_raw": "76ｇ",
+          "qty3_raw": "228ｇ",
           "qty1_parsed": {
-           "value": 100.0,
+           "value": 76.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "100ｇ"
+           "raw": "76ｇ"
           }
          }
         ],
         "allergens": [
          "小麦"
+        ]
+       },
+       {
+        "name": "切干大根とツナのサラダ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "切干大根とツナのサラダ（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "オクラの煮もの",
+        "method": "①玉葱は薄切りにする。\n②鍋にだし汁、調味料、①を入れて煮立て、凍ったままのオクラを加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "オクラ刻み（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 184.00kcal　蛋白質 6.60g　脂質 10.20g　炭水化物 15.50g　食塩相当量 2.30g",
+      "photo": "photos/4f86af6a36e4.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "かれいの照り焼き",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10～12分）。",
+        "ingredients": [
+         {
+          "name": "カレイ照焼き(里芋・いんげん入)(調理済)(冷凍)",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "1切"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 かに"
         ]
        },
        {
@@ -43284,11 +41235,22 @@ const COURSES = {
         ]
        },
        {
-        "name": "青菜のくるみあえ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "name": "ほうれん草の煮もの",
+        "method": "①玉葱は薄切りにする。\n②鍋に水、鶏がらスープの素、しょうゆ、①を入れて煮立て、凍ったままのほうれん草を加えて蓋をして煮、こしょうで味を調える。",
         "ingredients": [
          {
-          "name": "青菜のくるみあえ（冷凍）",
+          "name": "ほうれん草（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
           "qty1_raw": "20ｇ",
           "qty3_raw": "60ｇ",
           "qty1_parsed": {
@@ -43297,136 +41259,154 @@ const COURSES = {
            "approx": false,
            "raw": "20ｇ"
           }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "60ｍｌ",
+          "qty3_raw": "180ｍｌ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "60ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　鶏がらスープの素",
+          "qty1_raw": "0.8ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 0.8,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.8ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "小 1/2",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
          }
         ],
-        "allergens": [
-         "小麦 くるみ"
-        ]
+        "allergens": []
        }
       ],
-      "nutrition": "エネルギー 320.00kcal　蛋白質 14.60g　脂質 18.90g　炭水化物 22.60g　食塩相当量 1.80g",
-      "photo": "photos/5d8ac7fa1f80.jpg"
+      "nutrition": "エネルギー 204.00kcal　蛋白質 12.00g　脂質 10.70g　炭水化物 16.40g　食塩相当量 1.60g",
+      "photo": "photos/0de68e07201e.jpg"
      }
     },
-    "day_total": "エネルギー 612kcal\n蛋白質 30.4g\n脂質 29.3g\n炭水化物 55.4g\n食塩相当量 4.1g"
+    "day_total": "エネルギー 513kcal\n蛋白質 28.0g\n脂質 26.3g\n炭水化物 42.6g\n食塩相当量 5.6g"
    },
-   "2026-11-29": {
-    "short_label": "11/29（日）",
+   "2027-01-03": {
+    "short_label": "1/3（日）",
     "meals": {
      "朝食": {
       "dishes": [
        {
-        "name": "チャンプルー",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12分）。",
+        "name": "焼ちくわとチンゲン菜の炒めもの",
+        "method": "①玉葱は薄切り、焼ちくわは縦半分に切って斜め切りにする。\n②フライパンに油を熱して玉葱を炒め、焼ちくわ、凍ったままのチンゲン菜を炒め、調味料で調味する。",
         "ingredients": [
          {
-          "name": "チャンプルー（冷凍）",
-          "qty1_raw": "56ｇ",
-          "qty3_raw": "168ｇ",
+          "name": "焼ちくわ",
+          "qty1_raw": "1/3本",
+          "qty3_raw": "1本",
           "qty1_parsed": {
-           "value": 56.0,
+           "value": 0.3333333333333333,
+           "unit": "本",
+           "approx": false,
+           "raw": "1/3本"
+          }
+         },
+         {
+          "name": "チンゲン菜（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "56ｇ"
+           "raw": "40ｇ"
           }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
          }
         ],
         "allergens": [
-         "小麦"
+         "小麦 卵"
         ]
        },
        {
-        "name": "切干大根とツナのサラダ",
+        "name": "なすの含め煮",
         "method": "①流水解凍する。",
         "ingredients": [
          {
-          "name": "切干大根とツナのサラダ（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "オクラのとろとろ煮",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "オクラのとろとろ煮(冷凍）",
-          "qty1_raw": "25ｇ",
-          "qty3_raw": "75ｇ",
-          "qty1_parsed": {
-           "value": 25.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "25ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 78.00kcal　蛋白質 3.50g　脂質 2.90g　炭水化物 10.20g　食塩相当量 1.30g",
-      "photo": "photos/fb6c309c1bd8.jpg"
-     },
-     "昼食": {
-      "dishes": [
-       {
-        "name": "焼き鳥丼",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約15分）、温かいご飯にのせる。",
-        "ingredients": [
-         {
-          "name": "炭火焼鶏モモ肉(タレ付)(冷凍)",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "すき昆布とえのきの酢の物",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "すき昆布とえのきの酢の物（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "ほうれん草と人参の白あえ",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "ほうれん草と人参の白和え(冷凍)",
+          "name": "なすの含め煮(冷凍)",
           "qty1_raw": "40ｇ",
           "qty3_raw": "120ｇ",
           "qty1_parsed": {
@@ -43440,41 +41420,47 @@ const COURSES = {
         "allergens": [
          "小麦"
         ]
-       }
-      ],
-      "nutrition": "エネルギー 183.00kcal　蛋白質 17.00g　脂質 7.30g　炭水化物 15.60g　食塩相当量 3.10g",
-      "photo": "photos/9152e039a62d.jpg"
-     },
-     "夕食": {
-      "dishes": [
+       },
        {
-        "name": "エビカツ＆ピザ風味コロッケ",
-        "method": "①コーンはゆでて水気をきる。\n②エビカツとピザ風味コロッケは凍ったまま袋ごと沸騰したお湯に入れ、加熱し（エビカツ5人用約10～15分、ピザ風味コロッケ5人用約15分）、器に盛り、ソースをかけ、①を添える。",
+        "name": "みそ汁（わかめ・じゃが芋）",
+        "method": "①じゃが芋はいちょう切りにして水にさらす。\n②鍋にだし汁、①を入れて煮立て、わかめを加えて煮、みそを溶かし入れる。",
         "ingredients": [
          {
-          "name": "エビカツ(油調済)(冷凍)",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
+          "name": "乾燥カットわかめ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "5ｇ",
           "qty1_parsed": {
            "value": 1.0,
-           "unit": "コ",
+           "unit": "ｇ",
            "approx": false,
-           "raw": "1コ"
+           "raw": "1ｇ"
           }
          },
          {
-          "name": "ピザ風味コロッケ（油調済）（冷凍）",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
+          "name": "じゃが芋",
+          "qty1_raw": "1/3コ",
+          "qty3_raw": "1コ",
           "qty1_parsed": {
-           "value": 1.0,
+           "value": 0.3333333333333333,
            "unit": "コ",
            "approx": false,
-           "raw": "1コ"
+           "raw": "1/3コ"
           }
          },
          {
-          "name": "　ソース",
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
           "qty1_raw": "6ｇ",
           "qty3_raw": "大1",
           "qty1_parsed": {
@@ -43484,6 +41470,50 @@ const COURSES = {
            "raw": "6ｇ"
           },
           "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 116.00kcal　蛋白質 4.10g　脂質 5.20g　炭水化物 16.30g　食塩相当量 1.80g",
+      "photo": "photos/22ef70dfc07c.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "ごぼう入りつくねの和風あんかけ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12～15分）。",
+        "ingredients": [
+         {
+          "name": "ごぼう入りつくねの和風あんかけ（冷凍）",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "カリフラワーの煮もの",
+        "method": "①鍋にだし汁、調味料を入れて煮立て、凍ったままのカリフラワー、コーンを加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "カリフラワー（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
          },
          {
           "name": "カーネルコーン（冷凍）",
@@ -43495,45 +41525,205 @@ const COURSES = {
            "approx": false,
            "raw": "10ｇ"
           }
-         }
-        ],
-        "allergens": [
-         "小麦 えび 小麦"
-        ]
-       },
-       {
-        "name": "ひじきと油揚げの煮もの",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約7～8分）。",
-        "ingredients": [
+         },
          {
-          "name": "ひじきと揚げの煮物（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
+          "name": "　だし汁",
+          "qty1_raw": "60ｍｌ",
+          "qty3_raw": "180ｍｌ",
           "qty1_parsed": {
-           "value": 40.0,
+           "value": 60.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "60ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "40ｇ"
+           "raw": "1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "いんげんのピーナッツあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "いんげんのピーナッツあえ（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
           }
          }
         ],
         "allergens": [
-         "小麦 乳成分"
+         "小麦 落花生"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 226.00kcal　蛋白質 9.70g　脂質 9.90g　炭水化物 24.80g　食塩相当量 2.40g",
+      "photo": "photos/2a67da257b1d.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "厚揚げと豚肉の煮もの",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約15分）。",
+        "ingredients": [
+         {
+          "name": "厚揚げと豚肉の煮もの（冷凍）",
+          "qty1_raw": "120ｇ",
+          "qty3_raw": "360ｇ",
+          "qty1_parsed": {
+           "value": 120.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "120ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
         ]
        },
        {
-        "name": "小松菜のお浸し",
+        "name": "おからサラダ",
+        "method": "①鍋におからパウダー、水を入れて弱火で水気がなくなるまで炒り、冷ましておく。\n②玉葱は薄切りにしてゆで（途中、枝豆を加える）、水気を絞る。\n③マヨネーズで①、②をあえ、塩、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "おからパウダー",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "15ｇ",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "20ｍｌ",
+          "qty3_raw": "60ｍｌ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "20ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "むき枝豆（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　マヨネーズ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "菜の花のごまあえ",
         "method": "①流水解凍する。",
         "ingredients": [
          {
-          "name": "小松菜のおひたし(冷凍)",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
+          "name": "菜の花のごまあえ(冷凍)",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
           "qty1_parsed": {
-           "value": 40.0,
+           "value": 30.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "40ｇ"
+           "raw": "30ｇ"
           }
          }
         ],
@@ -43542,12 +41732,21 @@ const COURSES = {
         ]
        }
       ],
-      "nutrition": "エネルギー 186.00kcal　蛋白質 7.00g　脂質 6.10g　炭水化物 27.00g　食塩相当量 2.00g",
-      "photo": "photos/f36a05af0229.jpg"
+      "nutrition": "エネルギー 325.00kcal　蛋白質 17.60g　脂質 22.30g　炭水化物 14.90g　食塩相当量 2.00g",
+      "photo": "photos/f9036af06c6e.jpg"
      }
     },
-    "day_total": "エネルギー 447kcal\n蛋白質 27.5g\n脂質 16.3g\n炭水化物 52.8g\n食塩相当量 6.4g"
-   },
+    "day_total": "エネルギー 667kcal\n蛋白質 31.4g\n脂質 37.4g\n炭水化物 56.0g\n食塩相当量 6.2g"
+   }
+  }
+ },
+ "chokantan": {
+  "label": "超簡単おかず",
+  "color": "FF9966",
+  "has_recipe": true,
+  "global_note": "※ご飯の栄養量は含まれません　※写真は盛付例です ※使用の魚はすべて「骨取り魚」となりますが、小骨が取りきれていない場合がございますので、ご注意ください。 ",
+  "seasonal_note": null,
+  "days": {
    "2026-11-30": {
     "short_label": "11/30（月）",
     "meals": {
@@ -49535,6 +47734,1490 @@ const COURSES = {
      }
     },
     "day_total": "エネルギー 548kcal\n蛋白質 35.0g\n脂質 25.0g\n炭水化物 46.5g\n食塩相当量 3.7g"
+   },
+   "2026-12-28": {
+    "short_label": "12/28（月）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "ウインナー",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "皮なしウインナー(冷凍)",
+          "qty1_raw": "2本",
+          "qty3_raw": "6本",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "本",
+           "approx": false,
+           "raw": "2本"
+          }
+         }
+        ],
+        "allergens": [
+         "乳成分"
+        ]
+       },
+       {
+        "name": "高野豆腐とえんどう豆の卵あえ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約7～8分）。",
+        "ingredients": [
+         {
+          "name": "高野豆腐とえんどう豆の卵和え（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分 卵"
+        ]
+       },
+       {
+        "name": "大根葉と油揚げのあえもの",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "大根葉と油揚げの和え物(冷凍)",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 206.00kcal　蛋白質 9.80g　脂質 15.50g　炭水化物 9.10g　食塩相当量 1.80g",
+      "photo": "photos/bfcee196c40c.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "さばのカレー煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8分）。",
+        "ingredients": [
+         {
+          "name": "さばカレー煮（冷凍）",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "1切"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "キャベツのツナあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "キャベツのツナあえ（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "山形のだし",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "山形のだし（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 かに"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 120.00kcal　蛋白質 10.10g　脂質 6.20g　炭水化物 6.50g　食塩相当量 1.80g",
+      "photo": "photos/146658385274.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "豚肉と野菜の蒲焼風",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約18～20分）。",
+        "ingredients": [
+         {
+          "name": "豚肉と野菜の蒲焼風(冷凍)",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "大根とベーコンの洋風煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "大根とベーコンの洋風煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分 卵"
+        ]
+       },
+       {
+        "name": "ブロッコリーの辛し醤油",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "ブロッコリーの辛し醤油（冷凍）",
+          "qty1_raw": "35ｇ",
+          "qty3_raw": "105ｇ",
+          "qty1_parsed": {
+           "value": 35.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "35ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 170.00kcal　蛋白質 8.90g　脂質 7.20g　炭水化物 19.60g　食塩相当量 1.30g",
+      "photo": "photos/f88de65e9443.jpg"
+     }
+    },
+    "day_total": "エネルギー 496kcal\n蛋白質 28.8g\n脂質 28.9g\n炭水化物 35.2g\n食塩相当量 4.9g"
+   },
+   "2026-12-29": {
+    "short_label": "12/29（火）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "れんこん金平",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12分）。",
+        "ingredients": [
+         {
+          "name": "れんこん金平（冷凍）",
+          "qty1_raw": "48ｇ",
+          "qty3_raw": "144ｇ",
+          "qty1_parsed": {
+           "value": 48.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "48ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "すき昆布とえのきの酢の物",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "すき昆布とえのきの酢の物（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "かぼちゃの煮もの",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "かぼちゃの煮物(冷凍)",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 97.00kcal　蛋白質 2.60g　脂質 1.60g　炭水化物 20.30g　食塩相当量 1.70g",
+      "photo": "photos/8cb6f413f126.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "鶏肉野菜巻フライ＆ピザ風味コロッケ",
+        "method": "①コーンはゆでて水気をきる。\n②鶏肉野菜巻きフライとピザ風味コロッケは凍ったまま袋ごと沸騰したお湯に入れ、加熱し（鶏肉野菜巻きフライ5人用約10～15分、ピザ風味コロッケ5人用約15分）、器に盛り、ソースをかけ、①を添える。",
+        "ingredients": [
+         {
+          "name": "鶏肉野菜巻きフライ（油調済み）（冷凍）",
+          "qty1_raw": "1コ",
+          "qty3_raw": "3コ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1コ"
+          }
+         },
+         {
+          "name": "ピザ風味コロッケ（油調済）（冷凍）",
+          "qty1_raw": "1コ",
+          "qty3_raw": "3コ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1コ"
+          }
+         },
+         {
+          "name": "　ソース",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "カーネルコーン（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 小麦"
+        ]
+       },
+       {
+        "name": "ひじきとくわいのサラダ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "ひじきとくわいのサラダ（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "あさりと小松菜の煮びたし",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約5～7分）。",
+        "ingredients": [
+         {
+          "name": "あさりと小松菜の煮びたし（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 208.00kcal　蛋白質 7.70g　脂質 10.80g　炭水化物 20.50g　食塩相当量 1.10g",
+      "photo": "photos/8ffdf8e5c722.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "あじの生姜煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "あじの生姜煮（冷凍）",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "1切"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "油揚げとザーサイ煮",
+        "method": "①流水解凍する。※温める場合は、凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～7分）。",
+        "ingredients": [
+         {
+          "name": "油揚げとザーサイ煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "味付けオクラめかぶ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "味付けオクラめかぶ（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 118.00kcal　蛋白質 11.60g　脂質 4.70g　炭水化物 7.00g　食塩相当量 2.40g",
+      "photo": "photos/e82cec9519e4.jpg"
+     }
+    },
+    "day_total": "エネルギー 423kcal\n蛋白質 21.9g\n脂質 17.1g\n炭水化物 47.8g\n食塩相当量 5.2g"
+   },
+   "2026-12-30": {
+    "short_label": "12/30（水）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "ひとくちがんも",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "ひとくちがんも（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "菜の花としらすのさっぱりおかかあえ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "菜の花としらすのさっぱりおかかあえ（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "胡瓜の浅漬け",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "胡瓜の浅漬け（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵 かに"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 79.00kcal　蛋白質 5.70g　脂質 3.80g　炭水化物 6.10g　食塩相当量 1.90g",
+      "photo": "photos/38386664f3e3.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "ナガメバルのガーリックトマト煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8分）。",
+        "ingredients": [
+         {
+          "name": "ナガメバルガーリックトマト煮（冷凍）",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "1切"
+          }
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "肉団子の白味噌煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～7分）。",
+        "ingredients": [
+         {
+          "name": "肉団子の白味噌煮（冷凍）",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "ちくわのごま風味",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8分）。",
+        "ingredients": [
+         {
+          "name": "竹輪のごま風味(冷凍)",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 180.00kcal　蛋白質 15.00g　脂質 4.10g　炭水化物 21.10g　食塩相当量 2.20g",
+      "photo": "photos/5216d2956044.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "牛丼",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約7分）、温かいご飯にのせる。",
+        "ingredients": [
+         {
+          "name": "牛丼（冷凍）",
+          "qty1_raw": "76ｇ",
+          "qty3_raw": "228ｇ",
+          "qty1_parsed": {
+           "value": 76.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "76ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "なすのみぞれ煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "なすのみぞれ煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "ブロッコリーのコンソメ風味",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "ブロッコリーのコンソメ風味（冷凍）",
+          "qty1_raw": "35ｇ",
+          "qty3_raw": "105ｇ",
+          "qty1_parsed": {
+           "value": 35.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "35ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 211.00kcal　蛋白質 7.10g　脂質 15.00g　炭水化物 11.80g　食塩相当量 1.50g",
+      "photo": "photos/ff8fd400d8a5.jpg"
+     }
+    },
+    "day_total": "エネルギー 470kcal\n蛋白質 27.8g\n脂質 22.9g\n炭水化物 39.0g\n食塩相当量 5.6g"
+   },
+   "2026-12-31": {
+    "short_label": "12/31（木）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "あらびきチキンスティック",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "あらびきチキンスティック（冷凍）",
+          "qty1_raw": "2本",
+          "qty3_raw": "6本",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "本",
+           "approx": false,
+           "raw": "2本"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "わかめと干し海老の甘辛煮",
+        "method": "①流水解凍する。※温める場合は凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12分）。",
+        "ingredients": [
+         {
+          "name": "わかめと干し海老の甘辛煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 えび"
+        ]
+       },
+       {
+        "name": "春菊とピーナッツのあえもの",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "春菊とピーナッツの和え物(冷凍)",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 落花生"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 98.00kcal　蛋白質 8.70g　脂質 4.20g　炭水化物 7.20g　食塩相当量 1.50g",
+      "photo": "photos/23c05959bd76.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "ロールキャベツ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約20分）。",
+        "ingredients": [
+         {
+          "name": "煮込みロールキャベツ（冷凍）",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2コ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "ペペロンチーノ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "ペペロンチーノ（冷凍）",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分 卵"
+        ]
+       },
+       {
+        "name": "お豆のくるみあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "お豆のくるみあえ（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 くるみ"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 193.00kcal　蛋白質 9.20g　脂質 5.90g　炭水化物 27.80g　食塩相当量 2.30g",
+      "photo": "photos/3c0d2db7dfa1.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "白身魚の揚げ煮（黒酢ソース）",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8分）。",
+        "ingredients": [
+         {
+          "name": "助宗たら揚げ煮（黒酢）（冷凍）",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "1切"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "冬瓜のかに風味餡かけ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "冬瓜のかに風味あんかけ(冷凍)",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵 かに"
+        ]
+       },
+       {
+        "name": "サラダ風ポテト卯の花",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "サラダ風ポテト卯の花(冷凍)",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 145.00kcal　蛋白質 9.00g　脂質 6.50g　炭水化物 12.80g　食塩相当量 1.30g ※麺の栄養量を含む・汁の塩分は1/2で算出",
+      "photo": "photos/e11f22f8e053.jpg"
+     }
+    },
+    "day_total": "エネルギー 436kcal\n蛋白質 26.9g\n脂質 16.6g\n炭水化物 47.8g\n食塩相当量 5.1g"
+   },
+   "2027-01-01": {
+    "short_label": "1/1（金）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "八幡巻き",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12～15分）。",
+        "ingredients": [
+         {
+          "name": "八幡巻き（冷凍）",
+          "qty1_raw": "3コ",
+          "qty3_raw": "9コ",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "3コ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "金時人参入りなます",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "金時人参入りなます（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "黒豆",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "黒豆煮（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 173.00kcal　蛋白質 6.90g　脂質 4.30g　炭水化物 26.80g　食塩相当量 1.70g",
+      "photo": "photos/1f4516847f6c.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "牛プルコギ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約9分）。",
+        "ingredients": [
+         {
+          "name": "牛プルコギ（冷凍）",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "ほうれん草のお浸し",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "ほうれん草のお浸し（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "豆腐干の中華あんかけ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6分）。",
+        "ingredients": [
+         {
+          "name": "豆腐干の中華あんかけ（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 205.00kcal　蛋白質 7.60g　脂質 14.50g　炭水化物 10.50g　食塩相当量 1.90g",
+      "photo": "photos/01443b1cd77d.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "鶏肉のみそ煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約18～20分）。",
+        "ingredients": [
+         {
+          "name": "鶏肉のみそ煮（冷凍）",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "彩り五穀ひじき",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "彩り五穀ひじき（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "オクラのごまあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "オクラのごま和え（冷凍）",
+          "qty1_raw": "25ｇ",
+          "qty3_raw": "75ｇ",
+          "qty1_parsed": {
+           "value": 25.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "25ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 236.00kcal　蛋白質 12.50g　脂質 13.70g　炭水化物 16.20g　食塩相当量 1.70g",
+      "photo": "photos/de368f2bbb93.jpg"
+     }
+    },
+    "day_total": "エネルギー 614kcal\n蛋白質 27.0g\n脂質 32.5g\n炭水化物 53.5g\n食塩相当量 5.3g"
+   },
+   "2027-01-02": {
+    "short_label": "1/2（土）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "豆腐のそぼろ煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "豆腐のそぼろ煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "じゃが芋の金平風",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "じゃが芋の金平風（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "マカロニサラダ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約5分）。",
+        "ingredients": [
+         {
+          "name": "マカロニサラダ（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分 卵"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 157.00kcal　蛋白質 5.10g　脂質 6.50g　炭水化物 19.60g　食塩相当量 1.60g",
+      "photo": "photos/10159aba5d46.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "豚丼",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10分）、温かいご飯にのせる。",
+        "ingredients": [
+         {
+          "name": "豚丼(冷凍)",
+          "qty1_raw": "76ｇ",
+          "qty3_raw": "228ｇ",
+          "qty1_parsed": {
+           "value": 76.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "76ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "切干大根とツナのサラダ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "切干大根とツナのサラダ（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "穂先メンマと人参のあえもの",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "穂先メンマと人参の和え物(冷凍)",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 165.00kcal　蛋白質 5.60g　脂質 10.20g　炭水化物 11.50g　食塩相当量 2.20g",
+      "photo": "photos/9b2ec4e2af1c.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "かれいの照り焼き",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10～12分）。",
+        "ingredients": [
+         {
+          "name": "カレイ照焼き(里芋・いんげん入)(調理済)(冷凍)",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "1切"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 かに"
+        ]
+       },
+       {
+        "name": "海鮮お好み焼き",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10分）、お好みでマヨネーズ、ソースをかける。",
+        "ingredients": [
+         {
+          "name": "海鮮ミニお好み焼き（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         },
+         {
+          "name": "　マヨネーズ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　ソース",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "ピーマンと春雨の炒め煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "ピーマンと春雨の炒め煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 199.00kcal　蛋白質 10.20g　脂質 9.20g　炭水化物 19.40g　食塩相当量 1.10g",
+      "photo": "photos/afc42179c8dc.jpg"
+     }
+    },
+    "day_total": "エネルギー 521kcal\n蛋白質 20.9g\n脂質 25.9g\n炭水化物 50.5g\n食塩相当量 4.9g"
+   },
+   "2027-01-03": {
+    "short_label": "1/3（日）",
+    "meals": {
+     "朝食": {
+      "dishes": [
+       {
+        "name": "鶏ねぎさつま揚げ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約15分）。",
+        "ingredients": [
+         {
+          "name": "プリッと鶏ねぎさつま揚げ（40ｇ）（冷凍）",
+          "qty1_raw": "1コ",
+          "qty3_raw": "3コ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1コ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分 卵"
+        ]
+       },
+       {
+        "name": "わかめと青梗菜のさっぱりあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "わかめと青梗菜のさっぱり和え（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "なすの含め煮",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "なすの含め煮(冷凍)",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 100.00kcal　蛋白質 5.20g　脂質 5.30g　炭水化物 8.20g　食塩相当量 1.30g",
+      "photo": "photos/9bd41ded9b15.jpg"
+     },
+     "昼食": {
+      "dishes": [
+       {
+        "name": "ごぼう入りつくねの和風あんかけ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12～15分）。",
+        "ingredients": [
+         {
+          "name": "ごぼう入りつくねの和風あんかけ（冷凍）",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "いんげんのピーナッツあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "いんげんのピーナッツあえ（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 落花生"
+        ]
+       },
+       {
+        "name": "オクラとゆばのあえもの",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "オクラとゆばの和えもの（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 205.00kcal　蛋白質 8.60g　脂質 9.90g　炭水化物 20.70g　食塩相当量 2.00g",
+      "photo": "photos/14af969cde0f.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "厚揚げと豚肉の煮もの",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約15分）。",
+        "ingredients": [
+         {
+          "name": "厚揚げと豚肉の煮もの（冷凍）",
+          "qty1_raw": "120ｇ",
+          "qty3_raw": "360ｇ",
+          "qty1_parsed": {
+           "value": 120.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "120ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "大根ときのこのあっさり煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "大根ときのこのあっさり煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "菜の花のごまあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "菜の花のごまあえ(冷凍)",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 277.00kcal　蛋白質 15.60g　脂質 18.00g　炭水化物 13.40g　食塩相当量 1.90g",
+      "photo": "photos/46725ffe8ae0.jpg"
+     }
+    },
+    "day_total": "エネルギー 582kcal\n蛋白質 29.4g\n脂質 33.2g\n炭水化物 42.3g\n食塩相当量 5.2g"
    }
   }
  },
@@ -49545,3581 +49228,6 @@ const COURSES = {
   "global_note": "※ご飯の栄養量は含まれません ※使用の魚はすべて「骨取り魚」となりますが、小骨が取りきれていない場合がございますので、ご注意ください。 ",
   "seasonal_note": null,
   "days": {
-   "2026-11-23": {
-    "short_label": "11/23（月）",
-    "meals": {
-     "昼食": {
-      "dishes": [
-       {
-        "name": "豚肉のみそ焼き",
-        "method": "①凍ったままのカリフラワーはゆでて水気をきる。\n②豚肉は食べやすく切り、調味料を合わせた中につけておく。\n③フライパンに油を熱して②を焼き、①と共に盛る。",
-        "ingredients": [
-         {
-          "name": "豚切り落とし肉",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "カリフラワー（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "豆腐の煮もの",
-        "method": "①玉葱は薄切り、豆腐は食べやすく切り、軽く水気をきる。\n②鍋に水、鶏がらスープの素、しょうゆ、玉葱を入れて煮立て、豆腐、凍ったままのオクラを加えて煮る。",
-        "ingredients": [
-         {
-          "name": "豆腐",
-          "qty1_raw": "1/3ﾊﾟｯｸ",
-          "qty3_raw": "1ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1/3ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "オクラ刻み（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "60ｍｌ",
-          "qty3_raw": "180ｍｌ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "60ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　鶏がらスープの素",
-          "qty1_raw": "0.8ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 0.8,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.8ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "スパゲティサラダ",
-        "method": "①スパゲティは半分に折り、塩少々を加えた熱湯で約7分ゆで（途中、コーンを加える）、水気をきる。\n②調味料で①をあえる。",
-        "ingredients": [
-         {
-          "name": "スパゲティ",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "カーネルコーン（冷凍）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　マヨネーズ",
-          "qty1_raw": "5.3ｇ",
-          "qty3_raw": "大1 1/3",
-          "qty1_parsed": {
-           "value": 5.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "すまし汁（焼麩・人参）",
-        "method": "①人参はいちょう切りにする。\n②鍋にだし汁、調味料、①を入れて煮立て、焼麩を加えて煮る。",
-        "ingredients": [
-         {
-          "name": "焼麩",
-          "qty1_raw": "2コ",
-          "qty3_raw": "6コ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2コ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 443.00kcal　蛋白質 26.70g　脂質 24.30g　炭水化物 32.20g　食塩相当量 2.80g",
-      "photo": "photos/95c0d8cdee23.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "鶏肉とれんこんの卵とじ",
-        "method": "①玉葱（みそ汁にも使用）は薄切りにし、鶏肉は食べやすく切る。\n②鍋にだし汁、調味料、玉葱を入れて煮立て、鶏肉、凍ったままのれんこんを加えて煮、火が通ったら、溶き卵を流し入れ、蓋をして蒸らす。",
-        "ingredients": [
-         {
-          "name": "若鶏モモ肉",
-          "qty1_raw": "100ｇ",
-          "qty3_raw": "300ｇ",
-          "qty1_parsed": {
-           "value": 100.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "100ｇ"
-          }
-         },
-         {
-          "name": "れんこん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "卵",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "70ｍｌ",
-          "qty3_raw": "210ｍｌ",
-          "qty1_parsed": {
-           "value": 70.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "70ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "3.3ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 3.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "卵"
-        ]
-       },
-       {
-        "name": "焼ちくわといんげんの炒めもの",
-        "method": "①人参は半月又いちょう切り、焼ちくわは縦半分に切って斜め切りにする。\n②フライパンに油を熱して人参を炒め、焼ちくわ、凍ったままのいんげんを加えて更に炒め、調味料で調味する。",
-        "ingredients": [
-         {
-          "name": "焼ちくわ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "いんげん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "みそ汁（小松菜・玉葱）",
-        "method": "①玉葱（卵とじにも使用）は薄切りにする。\n②鍋にだし汁、①を入れて煮立て、凍ったままの小松菜を加えて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "小松菜（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 405.00kcal　蛋白質 27.80g　脂質 24.60g　炭水化物 20.30g　食塩相当量 3.60g",
-      "photo": "photos/650654390212.jpg"
-     }
-    },
-    "day_total": "エネルギー 848kcal\n蛋白質 54.5g\n脂質 48.9g\n炭水化物 52.5g\n食塩相当量 6.4g"
-   },
-   "2026-11-24": {
-    "short_label": "11/24（火）",
-    "meals": {
-     "昼食": {
-      "dishes": [
-       {
-        "name": "白身魚フライ～トマトバルサミコソース～",
-        "method": "①レタスは食べやすく切る。\n②トマトは角切りにし、ソース（お好みで加減）と合わせる。\n③じゃが芋は半月又いちょう切りにし、水にさらして水気を拭き取る。\n④約170～175℃の揚げ油で③、凍ったままのフライを揚げて器に盛り、②をかけて、①を添える。",
-        "ingredients": [
-         {
-          "name": "白身魚フライ（冷凍）",
-          "qty1_raw": "1枚",
-          "qty3_raw": "3枚",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "枚",
-           "approx": false,
-           "raw": "1枚"
-          }
-         },
-         {
-          "name": "じゃが芋",
-          "qty1_raw": "2/3コ",
-          "qty3_raw": "2コ",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2/3コ"
-          }
-         },
-         {
-          "name": "　揚げ油",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         },
-         {
-          "name": "トマト（冷蔵)",
-          "qty1_raw": "小 1/3コ",
-          "qty3_raw": "1コ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "コ",
-           "approx": false,
-           "raw": "小 1/3コ",
-           "size": "小"
-          }
-         },
-         {
-          "name": "バルサミコビネガーソース",
-          "qty1_raw": "1/3袋",
-          "qty3_raw": "1袋",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1/3袋"
-          }
-         },
-         {
-          "name": "レタス又葉野菜（冷蔵）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "大根のミモザサラダ",
-        "method": "①卵は固ゆでにし（沸騰後約10分）、粗みじん切りにする。\n②大根は薄い半月又いちょう切り、貝割大根は食べやすく切り、共にゆでて水気を絞る。\n③①、②を盛り、お好みのドレッシングをかける。",
-        "ingredients": [
-         {
-          "name": "卵",
-          "qty1_raw": "1/3コ",
-          "qty3_raw": "1コ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1/3コ"
-          }
-         },
-         {
-          "name": "大根（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "貝割大根（冷蔵）",
-          "qty1_raw": "1/12ﾊﾟｯｸ",
-          "qty3_raw": "1/4ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 0.08333333333333333,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1/12ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "　お好みのドレッシング",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "卵"
-        ]
-       },
-       {
-        "name": "スープ（白菜・パセリ）",
-        "method": "①白菜は食べやすく切る。\n②鍋に水、コンソメ、酒を入れて煮立て、①を加えて煮、塩、こしょうで味を調え、パセリを散らす。",
-        "ingredients": [
-         {
-          "name": "白菜（冷蔵）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "乾燥パセリ",
-          "qty1_raw": "1/3袋",
-          "qty3_raw": "1袋",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1/3袋"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　コンソメ",
-          "qty1_raw": "1.1ｇ",
-          "qty3_raw": "2/3コ",
-          "qty1_parsed": {
-           "value": 1.1,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 352.00kcal　蛋白質 16.30g　脂質 17.10g　炭水化物 36.60g　食塩相当量 2.20g",
-      "photo": "photos/54542d5cc0fa.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "カラフルピーマンの回鍋肉",
-        "method": "①キャベツは食べやすく切り、玉葱はくし形切りにする。\n②フライパンに油を熱して玉葱を炒め、豚肉、キャベツ、凍ったままのピーマンスライスを加えて更に炒め、回鍋醤（お好みで加減）を加えてからめる。",
-        "ingredients": [
-         {
-          "name": "豚コマ",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "キャベツ（冷蔵）",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "２色ピーマンスライス（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "回鍋醤",
-          "qty1_raw": "1袋",
-          "qty3_raw": "3袋",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1袋"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "かぼちゃのかに風味煮",
-        "method": "①かぼちゃはところどころ皮をむいて一口大に切り、人参は半月又いちょう切り、かに風味かまぼこは半分に切ってほぐす。\n②鍋にだし汁、調味料、かぼちゃ、人参を入れて煮立て、かに風味かまぼこを加えて煮る。",
-        "ingredients": [
-         {
-          "name": "かに風味かまぼこ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "かぼちゃ（冷蔵）",
-          "qty1_raw": "70ｇ",
-          "qty3_raw": "210ｇ",
-          "qty1_parsed": {
-           "value": 70.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "70ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "60ｍｌ",
-          "qty3_raw": "180ｍｌ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "60ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵 かに"
-        ]
-       },
-       {
-        "name": "鶏がらスープ（えのき茸・わかめ）",
-        "method": "①えのき茸は食べやすく切る。\n②鍋に水、鶏がらスープの素を入れて煮立て、①、わかめを加えて煮、こしょうで味を調える。",
-        "ingredients": [
-         {
-          "name": "えのき茸（冷蔵）",
-          "qty1_raw": "16.66ｇ",
-          "qty3_raw": "50ｇ",
-          "qty1_parsed": {
-           "value": 16.66,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "16.66ｇ"
-          }
-         },
-         {
-          "name": "乾燥カットわかめ",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "5ｇ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　鶏がらスープの素",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 321.00kcal　蛋白質 19.90g　脂質 17.00g　炭水化物 26.90g　食塩相当量 4.40g",
-      "photo": "photos/3f78fb367c6d.jpg"
-     }
-    },
-    "day_total": "エネルギー 673kcal\n蛋白質 36.2g\n脂質 34.1g\n炭水化物 63.5g\n食塩相当量 6.6g"
-   },
-   "2026-11-25": {
-    "short_label": "11/25（水）",
-    "meals": {
-     "昼食": {
-      "dishes": [
-       {
-        "name": "鶏肉ともやしの甘辛炒め",
-        "method": "①もやし、にらは共に食べやすく切り、人参は半月又いちょう切りにする。\n②鶏肉は食べやすく切り、酒、しょうゆをもみ込む。\n③調味料を合わせておく。\n④フライパンにごま油を熱し、人参、鶏肉を炒め、もやし、にらを加えてさっと炒め、③の合わせた調味料を加えてからめる。",
-        "ingredients": [
-         {
-          "name": "若鶏モモ肉",
-          "qty1_raw": "100ｇ",
-          "qty3_raw": "300ｇ",
-          "qty1_parsed": {
-           "value": 100.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "100ｇ"
-          }
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "もやし（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "にら（冷蔵）",
-          "qty1_raw": "1/12ワ",
-          "qty3_raw": "1/4ワ",
-          "qty1_parsed": {
-           "value": 0.08333333333333333,
-           "unit": "ワ",
-           "approx": false,
-           "raw": "1/12ワ"
-          }
-         },
-         {
-          "name": "　ごま油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "9ｇ",
-          "qty3_raw": "大1 1/2",
-          "qty1_parsed": {
-           "value": 9.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "9ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "9ｇ",
-          "qty3_raw": "大1 1/2",
-          "qty1_parsed": {
-           "value": 9.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "9ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "油揚げと里芋のあえもの",
-        "method": "①玉葱は薄切り、油揚げは短冊切りにして共にゆで（途中、凍ったままの里芋を加える）、水気をきる。\n②だし汁、しょうゆを合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "油揚げ",
-          "qty1_raw": "1/3枚",
-          "qty3_raw": "1枚",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "枚",
-           "approx": false,
-           "raw": "1/3枚"
-          }
-         },
-         {
-          "name": "里芋（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "3.3ｍｌ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 3.3,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "3.3ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（青菜・太葱）",
-        "method": "①太葱は小口切りにし、青菜は食べやすく切る。\n②鍋にだし汁を入れて煮立て、青菜を加えて煮、みそを溶かし入れ、太葱を散らす。",
-        "ingredients": [
-         {
-          "name": "青菜（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "太葱（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 344.00kcal　蛋白質 22.50g　脂質 20.90g　炭水化物 17.60g　食塩相当量 3.00g",
-      "photo": "photos/f920c212a9d3.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "ハヤシライス",
-        "method": "①玉葱は薄切り、ぶなしめじは食べやすく切り、人参（サラダにも使用）は半月又いちょう切りにする。\n②鍋にバターを熱して弱火で玉葱を透き通るまで炒め、人参、ぶなしめじ、牛肉を加えて更に炒め、水を加えてアクを取りながら蓋をして煮る。\n③火が通ったら火を止め、ハヤシフレークを加えて混ぜ、再び弱火にかけて煮込み、調味料で調味する。\n④温かいご飯に③のハヤシソースをかける。\n\n◎濃いめに仕上げたい場合は、水の量を8割程度に減らし、様子をみながら調節してください。",
-        "ingredients": [
-         {
-          "name": "牛コマ",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "60ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "ぶなしめじ（冷蔵）",
-          "qty1_raw": "1/6ﾊﾟｯｸ",
-          "qty3_raw": "1/2ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 0.16666666666666666,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1/6ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "ハヤシフレーク",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "　バター又マーガリン",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "250ｍｌ",
-          "qty3_raw": "750ｍｌ",
-          "qty1_parsed": {
-           "value": 250.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "250ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "7.5ｇ",
-          "qty3_raw": "大1 1/2",
-          "qty1_parsed": {
-           "value": 7.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "7.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　ソース",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　トマトケチャップ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "ウインナーと白菜の炒めもの",
-        "method": "①白菜は食べやすく切り、ウインナーは斜め切りにする。\n②フライパンに油を熱して①、グリンピースを炒め、調味料で調味する。",
-        "ingredients": [
-         {
-          "name": "ウインナー",
-          "qty1_raw": "2/3本",
-          "qty3_raw": "2本",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "本",
-           "approx": false,
-           "raw": "2/3本"
-          }
-         },
-         {
-          "name": "白菜（冷蔵）",
-          "qty1_raw": "70ｇ",
-          "qty3_raw": "210ｇ",
-          "qty1_parsed": {
-           "value": 70.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "70ｇ"
-          }
-         },
-         {
-          "name": "グリンピース（冷凍）",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "20ｇ",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.6ｇ",
-          "qty3_raw": "小 1/3",
-          "qty1_parsed": {
-           "value": 0.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "胡瓜のサラダ",
-        "method": "①胡瓜は小口切りにし、塩もみして水気を絞る。人参（ハヤシライスにも使用）は薄い半月又いちょう切りにしてゆで、水気をきる。\n②調味料を合わせ、①をあえる。\n\n◎酸味が気になる場合は調味料を煮立て、冷ましてからあえてください。",
-        "ingredients": [
-         {
-          "name": "胡瓜（冷蔵）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 1.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酢",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 393.00kcal　蛋白質 16.70g　脂質 24.60g　炭水化物 28.10g　食塩相当量 4.40g",
-      "photo": "photos/85b2ad18540c.jpg"
-     }
-    },
-    "day_total": "エネルギー 737kcal\n蛋白質 39.2g\n脂質 45.5g\n炭水化物 45.7g\n食塩相当量 7.4g"
-   },
-   "2026-11-26": {
-    "short_label": "11/26（木）",
-    "meals": {
-     "昼食": {
-      "dishes": [
-       {
-        "name": "豚肉の葱塩だれ",
-        "method": "①キャベツはせん切りにする。\n②太葱はみじん切りにし、ごま油、塩、黒こしょうと合わせておく。\n③豚肉は食べやすく切る。\n④フライパンに油を熱して③を焼き、火が通ったら②の合わせたたれを加えてからめて器に盛り、①を添える。",
-        "ingredients": [
-         {
-          "name": "豚切り落とし肉",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "太葱（冷蔵）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　ごま油",
-          "qty1_raw": "8ｇ",
-          "qty3_raw": "大2",
-          "qty1_parsed": {
-           "value": 8.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "8ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小 1/2",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　粗びき黒こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         },
-         {
-          "name": "キャベツ（冷蔵）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "ちくわとれんこんのあえもの",
-        "method": "①人参は半月又いちょう切り、ちくわは小口切りにして共にゆで（途中、凍ったままのれんこんを加える）、水気をきる。\n②調味料を合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "ちくわ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "れんこん（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　マヨネーズ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1 1/2",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小 1/2",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "鶏がらスープ（オクラ・玉葱）",
-        "method": "①玉葱は薄切りにする。\n②鍋に水、鶏がらスープの素、①を入れて煮立て、凍ったままのオクラを加えて煮、こしょうで味を調える。",
-        "ingredients": [
-         {
-          "name": "オクラ刻み（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　鶏がらスープの素",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 366.00kcal　蛋白質 17.60g　脂質 28.50g　炭水化物 13.80g　食塩相当量 2.20g",
-      "photo": "photos/dea52d6de255.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "鶏肉とブロッコリーのホイル蒸し",
-        "method": "①鶏肉は食べやすく切り、酒、塩、こしょうを振る。\n②アルミホイルを広げて①、凍ったままのブロッコリー、コーンをのせて包む。\n③フライパンに②を並べて水少々を入れ、蓋をして中火で具材に火が通るまで蒸し焼き、味付けポン酢をかける。",
-        "ingredients": [
-         {
-          "name": "若鶏ムネ肉",
-          "qty1_raw": "100ｇ",
-          "qty3_raw": "300ｇ",
-          "qty1_parsed": {
-           "value": 100.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "100ｇ"
-          }
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "3.3ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 3.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         },
-         {
-          "name": "ブロッコリー（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "カーネルコーン（冷凍）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　味付けポン酢",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "ツナとレタスのサラダ",
-        "method": "①ツナフレーク油漬は油をきっておく。\n②レタスは食べやすく切る。\n③人参は半月又いちょう切りにしてゆで、水気をきる。\n④①、②、③を器に盛り、お好みのドレッシングをかける。",
-        "ingredients": [
-         {
-          "name": "ツナフレーク油漬（70g）",
-          "qty1_raw": "1/3コ",
-          "qty3_raw": "1コ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1/3コ"
-          }
-         },
-         {
-          "name": "レタス又葉野菜（冷蔵）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　お好みのドレッシング",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（焼麩・ほうれん草）",
-        "method": "①鍋にだし汁を入れて煮立て、焼麩、凍ったままのほうれん草を加えて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "焼麩",
-          "qty1_raw": "2コ",
-          "qty3_raw": "6コ",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2コ"
-          }
-         },
-         {
-          "name": "ほうれん草（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 248.00kcal　蛋白質 29.00g　脂質 12.00g　炭水化物 8.50g　食塩相当量 1.80g ※麺の栄養量を含む",
-      "photo": "photos/9d9284f7b07a.jpg"
-     }
-    },
-    "day_total": "エネルギー 614kcal\n蛋白質 46.6g\n脂質 40.5g\n炭水化物 22.3g\n食塩相当量 4.0g"
-   },
-   "2026-11-27": {
-    "short_label": "11/27（金）",
-    "meals": {
-     "昼食": {
-      "dishes": [
-       {
-        "name": "鶏肉と野菜の豆乳うどん",
-        "method": "①大根、人参は共に半月又いちょう切り、生椎茸は石づきを取り、薄切りにする。\n②鍋に水、鶏がらスープの素、たれ（お好みで加減）、大根、人参を入れて煮立て、鶏肉、生椎茸を加えて煮、こしょうで味を調える。\n③うどんはさっと熱湯でゆで、流水でもみ洗いして水気をきる。\n④③を器に盛り、②をかける。",
-        "ingredients": [
-         {
-          "name": "ゆでうどん",
-          "qty1_raw": "1玉",
-          "qty3_raw": "3玉",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "玉",
-           "approx": false,
-           "raw": "1玉"
-          }
-         },
-         {
-          "name": "若鶏コマ",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "60ｇ"
-          }
-         },
-         {
-          "name": "大根（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "生椎茸（冷蔵）",
-          "qty1_raw": "2/3枚",
-          "qty3_raw": "2枚",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "枚",
-           "approx": false,
-           "raw": "2/3枚"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "250ｍｌ",
-          "qty3_raw": "750ｍｌ",
-          "qty1_parsed": {
-           "value": 250.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "250ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　鶏がらスープの素",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "豆乳鍋のたれ",
-          "qty1_raw": "1袋",
-          "qty3_raw": "3袋",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1袋"
-          }
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "五目揚げとカリフラワーの炒めもの",
-        "method": "①貝割大根は食べやすく切り、五目揚げは短冊切りにする。\n②フライパンにごま油を熱して五目揚げ、凍ったままのカリフラワーを炒め、貝割大根を加えてさっと炒め、調味料で調味する。",
-        "ingredients": [
-         {
-          "name": "五目揚げ",
-          "qty1_raw": "1/3枚",
-          "qty3_raw": "1枚",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "枚",
-           "approx": false,
-           "raw": "1/3枚"
-          }
-         },
-         {
-          "name": "カリフラワー（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "貝割大根（冷蔵）",
-          "qty1_raw": "1/12ﾊﾟｯｸ",
-          "qty3_raw": "1/4ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 0.08333333333333333,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1/12ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "　ごま油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "じゃが芋と枝豆のあえもの",
-        "method": "①じゃが芋は半月又いちょう切りにし、水にさらしてゆで（途中、枝豆を加える）、水気をきる。\n②調味料を合わせ、①をあえる。",
-        "ingredients": [
-         {
-          "name": "じゃが芋",
-          "qty1_raw": "2/3コ",
-          "qty3_raw": "2コ",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "コ",
-           "approx": false,
-           "raw": "2/3コ"
-          }
-         },
-         {
-          "name": "むき枝豆（冷凍）",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "20ｇ",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          }
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酢",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　ｵﾘｰﾌﾞ油又ｻﾗﾀﾞ油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　粗びき黒こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 463.00kcal　蛋白質 24.00g　脂質 14.50g　炭水化物 65.70g　食塩相当量 3.10g ※麺の栄養量を含む・汁の塩分は1/2で算出",
-      "photo": "photos/71e90096e926.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "銀ひらすと小松菜のバターじょうゆ炒め",
-        "method": "①人参は半月又いちょう切りにする。\n②魚は解凍して食べやすく切り、塩、こしょうを振る。\n③フライパンに油を熱し、水気を押さえて小麦粉をまぶした魚を焼き、火が通って焼き色がついたら取り出す。\n④フライパンの汚れを拭き取り、バターを熱して①、凍ったままの小松菜を炒め、③を戻し入れて炒め合わせ、しょうゆで調味する。\n\n◎魚は解凍後、速やかに調理をお願いします。",
-        "ingredients": [
-         {
-          "name": "銀ひらす（80g）（冷凍）",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         },
-         {
-          "name": "　小麦粉",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "小松菜（冷凍）",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　バター又マーガリン",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "もやしの信田煮",
-        "method": "①もやし、舞茸は共に食べやすく切り、油揚げは短冊切りにする。\n②鍋にだし汁、調味料を入れて煮立て、①を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "油揚げ",
-          "qty1_raw": "1/3枚",
-          "qty3_raw": "1枚",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "枚",
-           "approx": false,
-           "raw": "1/3枚"
-          }
-         },
-         {
-          "name": "もやし（冷蔵）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         },
-         {
-          "name": "舞茸（冷蔵）",
-          "qty1_raw": "1/6ﾊﾟｯｸ",
-          "qty3_raw": "1/2ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 0.16666666666666666,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1/6ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "50ｍｌ",
-          "qty3_raw": "150ｍｌ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "50ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.5ｇ",
-          "qty3_raw": "小 1/4",
-          "qty1_parsed": {
-           "value": 0.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（さつま芋･玉葱）",
-        "method": "①さつま芋はいちょう切りにして水にさらし、玉葱は薄切りにする。\n②鍋にだし汁、①を入れて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "さつま芋",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 297.00kcal　蛋白質 20.90g　脂質 16.50g　炭水化物 17.60g　食塩相当量 3.00g",
-      "photo": "photos/b46b8c52253a.jpg"
-     }
-    },
-    "day_total": "エネルギー 760kcal\n蛋白質 44.9g\n脂質 31.0g\n炭水化物 83.3g\n食塩相当量 6.1g"
-   },
-   "2026-11-28": {
-    "short_label": "11/28（土）",
-    "meals": {
-     "昼食": {
-      "dishes": [
-       {
-        "name": "豚肉とかぼちゃのカレー炒め",
-        "method": "①かぼちゃは薄切り、アスパラは斜め切りにする。\n②豚肉は酒、塩をもみ込む。\n③カレー粉（お好みで加減）、さとう、酒、しょうゆを合わせておく。\n④フライパンに油を熱して①、②を炒め、火が通ったら③を加えてからめ、塩、こしょうで味を調える。",
-        "ingredients": [
-         {
-          "name": "豚コマ",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "かぼちゃ（冷蔵）",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "グリーンアスパラ（冷蔵）",
-          "qty1_raw": "2/3本",
-          "qty3_raw": "2本",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "本",
-           "approx": false,
-           "raw": "2/3本"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "カレー粉",
-          "qty1_raw": "1.33ｇ",
-          "qty3_raw": "4ｇ",
-          "qty1_parsed": {
-           "value": 1.33,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.33ｇ"
-          }
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "7.5ｇ",
-          "qty3_raw": "大1 1/2",
-          "qty1_parsed": {
-           "value": 7.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "7.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "9ｇ",
-          "qty3_raw": "大1 1/2",
-          "qty1_parsed": {
-           "value": 9.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "9ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "豆腐とブロッコリーのサラダ",
-        "method": "①豆腐は食べやすく切り、水気をきる。\n②人参は半月又いちょう切りにしてゆで（途中、凍ったままのブロッコリーを加える）、水気をきる。\n③①、②を器に盛り、味付けポン酢をかける。",
-        "ingredients": [
-         {
-          "name": "豆腐",
-          "qty1_raw": "1/3ﾊﾟｯｸ",
-          "qty3_raw": "1ﾊﾟｯｸ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "ﾊﾟｯｸ",
-           "approx": false,
-           "raw": "1/3ﾊﾟｯｸ"
-          }
-         },
-         {
-          "name": "ブロッコリー（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　味付けポン酢",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "スープ（白菜・マカロニ）",
-        "method": "①白菜は食べやすく切る。\n②鍋に水、コンソメ、酒を入れて煮立て、①、マカロニを加えて煮、塩、こしょうで味を調える。",
-        "ingredients": [
-         {
-          "name": "白菜（冷蔵）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "マカロニ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "20ｇ",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　コンソメ",
-          "qty1_raw": "1.1ｇ",
-          "qty3_raw": "2/3コ",
-          "qty1_parsed": {
-           "value": 1.1,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.1ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "5ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 386.00kcal　蛋白質 25.20g　脂質 19.90g　炭水化物 28.90g　食塩相当量 3.10g",
-      "photo": "photos/a42e495cf931.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "鶏肉のゆずこしょう焼き",
-        "method": "①鶏肉は食べやすく切り、ゆずこしょう（お好みで加減）、酒、しょうゆ、みりんをもみ込み、冷蔵庫に約10分おいておく。\n②フライパンに油を熱し、水気を押さえて片栗粉をまぶした鶏肉を両面焼き、蓋をして弱火で蒸し焼き（焦げやすいので注意）、ミニトマトと共に盛る。",
-        "ingredients": [
-         {
-          "name": "若鶏ムネ肉",
-          "qty1_raw": "120ｇ",
-          "qty3_raw": "360ｇ",
-          "qty1_parsed": {
-           "value": 120.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "120ｇ"
-          }
-         },
-         {
-          "name": "ゆずこしょう",
-          "qty1_raw": "1/3袋",
-          "qty3_raw": "1袋",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "袋",
-           "approx": false,
-           "raw": "1/3袋"
-          }
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "1.6ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.6,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.6ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みりん",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　片栗粉",
-          "qty1_raw": "適量",
-          "qty3_raw": "適量",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "適量",
-           "approx": false,
-           "raw": "適量"
-          },
-          "own": true
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "ミニトマト（冷蔵）",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "ウインナーとキャベツの煮もの",
-        "method": "①キャベツは食べやすく切り、人参は半月又いちょう切りにする。ウインナーは斜め切りにする。\n②鍋に水、鶏がらスープの素、しょうゆ、人参を入れて煮立て、キャベツ、ウインナーを加えて煮、こしょうで味を調える。",
-        "ingredients": [
-         {
-          "name": "ウインナー",
-          "qty1_raw": "2/3本",
-          "qty3_raw": "2本",
-          "qty1_parsed": {
-           "value": 0.6666666666666666,
-           "unit": "本",
-           "approx": false,
-           "raw": "2/3本"
-          }
-         },
-         {
-          "name": "キャベツ（冷蔵）",
-          "qty1_raw": "70ｇ",
-          "qty3_raw": "210ｇ",
-          "qty1_parsed": {
-           "value": 70.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "70ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　水",
-          "qty1_raw": "60ｍｌ",
-          "qty3_raw": "180ｍｌ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "60ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　鶏がらスープの素",
-          "qty1_raw": "0.8ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 0.8,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.8ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（大根・細葱）",
-        "method": "①細葱は小口切りにし、大根はいちょう切りにする。\n②鍋にだし汁、大根を入れて煮、みそを溶かし入れ、細葱を散らす。",
-        "ingredients": [
-         {
-          "name": "大根（冷蔵）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "細葱（冷蔵）",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 280.00kcal　蛋白質 29.60g　脂質 13.80g　炭水化物 12.00g　食塩相当量 2.40g",
-      "photo": "photos/178787932745.jpg"
-     }
-    },
-    "day_total": "エネルギー 666kcal\n蛋白質 54.8g\n脂質 33.7g\n炭水化物 40.9g\n食塩相当量 5.5g"
-   },
-   "2026-11-29": {
-    "short_label": "11/29（日）",
-    "meals": {
-     "昼食": {
-      "dishes": [
-       {
-        "name": "かれいの塩焼き",
-        "method": "①凍ったままのチンゲン菜はゆでて水に取り、水気を絞る。\n②塩、油を混ぜ合わせ、凍ったままの魚にまぶしておく。\n③②をグリルで両面焼き、器に盛って①を添える。",
-        "ingredients": [
-         {
-          "name": "アブラガレイ切身80g（冷凍）",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "1.3ｇ",
-          "qty3_raw": "小1",
-          "qty1_parsed": {
-           "value": 1.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "チンゲン菜（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "さつま芋のそぼろ炒め",
-        "method": "①さつま芋、人参は共に半月又いちょう切りにし、さつま芋は水にさらして固めにゆでる。\n②調味料は合わせておく。\n③フライパンに油を熱してひき肉、①を炒め、②で調味する。",
-        "ingredients": [
-         {
-          "name": "鶏ひき肉",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "さつま芋",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "60ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　油",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "2ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 2.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "2.5ｇ",
-          "qty3_raw": "大 1/2",
-          "qty1_parsed": {
-           "value": 2.5,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "2.5ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "みそ汁（卵・キャベツ）",
-        "method": "①キャベツは食べやすく切る。\n②鍋にだし汁を入れて煮立て、①を加えて煮、みそを溶かし入れ、溶き卵を流し入れて加熱する。",
-        "ingredients": [
-         {
-          "name": "卵",
-          "qty1_raw": "1/3コ",
-          "qty3_raw": "1コ",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1/3コ"
-          }
-         },
-         {
-          "name": "キャベツ（冷蔵）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "卵"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 289.00kcal　蛋白質 24.10g　脂質 11.10g　炭水化物 25.20g　食塩相当量 2.50g",
-      "photo": "photos/f4506f121fa8.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "豚肉のすき煮",
-        "method": "①糸こんにゃくは食べやすく切り、ゆでて水気をきる。\n②玉葱は薄切り、白菜は食べやすく切る。\n③鍋にだし汁、調味料、玉葱を入れて煮立て、①、白菜、豚肉を加えて蓋をして煮る。",
-        "ingredients": [
-         {
-          "name": "豚コマ",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "白菜（冷蔵）",
-          "qty1_raw": "80ｇ",
-          "qty3_raw": "240ｇ",
-          "qty1_parsed": {
-           "value": 80.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "80ｇ"
-          }
-         },
-         {
-          "name": "玉葱",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
-          "qty1_parsed": {
-           "value": 20.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "20ｇ"
-          }
-         },
-         {
-          "name": "糸こんにゃく又しらたき",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "70ｍｌ",
-          "qty3_raw": "210ｍｌ",
-          "qty1_parsed": {
-           "value": 70.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "70ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　さとう",
-          "qty1_raw": "3ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 3.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　酒",
-          "qty1_raw": "3.3ｇ",
-          "qty3_raw": "大 2/3",
-          "qty1_parsed": {
-           "value": 3.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "3.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　しょうゆ",
-          "qty1_raw": "12ｇ",
-          "qty3_raw": "大2",
-          "qty1_parsed": {
-           "value": 12.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "12ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       },
-       {
-        "name": "ごぼうのかに風味サラダ",
-        "method": "①ごぼうは泥を洗って皮をたわしでこそげ取り、縦半分に切って斜め切りにし、水にさらす。人参（みそ汁にも使用）は半月又いちょう切りにする。かに風味かまぼこは半分に切ってほぐす。\n②①をゆで、水気をきる。\n③調味料で、②をあえる。",
-        "ingredients": [
-         {
-          "name": "かに風味かまぼこ",
-          "qty1_raw": "1/3本",
-          "qty3_raw": "1本",
-          "qty1_parsed": {
-           "value": 0.3333333333333333,
-           "unit": "本",
-           "approx": false,
-           "raw": "1/3本"
-          }
-         },
-         {
-          "name": "ごぼう（冷蔵）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　マヨネーズ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 4.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "4ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　塩",
-          "qty1_raw": "0.3ｇ",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": 0.3,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "0.3ｇ"
-          },
-          "own": true
-         },
-         {
-          "name": "　こしょう",
-          "qty1_raw": "少々",
-          "qty3_raw": "少々",
-          "qty1_parsed": {
-           "value": null,
-           "unit": "少々",
-           "approx": false,
-           "raw": "少々"
-          },
-          "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵 かに"
-        ]
-       },
-       {
-        "name": "みそ汁（わかめ・人参）",
-        "method": "①人参（サラダにも使用）はいちょう切りにする。\n②鍋にだし汁、①を入れて煮立て、わかめを加えて煮、みそを溶かし入れる。",
-        "ingredients": [
-         {
-          "name": "乾燥カットわかめ",
-          "qty1_raw": "1ｇ",
-          "qty3_raw": "5ｇ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "1ｇ"
-          }
-         },
-         {
-          "name": "人参（冷蔵）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
-          "qty1_parsed": {
-           "value": 10.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "10ｇ"
-          }
-         },
-         {
-          "name": "　だし汁",
-          "qty1_raw": "150ｍｌ",
-          "qty3_raw": "450ｍｌ",
-          "qty1_parsed": {
-           "value": 150.0,
-           "unit": "ｍｌ",
-           "approx": false,
-           "raw": "150ｍｌ"
-          },
-          "own": true
-         },
-         {
-          "name": "　みそ",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 274.00kcal　蛋白質 19.60g　脂質 15.20g　炭水化物 18.30g　食塩相当量 3.50g",
-      "photo": "photos/98645039f48c.jpg"
-     }
-    },
-    "day_total": "エネルギー 563kcal\n蛋白質 43.7g\n脂質 26.3g\n炭水化物 43.5g\n食塩相当量 6.0g"
-   },
    "2026-11-30": {
     "short_label": "11/30（月）",
     "meals": {
@@ -67722,397 +63830,86 @@ const COURSES = {
      }
     },
     "day_total": "エネルギー 878kcal\n蛋白質 57.1g\n脂質 35.7g\n炭水化物 82.7g\n食塩相当量 5.4g"
-   }
-  }
- },
- "chokantanplus": {
-  "label": "超簡単プラス",
-  "color": "B8CCE4",
-  "has_recipe": true,
-  "global_note": "※ご飯の栄養量は含まれません ※使用の魚はすべて「骨取り魚」となりますが、小骨が取りきれていない場合がございますので、ご注意ください。 ",
-  "seasonal_note": null,
-  "days": {
-   "2026-11-23": {
-    "short_label": "11/23（月）",
+   },
+   "2026-12-28": {
+    "short_label": "12/28（月）",
     "meals": {
      "昼食": {
       "dishes": [
        {
-        "name": "豚肉のオイスターソース炒め",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "name": "たらのから揚げ",
+        "method": "①凍ったままの小松菜はゆでて水に取り、水気を絞る。\n②魚は解凍して食べやすく切り、酒、しょうゆ、こしょうで下味をつける。\n③約170～180℃の揚げ油で水気を軽く押さえて片栗粉をまぶした魚を揚げて器に盛り、①を添える。\n\n◎魚は解凍後、速やかに調理をお願いします。",
         "ingredients": [
          {
-          "name": "豚肉のオイスターソース炒め（冷凍）",
-          "qty1_raw": "120ｇ",
-          "qty3_raw": "360ｇ",
+          "name": "助宗たら切身（冷凍）",
+          "qty1_raw": "2切",
+          "qty3_raw": "6切",
           "qty1_parsed": {
-           "value": 120.0,
-           "unit": "ｇ",
+           "value": 2.0,
+           "unit": "切",
            "approx": false,
-           "raw": "120ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "じゃが芋の金平風",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
-         {
-          "name": "じゃが芋の金平風（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "いんげんのごまあえ",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "いんげんのごまあえ(冷凍)",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 292.00kcal　蛋白質 11.10g　脂質 17.50g　炭水化物 21.30g　食塩相当量 3.50g",
-      "photo": "photos/940bbb626953.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "あじのしそ巻天ぷら",
-        "method": "①コーンはゆで、水気をきる。\n②魚は凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約12～15分）、①を添える。",
-        "ingredients": [
-         {
-          "name": "真アジのしそ巻天ぷら(油調済)(冷凍)",
-          "qty1_raw": "5コ",
-          "qty3_raw": "15コ",
-          "qty1_parsed": {
-           "value": 5.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "5コ"
+           "raw": "2切"
           }
          },
          {
-          "name": "カーネルコーン（冷凍）",
-          "qty1_raw": "10ｇ",
-          "qty3_raw": "30ｇ",
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
           "qty1_parsed": {
-           "value": 10.0,
+           "value": 2.5,
            "unit": "ｇ",
            "approx": false,
-           "raw": "10ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "かぼちゃのそぼろ煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10～12分）。",
-        "ingredients": [
-         {
-          "name": "かぼちゃのそぼろ煮(冷凍)",
-          "qty1_raw": "60ｇ",
-          "qty3_raw": "180ｇ",
-          "qty1_parsed": {
-           "value": 60.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "60ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "菜の花の辛し和え",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "菜の花の辛し和え(冷凍)",
-          "qty1_raw": "35ｇ",
-          "qty3_raw": "105ｇ",
-          "qty1_parsed": {
-           "value": 35.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "35ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 234.00kcal　蛋白質 11.90g　脂質 6.60g　炭水化物 30.70g　食塩相当量 1.30g",
-      "photo": "photos/bd14683f5b5c.jpg"
-     }
-    },
-    "day_total": "エネルギー 526kcal\n蛋白質 23.0g\n脂質 24.1g\n炭水化物 52.0g\n食塩相当量 4.8g"
-   },
-   "2026-11-24": {
-    "short_label": "11/24（火）",
-    "meals": {
-     "昼食": {
-      "dishes": [
-       {
-        "name": "白身魚の蒲焼き",
-        "method": "①凍ったままのほうれん草はゆでて水に取り、水気を絞る。\n②魚は凍ったまま袋ごと沸騰したお湯に入れ、加熱し（約8分）、①を添える。",
-        "ingredients": [
-         {
-          "name": "白身魚(バサ)蒲焼（冷凍）",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
+           "raw": "2.5ｇ"
+          },
+          "own": true
          },
          {
-          "name": "ほうれん草（冷凍）",
-          "qty1_raw": "20ｇ",
-          "qty3_raw": "60ｇ",
+          "name": "　しょうゆ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
           "qty1_parsed": {
-           "value": 20.0,
+           "value": 4.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "20ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "厚揚げのおかか煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
          {
-          "name": "厚揚げのおかか煮（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
           "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
+           "value": null,
+           "unit": "少々",
            "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "刻み大根の梅肉あえ",
-        "method": "①流水解凍する。",
-        "ingredients": [
+           "raw": "少々"
+          },
+          "own": true
+         },
          {
-          "name": "刻み大根の梅肉和え（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
+          "name": "　片栗粉",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
           "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
+           "value": null,
+           "unit": "適量",
            "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": []
-       }
-      ],
-      "nutrition": "エネルギー 181.00kcal　蛋白質 10.00g　脂質 5.60g　炭水化物 23.10g　食塩相当量 1.30g",
-      "photo": "photos/158dd2ecbd7f.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "豚丼",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約9分）、温かいご飯にのせる。",
-        "ingredients": [
+           "raw": "適量"
+          },
+          "own": true
+         },
          {
-          "name": "豚丼（冷凍）",
-          "qty1_raw": "92ｇ",
-          "qty3_raw": "276ｇ",
+          "name": "　揚げ油",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
           "qty1_parsed": {
-           "value": 92.0,
-           "unit": "ｇ",
+           "value": null,
+           "unit": "適量",
            "approx": false,
-           "raw": "92ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "ブロッコリーのくず煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～7分）。",
-        "ingredients": [
-         {
-          "name": "ブロッコリーのくず煮（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分 卵"
-        ]
-       },
-       {
-        "name": "モロヘイヤのお浸し",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "モロヘイヤのお浸し(冷凍)",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 294.00kcal　蛋白質 11.90g　脂質 20.90g　炭水化物 13.00g　食塩相当量 2.50g",
-      "photo": "photos/ba21c973c1c8.jpg"
-     }
-    },
-    "day_total": "エネルギー 475kcal\n蛋白質 21.9g\n脂質 26.5g\n炭水化物 36.1g\n食塩相当量 3.8g"
-   },
-   "2026-11-25": {
-    "short_label": "11/25（水）",
-    "meals": {
-     "昼食": {
-      "dishes": [
-       {
-        "name": "鶏肉となすのトマト煮込み",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
-         {
-          "name": "鶏肉となすのトマト煮込み（冷凍）",
-          "qty1_raw": "120ｇ",
-          "qty3_raw": "360ｇ",
-          "qty1_parsed": {
-           "value": 120.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "120ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "コーンコロッケ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約15分）。",
-        "ingredients": [
-         {
-          "name": "コーンコロッケ（油調済）（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "春菊と油揚げのあえもの",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "春菊と油揚げの和え物（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
-          "qty1_parsed": {
-           "value": 30.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "30ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 208.00kcal　蛋白質 8.90g　脂質 13.30g　炭水化物 14.30g　食塩相当量 1.20g",
-      "photo": "photos/06989a10c019.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "さばのみりん焼き",
-        "method": "①凍ったままの小松菜はゆでて水に取り、水気を絞る。\n②魚は凍ったまま袋ごと沸騰したお湯に入れ、加熱し（約8分）、①を添える。",
-        "ingredients": [
-         {
-          "name": "さばみりん焼き（調理済）（冷凍）",
-          "qty1_raw": "1切",
-          "qty3_raw": "3切",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "切",
-           "approx": false,
-           "raw": "1切"
-          }
+           "raw": "適量"
+          },
+          "own": true
          },
          {
           "name": "小松菜（冷凍）",
@@ -68126,16 +63923,104 @@ const COURSES = {
           }
          }
         ],
+        "allergens": []
+       },
+       {
+        "name": "簡単うの花",
+        "method": "①焼ちくわは縦半分に切って斜め切りにする。\n②鍋にだし汁、調味料を入れて煮立て、①、グリンピースを加えて煮、火が通ったらおからパウダーを振り入れて煮からめる。",
+        "ingredients": [
+         {
+          "name": "おからパウダー",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "15ｇ",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          }
+         },
+         {
+          "name": "焼ちくわ",
+          "qty1_raw": "1/3本",
+          "qty3_raw": "1本",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "本",
+           "approx": false,
+           "raw": "1/3本"
+          }
+         },
+         {
+          "name": "グリンピース（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "4.5ｇ",
+          "qty3_raw": "大1 1/2",
+          "qty1_parsed": {
+           "value": 4.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
         "allergens": [
-         "小麦 かに"
+         "小麦 卵"
         ]
        },
        {
-        "name": "野菜と高野豆腐のうま煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "name": "甘酢あえ",
+        "method": "①流水解凍する。",
         "ingredients": [
          {
-          "name": "野菜と高野豆腐のうま煮（冷凍）",
+          "name": "甘酢あえ（冷凍）",
           "qty1_raw": "50ｇ",
           "qty3_raw": "150ｇ",
           "qty1_parsed": {
@@ -68146,14 +64031,16 @@ const COURSES = {
           }
          }
         ],
-        "allergens": []
+        "allergens": [
+         "小麦"
+        ]
        },
        {
-        "name": "胡瓜めかぶ",
-        "method": "①流水解凍する。",
+        "name": "みそ汁（里芋・わかめ）",
+        "method": "①鍋にだし汁を入れて煮立て、凍ったままの里芋、わかめを加えて煮、みそを溶かし入れる。",
         "ingredients": [
          {
-          "name": "胡瓜めかぶ（冷凍）",
+          "name": "里芋（冷凍）",
           "qty1_raw": "30ｇ",
           "qty3_raw": "90ｇ",
           "qty1_parsed": {
@@ -68162,30 +64049,266 @@ const COURSES = {
            "approx": false,
            "raw": "30ｇ"
           }
+         },
+         {
+          "name": "乾燥カットわかめ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "5ｇ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 250.00kcal　蛋白質 21.00g　脂質 6.20g　炭水化物 28.20g　食塩相当量 3.80g",
+      "photo": "photos/346b7cf74229.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "鶏肉とじゃが芋の洋風煮",
+        "method": "①じゃが芋は半月又いちょう切りにし、水にさらす。\n②鍋に水、コンソメ、①を入れて煮立て、鶏肉、コーンを加えて蓋をして煮、塩、こしょうで調味する。",
+        "ingredients": [
+         {
+          "name": "若鶏コマ",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         },
+         {
+          "name": "じゃが芋",
+          "qty1_raw": "1コ",
+          "qty3_raw": "3コ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1コ"
+          }
+         },
+         {
+          "name": "カーネルコーン（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "80ｍｌ",
+          "qty3_raw": "240ｍｌ",
+          "qty1_parsed": {
+           "value": 80.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "80ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　コンソメ",
+          "qty1_raw": "1.1ｇ",
+          "qty3_raw": "2/3コ",
+          "qty1_parsed": {
+           "value": 1.1,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "チャンプルー",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12分）。",
+        "ingredients": [
+         {
+          "name": "チャンプルー（冷凍）",
+          "qty1_raw": "56ｇ",
+          "qty3_raw": "168ｇ",
+          "qty1_parsed": {
+           "value": 56.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "56ｇ"
+          }
          }
         ],
         "allergens": [
          "小麦"
         ]
+       },
+       {
+        "name": "ミネストローネ",
+        "method": "①玉葱は薄切りにする。\n②鍋に水、コンソメ、①を入れて煮、ケチャップ、塩、こしょうで味を調え、パセリを散らす。",
+        "ingredients": [
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "乾燥パセリ",
+          "qty1_raw": "1/3袋",
+          "qty3_raw": "1袋",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/3袋"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　コンソメ",
+          "qty1_raw": "1.1ｇ",
+          "qty3_raw": "2/3コ",
+          "qty1_parsed": {
+           "value": 1.1,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　トマトケチャップ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
        }
       ],
-      "nutrition": "エネルギー 256.00kcal　蛋白質 16.70g　脂質 20.80g　炭水化物 6.20g　食塩相当量 1.20g",
-      "photo": "photos/0eb212c5e703.jpg"
+      "nutrition": "エネルギー 256.00kcal　蛋白質 25.40g　脂質 8.10g　炭水化物 27.20g　食塩相当量 2.40g",
+      "photo": "photos/93e152145861.jpg"
      }
     },
-    "day_total": "エネルギー 464kcal\n蛋白質 25.6g\n脂質 34.1g\n炭水化物 20.5g\n食塩相当量 2.4g"
+    "day_total": "エネルギー 506kcal\n蛋白質 46.4g\n脂質 14.3g\n炭水化物 55.4g\n食塩相当量 6.2g"
    },
-   "2026-11-26": {
-    "short_label": "11/26（木）",
+   "2026-12-29": {
+    "short_label": "12/29（火）",
     "meals": {
      "昼食": {
       "dishes": [
        {
-        "name": "豚から揚げ黒酢炒め",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "name": "焼き鳥丼",
+        "method": "①玉葱（サラダにも使用）は薄切りにし、鶏肉は食べやすく切る。\n②フライパンに油を熱して①を炒め、たれ（お好みで加減）を加えて調味する。\n③丼に温かいご飯を盛り、②をのせる。",
         "ingredients": [
          {
-          "name": "豚唐の黒酢炒め（冷凍）",
+          "name": "若鶏ムネ肉",
           "qty1_raw": "120ｇ",
           "qty3_raw": "360ｇ",
           "qty1_parsed": {
@@ -68194,18 +64317,118 @@ const COURSES = {
            "approx": false,
            "raw": "120ｇ"
           }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "焼鳥のたれ",
+          "qty1_raw": "2/3袋",
+          "qty3_raw": "2袋",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "袋",
+           "approx": false,
+           "raw": "2/3袋"
+          }
          }
         ],
         "allergens": [
-         "小麦 乳成分"
+         "小麦"
         ]
        },
        {
-        "name": "焼売",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用8～10分）。",
+        "name": "白はんぺんとひじきのサラダ",
+        "method": "①白はんぺんは解凍して短冊切りにする。\n②玉葱（丼にも使用）は薄切りにする。\n③ひじきはたっぷりの水につけて戻し、洗って水気をきって②と共に約2分ゆで、水にさらし、水気をきる。\n④調味料を合わせ、①、③をあえる。",
         "ingredients": [
          {
-          "name": "シューマイ（冷凍）",
+          "name": "白はんぺん（冷凍）",
+          "qty1_raw": "1/3枚",
+          "qty3_raw": "1枚",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "枚",
+           "approx": false,
+           "raw": "1/3枚"
+          }
+         },
+         {
+          "name": "小芽ひじき",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "10ｇ",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　ごま油",
+          "qty1_raw": "1.3ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "みそ汁（焼麩・ほうれん草）",
+        "method": "①鍋にだし汁を入れて煮立て、焼麩、凍ったままのほうれん草を加えて煮、みそを溶かし入れる。",
+        "ingredients": [
+         {
+          "name": "焼麩",
           "qty1_raw": "2コ",
           "qty3_raw": "6コ",
           "qty1_parsed": {
@@ -68214,26 +64437,41 @@ const COURSES = {
            "approx": false,
            "raw": "2コ"
           }
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "豆腐干の中華あんかけ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6分）。",
-        "ingredients": [
+         },
          {
-          "name": "豆腐干の中華あんかけ（冷凍）",
-          "qty1_raw": "30ｇ",
-          "qty3_raw": "90ｇ",
+          "name": "ほうれん草（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
           "qty1_parsed": {
-           "value": 30.0,
+           "value": 20.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "30ｇ"
+           "raw": "20ｇ"
           }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
          }
         ],
         "allergens": [
@@ -68241,109 +64479,51 @@ const COURSES = {
         ]
        }
       ],
-      "nutrition": "エネルギー 210.00kcal　蛋白質 10.10g　脂質 9.60g　炭水化物 20.10g　食塩相当量 1.70g",
-      "photo": "photos/c010ed295203.jpg"
+      "nutrition": "エネルギー 293.00kcal　蛋白質 30.60g　脂質 13.20g　炭水化物 17.50g　食塩相当量 2.80g",
+      "photo": "photos/492f77c4fc27.jpg"
      },
      "夕食": {
       "dishes": [
        {
-        "name": "牛肉とごぼうのしぐれ煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "name": "豚肉の西京漬け焼き",
+        "method": "①凍ったままのカリフラワーはゆでて水気をきる。\n②豚肉は食べやすく切り、西京漬けの素（お好みで加減）をもみ込む。\n③フライパンに油を熱し、②を焼き、器に盛って①を添える。",
         "ingredients": [
          {
-          "name": "牛肉とごぼうのしぐれ煮（冷凍）",
-          "qty1_raw": "120ｇ",
-          "qty3_raw": "360ｇ",
+          "name": "豚切り落とし肉",
+          "qty1_raw": "80ｇ",
+          "qty3_raw": "240ｇ",
           "qty1_parsed": {
-           "value": 120.0,
+           "value": 80.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "120ｇ"
+           "raw": "80ｇ"
           }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "ビーフンと野菜の炒め煮",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10～12分）。",
-        "ingredients": [
+         },
          {
-          "name": "ビーフンと野菜の炒め煮（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
+          "name": "西京漬けの素",
+          "qty1_raw": "2/3袋",
+          "qty3_raw": "2袋",
           "qty1_parsed": {
-           "value": 50.0,
+           "value": 0.6666666666666666,
+           "unit": "袋",
+           "approx": false,
+           "raw": "2/3袋"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分 卵"
-        ]
-       },
-       {
-        "name": "オクラの信田あえ",
-        "method": "①流水解凍する。",
-        "ingredients": [
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
          {
-          "name": "オクラの信田あえ(冷凍）",
-          "qty1_raw": "25ｇ",
-          "qty3_raw": "75ｇ",
-          "qty1_parsed": {
-           "value": 25.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "25ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 288.00kcal　蛋白質 7.70g　脂質 12.90g　炭水化物 34.00g　食塩相当量 2.50g ※麺の栄養量を含む",
-      "photo": "photos/ec6d97990867.jpg"
-     }
-    },
-    "day_total": "エネルギー 498kcal\n蛋白質 17.8g\n脂質 22.5g\n炭水化物 54.1g\n食塩相当量 4.2g"
-   },
-   "2026-11-27": {
-    "short_label": "11/27（金）",
-    "meals": {
-     "昼食": {
-      "dishes": [
-       {
-        "name": "チキンの豆乳クリーム",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
-         {
-          "name": "チキンの豆乳クリーム（冷凍）",
-          "qty1_raw": "120ｇ",
-          "qty3_raw": "360ｇ",
-          "qty1_parsed": {
-           "value": 120.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "120ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "冬瓜の生姜あんかけ",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "冬瓜の生姜あんかけ(冷凍)",
+          "name": "カリフラワー（冷凍）",
           "qty1_raw": "40ｇ",
           "qty3_raw": "120ｇ",
           "qty1_parsed": {
@@ -68354,24 +64534,169 @@ const COURSES = {
           }
          }
         ],
-        "allergens": [
-         "小麦"
-        ]
+        "allergens": []
        },
        {
-        "name": "なすのおかかあえ",
-        "method": "①流水解凍する。",
+        "name": "オクラのそぼろ煮",
+        "method": "①玉葱は薄切りにする。\n②鍋に水、鶏がらスープの素、しょうゆ、①を入れて煮立て、ひき肉、凍ったままのオクラを加えて蓋をして煮、こしょうで味を調える。",
         "ingredients": [
          {
-          "name": "なすのおかか和え（冷凍）",
-          "qty1_raw": "31ｇ",
-          "qty3_raw": "93ｇ",
+          "name": "鶏ひき肉",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
           "qty1_parsed": {
-           "value": 31.0,
+           "value": 20.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "31ｇ"
+           "raw": "20ｇ"
           }
+         },
+         {
+          "name": "オクラ刻み（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "60ｍｌ",
+          "qty3_raw": "180ｍｌ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "60ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　鶏がらスープの素",
+          "qty1_raw": "0.8ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 0.8,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.8ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "すまし汁（とろろ昆布・小松菜）",
+        "method": "①鍋にだし汁、調味料を入れて煮立て、凍ったままの小松菜を加えて煮、椀に盛り、とろろ昆布をのせる。",
+        "ingredients": [
+         {
+          "name": "とろろ昆布（粉末）",
+          "qty1_raw": "2/3袋",
+          "qty3_raw": "2袋",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "袋",
+           "approx": false,
+           "raw": "2/3袋"
+          }
+         },
+         {
+          "name": "小松菜（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
          }
         ],
         "allergens": [
@@ -68379,37 +64704,70 @@ const COURSES = {
         ]
        }
       ],
-      "nutrition": "エネルギー 181.00kcal　蛋白質 10.10g　脂質 8.70g　炭水化物 14.50g　食塩相当量 1.70g ※麺の栄養量を含む・汁の塩分は1/2で算出",
-      "photo": "photos/cc945fadf7a8.jpg"
-     },
-     "夕食": {
+      "nutrition": "エネルギー 312.00kcal　蛋白質 22.40g　脂質 18.50g　炭水化物 16.70g　食塩相当量 2.90g",
+      "photo": "photos/0ab46efd60a3.jpg"
+     }
+    },
+    "day_total": "エネルギー 605kcal\n蛋白質 53.0g\n脂質 31.7g\n炭水化物 34.2g\n食塩相当量 5.7g"
+   },
+   "2026-12-30": {
+    "short_label": "12/30（水）",
+    "meals": {
+     "昼食": {
       "dishes": [
        {
-        "name": "豚肉とたけのこの中華風",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "name": "豚肉となすのオイスター煮",
+        "method": "①豚肉に酒、しょうゆ、片栗粉をもみ込む。\n②鍋にごま油を熱して①を炒め、凍ったままの揚げなす、グリンピースを加えて更に炒め、水、酒、たれ（お好みで加減）を加えて蓋をして煮、塩、こしょうで味を調える。",
         "ingredients": [
          {
-          "name": "豚肉と竹の子の中華風（冷凍）",
-          "qty1_raw": "120ｇ",
-          "qty3_raw": "360ｇ",
+          "name": "豚コマ",
+          "qty1_raw": "80ｇ",
+          "qty3_raw": "240ｇ",
           "qty1_parsed": {
-           "value": 120.0,
+           "value": 80.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "120ｇ"
+           "raw": "80ｇ"
           }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "ナポリタン",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約5分）。",
-        "ingredients": [
+         },
          {
-          "name": "ナポリタン（冷凍）",
+          "name": "　酒",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　片栗粉",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "揚げナス（冷凍）",
           "qty1_raw": "60ｇ",
           "qty3_raw": "180ｇ",
           "qty1_parsed": {
@@ -68418,18 +64776,962 @@ const COURSES = {
            "approx": false,
            "raw": "60ｇ"
           }
+         },
+         {
+          "name": "グリンピース（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　ごま油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "60ｍｌ",
+          "qty3_raw": "180ｍｌ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "60ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "オイスターソース炒めのたれ",
+          "qty1_raw": "1/2袋",
+          "qty3_raw": "1 1/2袋",
+          "qty1_parsed": {
+           "value": 0.5,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/2袋"
+          }
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
          }
         ],
         "allergens": [
-         "小麦 乳成分 卵"
+         "小麦"
         ]
        },
        {
-        "name": "菜の花のごまあえ",
-        "method": "①流水解凍する。",
+        "name": "ツナポテトサラダ",
+        "method": "①ツナフレーク油漬は油をきっておく。\n②じゃが芋は半月又いちょう切りにし、水にさらす。玉葱は薄切りにする。\n③②は共にゆで、水気をきる。\n④調味料で①、③をあえる。",
         "ingredients": [
          {
-          "name": "菜の花のごまあえ(冷凍)",
+          "name": "ツナフレーク油漬（70g）",
+          "qty1_raw": "1/3コ",
+          "qty3_raw": "1コ",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1/3コ"
+          }
+         },
+         {
+          "name": "じゃが芋",
+          "qty1_raw": "2/3コ",
+          "qty3_raw": "2コ",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2/3コ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　マヨネーズ",
+          "qty1_raw": "5.3ｇ",
+          "qty3_raw": "大1 1/3",
+          "qty1_parsed": {
+           "value": 5.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "鶏がらスープ（小松菜・マカロニ）",
+        "method": "①鍋に水、鶏がらスープの素を入れて煮立て、凍ったままの小松菜、マカロニを加えて煮、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "小松菜（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "マカロニ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　鶏がらスープの素",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 502.00kcal　蛋白質 22.60g　脂質 35.50g　炭水化物 26.60g　食塩相当量 2.90g",
+      "photo": "photos/7dd5f8a98aca.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "鶏肉といんげんの梅風味炒め",
+        "method": "①玉葱（煮ものにも使用）は薄切り、鶏肉は食べやすく切る。\n②練り梅（お好みで加減）、調味料を合わせておく。\n③フライパンに油を熱して①を炒め、凍ったままのいんげんを加えて更に炒め、②で調味する。",
+        "ingredients": [
+         {
+          "name": "若鶏ムネ肉",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         },
+         {
+          "name": "いんげん（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "練り梅",
+          "qty1_raw": "1/3袋",
+          "qty3_raw": "1袋",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/3袋"
+          }
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "ウインナーとチンゲン菜の煮もの",
+        "method": "①玉葱（炒めにも使用）は薄切りにする。\n②鍋にだし汁、調味料、①を入れて煮立て、凍ったままのウインナー、チンゲン菜を加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "皮なしウインナー(冷凍)",
+          "qty1_raw": "2本",
+          "qty3_raw": "6本",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "本",
+           "approx": false,
+           "raw": "2本"
+          }
+         },
+         {
+          "name": "チンゲン菜（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "60ｍｌ",
+          "qty3_raw": "180ｍｌ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "60ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 1.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "乳成分"
+        ]
+       },
+       {
+        "name": "みそ汁（焼麩・わかめ）",
+        "method": "①鍋にだし汁を入れて煮立て、焼麩、わかめを加えて煮、みそを溶かし入れる。",
+        "ingredients": [
+         {
+          "name": "焼麩",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2コ"
+          }
+         },
+         {
+          "name": "乾燥カットわかめ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "5ｇ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 362.00kcal　蛋白質 29.50g　脂質 22.50g　炭水化物 14.50g　食塩相当量 3.80g",
+      "photo": "photos/b66e5fffc717.jpg"
+     }
+    },
+    "day_total": "エネルギー 864kcal\n蛋白質 52.1g\n脂質 58.0g\n炭水化物 41.1g\n食塩相当量 6.7g"
+   },
+   "2026-12-31": {
+    "short_label": "12/31（木）",
+    "meals": {
+     "昼食": {
+      "dishes": [
+       {
+        "name": "牛肉とブロッコリーのマスタード炒め",
+        "method": "①牛肉に酒、しょうゆ、片栗粉をもみ込む。\n②玉葱（スープにも使用）はくし形切りにする。\n③粒入りマスタード（お好みで加減）、さとう、酒、しょうゆ、みりんを合わせておく。\n④フライパンに油を熱して牛肉、②を炒め、火が通ったら凍ったままのブロッコリー加えて更に炒め、③で調味する。",
+        "ingredients": [
+         {
+          "name": "牛コマ",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　片栗粉",
+          "qty1_raw": "0.6ｇ",
+          "qty3_raw": "小 2/3",
+          "qty1_parsed": {
+           "value": 0.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "ブロッコリー（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "粒入りマスタード",
+          "qty1_raw": "2/3袋",
+          "qty3_raw": "2袋",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "袋",
+           "approx": false,
+           "raw": "2/3袋"
+          }
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "白はんぺんと里芋の煮もの",
+        "method": "①白はんぺんは解凍して短冊切りにする。\n②鍋にだし汁、調味料を入れて煮立て、①、凍ったままの里芋、枝豆を加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "白はんぺん（冷凍）",
+          "qty1_raw": "1/3枚",
+          "qty3_raw": "1枚",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "枚",
+           "approx": false,
+           "raw": "1/3枚"
+          }
+         },
+         {
+          "name": "里芋（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "むき枝豆（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 1.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "スープ（玉葱・パセリ）",
+        "method": "①玉葱（炒めにも使用）は薄切りにする。\n②鍋に水、コンソメ、酒、①を入れて煮、塩、こしょうで味を調え、パセリを散らす。",
+        "ingredients": [
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "乾燥パセリ",
+          "qty1_raw": "1/3袋",
+          "qty3_raw": "1袋",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/3袋"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　コンソメ",
+          "qty1_raw": "1.1ｇ",
+          "qty3_raw": "2/3コ",
+          "qty1_parsed": {
+           "value": 1.1,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 256.00kcal　蛋白質 17.20g　脂質 11.50g　炭水化物 21.60g　食塩相当量 3.20g",
+      "photo": "photos/298e625c9f92.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "年越し肉そば",
+        "method": "①玉葱は薄切りにする。\n②豚肉に酒、塩をもみ込んでおく。\n③鍋にごま油を熱して①、②、凍ったままのごぼうを炒め、だし汁、調味料を加えて煮、つゆを作る。\n④そばはたっぷりの熱湯で約5分ゆで、流水でもみ洗いして水気をきる。\n⑤④を器に盛り、③のつゆをかける。",
+        "ingredients": [
+         {
+          "name": "とろろそば（乾麺）",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         },
+         {
+          "name": "豚コマ",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "3.3ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 3.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "ささがき牛蒡（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　ごま油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "300ｍｌ",
+          "qty3_raw": "900ｍｌ",
+          "qty1_parsed": {
+           "value": 300.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "300ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.6ｇ",
+          "qty3_raw": "小 1/3",
+          "qty1_parsed": {
+           "value": 0.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "18ｇ",
+          "qty3_raw": "大3",
+          "qty1_parsed": {
+           "value": 18.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "18ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "18ｇ",
+          "qty3_raw": "大3",
+          "qty1_parsed": {
+           "value": 18.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "18ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 そば"
+        ]
+       },
+       {
+        "name": "かぼちゃコロッケ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約15分）。",
+        "ingredients": [
+         {
+          "name": "かぼちゃコロッケ（油調済）（冷凍）",
           "qty1_raw": "30ｇ",
           "qty3_raw": "90ｇ",
           "qty1_parsed": {
@@ -68443,25 +65745,291 @@ const COURSES = {
         "allergens": [
          "小麦"
         ]
+       },
+       {
+        "name": "キャベツのコーンあえ",
+        "method": "①凍ったままのキャベツ、コーンは共にゆで、水気を絞る。\n②お好みのドレッシングで①をあえる。",
+        "ingredients": [
+         {
+          "name": "キャベツ乱切り（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         },
+         {
+          "name": "カーネルコーン（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
+          }
+         },
+         {
+          "name": "　お好みのドレッシング",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "適量",
+           "approx": false,
+           "raw": "適量"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
        }
       ],
-      "nutrition": "エネルギー 300.00kcal　蛋白質 10.80g　脂質 18.00g　炭水化物 23.10g　食塩相当量 1.90g",
-      "photo": "photos/e33ba8015381.jpg"
+      "nutrition": "エネルギー 635.00kcal　蛋白質 28.90g　脂質 17.90g　炭水化物 90.20g　食塩相当量 4.50g ※麺の栄養量を含む・汁の塩分は1/2で算出",
+      "photo": "photos/46485f8dd223.jpg"
      }
     },
-    "day_total": "エネルギー 481kcal\n蛋白質 20.9g\n脂質 26.7g\n炭水化物 37.6g\n食塩相当量 3.6g"
+    "day_total": "エネルギー 891kcal\n蛋白質 46.1g\n脂質 29.4g\n炭水化物 111.8g\n食塩相当量 7.7g"
    },
-   "2026-11-28": {
-    "short_label": "11/28（土）",
+   "2027-01-01": {
+    "short_label": "1/1（金）",
     "meals": {
      "昼食": {
       "dishes": [
        {
-        "name": "スケソウダラの生姜醤油焼き",
-        "method": "①凍ったままのブロッコリーはゆで、水気をきる。\n②魚は凍ったまま袋ごと沸騰したお湯に入れ、加熱し（約8分）、①を添える。",
+        "name": "お煮しめ風",
+        "method": "①糸こんにゃくは食べやすく切り、ゆでて水気をきる。\n②鶏肉は食べやすく切る。\n③鍋にだし汁、調味料を入れて煮立て、①、②、凍ったままのれんこんを加えて蓋をして煮る。",
         "ingredients": [
          {
-          "name": "助宗タラ生姜醤油焼（調理済）（冷凍）",
+          "name": "若鶏モモ肉",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         },
+         {
+          "name": "れんこん（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "糸こんにゃく又しらたき",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "80ｍｌ",
+          "qty3_raw": "240ｍｌ",
+          "qty1_parsed": {
+           "value": 80.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "80ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 1.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "小ぶりなえび天ぷら",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "小ぶりなえび天ぷら(冷凍)",
+          "qty1_raw": "2尾",
+          "qty3_raw": "6尾",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "尾",
+           "approx": false,
+           "raw": "2尾"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分 卵 えび"
+        ]
+       },
+       {
+        "name": "塩昆布ご飯",
+        "method": "①塩吹昆布（お好みで加減）は細かく刻み、ご飯と混ぜて味を馴染ませる。",
+        "ingredients": [
+         {
+          "name": "塩吹昆布",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "10ｇ",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          }
+         },
+         {
+          "name": "　ご飯",
+          "qty1_raw": "約200ｇ",
+          "qty3_raw": "約600ｇ",
+          "qty1_parsed": {
+           "value": 200.0,
+           "unit": "ｇ",
+           "approx": true,
+           "raw": "約200ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "すまし汁（花麩･ほうれん草）",
+        "method": "①鍋にだし汁、調味料を入れて煮立て、花麩、凍ったままのほうれん草を加えて煮る。",
+        "ingredients": [
+         {
+          "name": "花麩",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2コ"
+          }
+         },
+         {
+          "name": "ほうれん草（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 276.00kcal　蛋白質 21.70g　脂質 15.70g　炭水化物 13.00g　食塩相当量 2.60g",
+      "photo": "photos/fa75b641075b.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "モーカの黒酢焼き",
+        "method": "①凍ったままのいんげんはゆでて水気をきる。\n②凍ったままの魚に酒、塩、こしょうする。\n③フライパンに油を熱して水気を押さえて小麦粉をまぶした魚を焼き、ソース（お好みで加減）を加えてからめ、器に盛り、①を添える。",
+        "ingredients": [
+         {
+          "name": "モーカ切身（80g）（冷凍）",
           "qty1_raw": "1切",
           "qty3_raw": "3切",
           "qty1_parsed": {
@@ -68469,6 +66037,599 @@ const COURSES = {
            "unit": "切",
            "approx": false,
            "raw": "1切"
+          }
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         },
+         {
+          "name": "　小麦粉",
+          "qty1_raw": "適量",
+          "qty3_raw": "適量",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "適量",
+           "approx": false,
+           "raw": "適量"
+          },
+          "own": true
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "黒酢ソース",
+          "qty1_raw": "2/3袋",
+          "qty3_raw": "2袋",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "袋",
+           "approx": false,
+           "raw": "2/3袋"
+          }
+         },
+         {
+          "name": "いんげん（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "豚肉とカリフラワーの煮もの",
+        "method": "①玉葱（鶏がらスープにも使用）は薄切りにする。\n②鍋にだし汁、調味料、①を入れて煮立て、豚肉、凍ったままのカリフラワーを加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "豚コマ",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "カリフラワー（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.5ｇ",
+          "qty3_raw": "小 1/4",
+          "qty1_parsed": {
+           "value": 0.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "鶏がらスープ（春雨・玉葱）",
+        "method": "①玉葱（煮ものにも使用）は薄切りにする。\n②鍋に水、鶏がらスープの素、①を入れて煮立て、春雨を加えて約4分煮、こしょうで味を調える。",
+        "ingredients": [
+         {
+          "name": "春雨",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　鶏がらスープの素",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 298.00kcal　蛋白質 25.30g　脂質 11.00g　炭水化物 26.80g　食塩相当量 2.50g",
+      "photo": "photos/cba7cc818025.jpg"
+     }
+    },
+    "day_total": "エネルギー 574kcal\n蛋白質 47.0g\n脂質 26.7g\n炭水化物 39.8g\n食塩相当量 5.1g"
+   },
+   "2027-01-02": {
+    "short_label": "1/2（土）",
+    "meals": {
+     "昼食": {
+      "dishes": [
+       {
+        "name": "豚肉の甘辛炒め",
+        "method": "①豚肉に酒、しょうゆ、片栗粉をもみ込む。\n②じゃが芋は半月又いちょう切りにして水にさらし、固めにゆでる。\n③フライパンにごま油を熱し、①、②を炒め、凍ったままのピーマンスライスを加えて更に炒め、調味料で調味する。",
+        "ingredients": [
+         {
+          "name": "豚コマ",
+          "qty1_raw": "80ｇ",
+          "qty3_raw": "240ｇ",
+          "qty1_parsed": {
+           "value": 80.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "80ｇ"
+          }
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "1.6ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.6,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　片栗粉",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "じゃが芋",
+          "qty1_raw": "1コ",
+          "qty3_raw": "3コ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1コ"
+          }
+         },
+         {
+          "name": "２色ピーマンスライス（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　ごま油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "大 2/3",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "9ｇ",
+          "qty3_raw": "大1 1/2",
+          "qty1_parsed": {
+           "value": 9.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "9ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "9ｇ",
+          "qty3_raw": "大1 1/2",
+          "qty1_parsed": {
+           "value": 9.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "9ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "五目豆",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "五目豆（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "みそ汁（チンゲン菜・玉葱）",
+        "method": "①玉葱は薄切りにする。\n②鍋にだし汁、①を入れて煮立て、凍ったままのチンゲン菜を加えて煮、みそを溶かし入れる。",
+        "ingredients": [
+         {
+          "name": "チンゲン菜（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       }
+      ],
+      "nutrition": "エネルギー 375.00kcal　蛋白質 22.40g　脂質 17.90g　炭水化物 35.00g　食塩相当量 3.10g",
+      "photo": "photos/b038320e16f8.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "鶏つくねのバーベキューソース",
+        "method": "①凍ったままの小松菜はゆでて水に取り、水気を絞る。\n②玉葱（煮ものにも使用）はみじん切りにして、フライパンで炒めて冷ましておく。\n③ひき肉に塩を加えてよくこね、②、こしょう、片栗粉、マヨネーズを加えてよく混ぜ、1人2コ当ての小判型にする。\n④フライパンに油を熱して③を焼き、ソース（お好みで加減）を加えてからめ、器に盛り、①を添える。",
+        "ingredients": [
+         {
+          "name": "鶏ひき肉",
+          "qty1_raw": "100ｇ",
+          "qty3_raw": "300ｇ",
+          "qty1_parsed": {
+           "value": 100.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "100ｇ"
+          }
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         },
+         {
+          "name": "　片栗粉",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　マヨネーズ",
+          "qty1_raw": "5.3ｇ",
+          "qty3_raw": "大1 1/3",
+          "qty1_parsed": {
+           "value": 5.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "バーベキューソース",
+          "qty1_raw": "2/3袋",
+          "qty3_raw": "2袋",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "袋",
+           "approx": false,
+           "raw": "2/3袋"
+          }
+         },
+         {
+          "name": "小松菜（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "ツナとブロッコリーの煮もの",
+        "method": "①玉葱（鶏つくねにも使用）は薄切りにする。\n②ツナフレーク油漬は油をきっておく。\n③鍋にだし汁、調味料、①を入れて煮立て、②、凍ったままのブロッコリーを加えて蓋をして煮る。",
+        "ingredients": [
+         {
+          "name": "ツナフレーク油漬（70g）",
+          "qty1_raw": "1/3コ",
+          "qty3_raw": "1コ",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1/3コ"
           }
          },
          {
@@ -68481,38 +66642,9 @@ const COURSES = {
            "approx": false,
            "raw": "30ｇ"
           }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "かぶと油揚げの煮もの",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
+         },
          {
-          "name": "かぶと油揚げの煮物（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "金時豆",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "金時豆煮（冷凍）",
+          "name": "玉葱",
           "qty1_raw": "20ｇ",
           "qty3_raw": "60ｇ",
           "qty1_parsed": {
@@ -68521,86 +66653,200 @@ const COURSES = {
            "approx": false,
            "raw": "20ｇ"
           }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "60ｍｌ",
+          "qty3_raw": "180ｍｌ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "60ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "1.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 1.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "スープ（コーン・パセリ）",
+        "method": "①鍋に水、コンソメ、酒を入れて煮立て、コーンを加えて煮、塩、こしょうで味を調え、パセリを散らす。",
+        "ingredients": [
+         {
+          "name": "カーネルコーン（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
+          }
+         },
+         {
+          "name": "乾燥パセリ",
+          "qty1_raw": "1/3袋",
+          "qty3_raw": "1袋",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "袋",
+           "approx": false,
+           "raw": "1/3袋"
+          }
+         },
+         {
+          "name": "　水",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　コンソメ",
+          "qty1_raw": "1.1ｇ",
+          "qty3_raw": "2/3コ",
+          "qty1_parsed": {
+           "value": 1.1,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1.1ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 5.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
          }
         ],
         "allergens": []
        }
       ],
-      "nutrition": "エネルギー 147.00kcal　蛋白質 14.90g　脂質 1.70g　炭水化物 16.00g　食塩相当量 1.00g",
-      "photo": "photos/f7c3db014a31.jpg"
-     },
-     "夕食": {
+      "nutrition": "エネルギー 402.00kcal　蛋白質 24.90g　脂質 26.10g　炭水化物 20.10g　食塩相当量 3.70g",
+      "photo": "photos/1d8403df3f7a.jpg"
+     }
+    },
+    "day_total": "エネルギー 777kcal\n蛋白質 47.3g\n脂質 44.0g\n炭水化物 55.1g\n食塩相当量 6.8g"
+   },
+   "2027-01-03": {
+    "short_label": "1/3（日）",
+    "meals": {
+     "昼食": {
       "dishes": [
        {
-        "name": "チャプチェ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約9分）。",
+        "name": "かれいのみそバターホイル蒸し",
+        "method": "①凍ったままの魚に酒、塩を振っておく。\n②酒、みりん、みそを合わせておく。\n③アルミホイルを広げて魚をのせて②を塗り、更に凍ったままの小松菜、コーン、バターをのせて包む。\n④フライパンに③を並べて水少々を入れ、蓋をして中火で魚に火が通るまで蒸し焼く。",
         "ingredients": [
          {
-          "name": "チャプチェ（冷凍）",
-          "qty1_raw": "108ｇ",
-          "qty3_raw": "325ｇ",
+          "name": "アブラガレイ切身80g（冷凍）",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
           "qty1_parsed": {
-           "value": 108.0,
-           "unit": "ｇ",
+           "value": 1.0,
+           "unit": "切",
            "approx": false,
-           "raw": "108ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "海鮮お好み焼き",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10分）、お好みでマヨネーズ、ソースをかける。",
-        "ingredients": [
-         {
-          "name": "海鮮ミニお好み焼き（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
+           "raw": "1切"
           }
          },
          {
-          "name": "　マヨネーズ",
-          "qty1_raw": "4ｇ",
-          "qty3_raw": "大1",
+          "name": "　酒",
+          "qty1_raw": "3.3ｇ",
+          "qty3_raw": "大 2/3",
           "qty1_parsed": {
-           "value": 4.0,
+           "value": 3.3,
            "unit": "ｇ",
            "approx": false,
-           "raw": "4ｇ"
+           "raw": "3.3ｇ"
           },
           "own": true
          },
          {
-          "name": "　ソース",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
           "qty1_parsed": {
-           "value": 6.0,
+           "value": 0.3,
            "unit": "ｇ",
            "approx": false,
-           "raw": "6ｇ"
+           "raw": "0.3ｇ"
           },
           "own": true
-         }
-        ],
-        "allergens": [
-         "小麦 卵"
-        ]
-       },
-       {
-        "name": "青菜のくるみあえ",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
-        "ingredients": [
+         },
          {
-          "name": "青菜のくるみあえ（冷凍）",
+          "name": "小松菜（冷凍）",
           "qty1_raw": "20ｇ",
           "qty3_raw": "60ｇ",
           "qty1_parsed": {
@@ -68609,127 +66855,6 @@ const COURSES = {
            "approx": false,
            "raw": "20ｇ"
           }
-         }
-        ],
-        "allergens": [
-         "小麦 くるみ"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 279.00kcal　蛋白質 8.10g　脂質 15.90g　炭水化物 26.30g　食塩相当量 2.50g",
-      "photo": "photos/9b4be3fda3d4.jpg"
-     }
-    },
-    "day_total": "エネルギー 426kcal\n蛋白質 23.0g\n脂質 17.6g\n炭水化物 42.3g\n食塩相当量 3.5g"
-   },
-   "2026-11-29": {
-    "short_label": "11/29（日）",
-    "meals": {
-     "昼食": {
-      "dishes": [
-       {
-        "name": "七種具材の中華丼",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10分）、温かいご飯にのせる。",
-        "ingredients": [
-         {
-          "name": "中華丼（冷凍）",
-          "qty1_raw": "108ｇ",
-          "qty3_raw": "324ｇ",
-          "qty1_parsed": {
-           "value": 108.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "108ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "すき昆布とえのきの酢の物",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "すき昆布とえのきの酢の物（冷凍）",
-          "qty1_raw": "50ｇ",
-          "qty3_raw": "150ｇ",
-          "qty1_parsed": {
-           "value": 50.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "50ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       },
-       {
-        "name": "ほうれん草と人参の白あえ",
-        "method": "①流水解凍する。",
-        "ingredients": [
-         {
-          "name": "ほうれん草と人参の白和え(冷凍)",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
-          "qty1_parsed": {
-           "value": 40.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "40ｇ"
-          }
-         }
-        ],
-        "allergens": [
-         "小麦"
-        ]
-       }
-      ],
-      "nutrition": "エネルギー 120.00kcal　蛋白質 4.90g　脂質 5.10g　炭水化物 16.10g　食塩相当量 2.60g",
-      "photo": "photos/9e536c3593cd.jpg"
-     },
-     "夕食": {
-      "dishes": [
-       {
-        "name": "メンチカツ＆野菜コロッケ",
-        "method": "①コーンはゆで、水気をきる。\n②メンチカツとコロッケは凍ったまま袋ごと沸騰したお湯に入れ、加熱し（メンチカツ5人用約25分、コロッケ5人用約4分）、ソースをかけ、①を添える。",
-        "ingredients": [
-         {
-          "name": "メンチカツ（油調済）（冷凍）",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         },
-         {
-          "name": "コロッケ（野菜入り）（油調済）(冷凍）",
-          "qty1_raw": "1コ",
-          "qty3_raw": "3コ",
-          "qty1_parsed": {
-           "value": 1.0,
-           "unit": "コ",
-           "approx": false,
-           "raw": "1コ"
-          }
-         },
-         {
-          "name": "　ソース",
-          "qty1_raw": "6ｇ",
-          "qty3_raw": "大1",
-          "qty1_parsed": {
-           "value": 6.0,
-           "unit": "ｇ",
-           "approx": false,
-           "raw": "6ｇ"
-          },
-          "own": true
          },
          {
           "name": "カーネルコーン（冷凍）",
@@ -68741,18 +66866,64 @@ const COURSES = {
            "approx": false,
            "raw": "10ｇ"
           }
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "2.5ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 2.5,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2.5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　バター又マーガリン",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
          }
         ],
-        "allergens": [
-         "小麦 乳成分 小麦 乳成分 卵"
-        ]
+        "allergens": []
        },
        {
-        "name": "ひじきと油揚げの煮もの",
-        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約7～8分）。",
+        "name": "ほぐし鶏とオクラのあえもの",
+        "method": "①玉葱は薄切りにしてゆで（途中、凍ったままのオクラを加える）、水気をきる。\n②鶏肉は厚みを平均にして酒を加えた熱湯でゆで、手で裂く。\n③味付けポン酢で①、②をあえる。",
         "ingredients": [
          {
-          "name": "ひじきと揚げの煮物（冷凍）",
+          "name": "若鶏ムネ肉",
           "qty1_raw": "40ｇ",
           "qty3_raw": "120ｇ",
           "qty1_parsed": {
@@ -68761,26 +66932,129 @@ const COURSES = {
            "approx": false,
            "raw": "40ｇ"
           }
-         }
-        ],
-        "allergens": [
-         "小麦 乳成分"
-        ]
-       },
-       {
-        "name": "小松菜のお浸し",
-        "method": "①流水解凍する。",
-        "ingredients": [
+         },
          {
-          "name": "小松菜のおひたし(冷凍)",
-          "qty1_raw": "40ｇ",
-          "qty3_raw": "120ｇ",
+          "name": "　酒",
+          "qty1_raw": "5ｇ",
+          "qty3_raw": "大1",
           "qty1_parsed": {
-           "value": 40.0,
+           "value": 5.0,
            "unit": "ｇ",
            "approx": false,
-           "raw": "40ｇ"
+           "raw": "5ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "オクラ刻み（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
           }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　味付けポン酢",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "すまし汁（里芋・とろろ昆布）",
+        "method": "①鍋にだし汁、調味料を入れて煮立て、凍ったままの里芋を加えて煮、椀に盛り、とろろ昆布をのせる。",
+        "ingredients": [
+         {
+          "name": "里芋（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "とろろ昆布（粉末）",
+          "qty1_raw": "2/3袋",
+          "qty3_raw": "2袋",
+          "qty1_parsed": {
+           "value": 0.6666666666666666,
+           "unit": "袋",
+           "approx": false,
+           "raw": "2/3袋"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大 1/2",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みりん",
+          "qty1_raw": "2ｇ",
+          "qty3_raw": "小1",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "2ｇ"
+          },
+          "own": true
          }
         ],
         "allergens": [
@@ -68788,12 +67062,249 @@ const COURSES = {
         ]
        }
       ],
-      "nutrition": "エネルギー 368.00kcal　蛋白質 8.40g　脂質 23.70g　炭水化物 31.40g　食塩相当量 2.70g",
-      "photo": "photos/5e891d75e225.jpg"
+      "nutrition": "エネルギー 239.00kcal　蛋白質 27.50g　脂質 7.00g　炭水化物 15.30g　食塩相当量 2.30g",
+      "photo": "photos/3df2a903f7be.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "豚丼",
+        "method": "①玉葱は薄切りにし、豚肉は食べやすく切る。\n②鍋に油を熱して①を炒め、だし汁、調味料を加えて蓋をして煮る。\n③丼に温かいご飯を盛り、②をのせる。",
+        "ingredients": [
+         {
+          "name": "豚切り落とし肉",
+          "qty1_raw": "80ｇ",
+          "qty3_raw": "240ｇ",
+          "qty1_parsed": {
+           "value": 80.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "80ｇ"
+          }
+         },
+         {
+          "name": "玉葱",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "50ｍｌ",
+          "qty3_raw": "150ｍｌ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "50ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　さとう",
+          "qty1_raw": "3ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 3.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　酒",
+          "qty1_raw": "8.3ｇ",
+          "qty3_raw": "大1 2/3",
+          "qty1_parsed": {
+           "value": 8.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "8.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　しょうゆ",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "大1 2/3",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "焼ちくわとれんこんの炒めもの",
+        "method": "①焼ちくわは縦半分に切り、斜め切りにする。\n②フライパンに油を熱して①、凍ったままのれんこん、枝豆を炒め、調味料で調味する。",
+        "ingredients": [
+         {
+          "name": "焼ちくわ",
+          "qty1_raw": "1/3本",
+          "qty3_raw": "1本",
+          "qty1_parsed": {
+           "value": 0.3333333333333333,
+           "unit": "本",
+           "approx": false,
+           "raw": "1/3本"
+          }
+         },
+         {
+          "name": "れんこん（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         },
+         {
+          "name": "むき枝豆（冷凍）",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "20ｇ",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          }
+         },
+         {
+          "name": "　油",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　塩",
+          "qty1_raw": "0.3ｇ",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": 0.3,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "0.3ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　こしょう",
+          "qty1_raw": "少々",
+          "qty3_raw": "少々",
+          "qty1_parsed": {
+           "value": null,
+           "unit": "少々",
+           "approx": false,
+           "raw": "少々"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "みそ汁（焼麩・わかめ）",
+        "method": "①鍋にだし汁を入れて煮立て、焼麩、わかめを加えて煮、みそを溶かし入れる。",
+        "ingredients": [
+         {
+          "name": "焼麩",
+          "qty1_raw": "2コ",
+          "qty3_raw": "6コ",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "2コ"
+          }
+         },
+         {
+          "name": "乾燥カットわかめ",
+          "qty1_raw": "1ｇ",
+          "qty3_raw": "5ｇ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "1ｇ"
+          }
+         },
+         {
+          "name": "　だし汁",
+          "qty1_raw": "150ｍｌ",
+          "qty3_raw": "450ｍｌ",
+          "qty1_parsed": {
+           "value": 150.0,
+           "unit": "ｍｌ",
+           "approx": false,
+           "raw": "150ｍｌ"
+          },
+          "own": true
+         },
+         {
+          "name": "　みそ",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 341.00kcal　蛋白質 19.80g　脂質 21.40g　炭水化物 18.10g　食塩相当量 3.50g",
+      "photo": "photos/5891d19f840e.jpg"
      }
     },
-    "day_total": "エネルギー 488kcal\n蛋白質 13.3g\n脂質 28.8g\n炭水化物 47.5g\n食塩相当量 5.3g"
-   },
+    "day_total": "エネルギー 580kcal\n蛋白質 47.3g\n脂質 28.4g\n炭水化物 33.4g\n食塩相当量 5.8g"
+   }
+  }
+ },
+ "chokantanplus": {
+  "label": "超簡単プラス",
+  "color": "B8CCE4",
+  "has_recipe": true,
+  "global_note": "※ご飯の栄養量は含まれません ※使用の魚はすべて「骨取り魚」となりますが、小骨が取りきれていない場合がございますので、ご注意ください。 ",
+  "seasonal_note": null,
+  "days": {
    "2026-11-30": {
     "short_label": "11/30（月）",
     "meals": {
@@ -72890,6 +71401,1026 @@ const COURSES = {
      }
     },
     "day_total": "エネルギー 487kcal\n蛋白質 21.9g\n脂質 25.1g\n炭水化物 44.3g\n食塩相当量 3.3g"
+   },
+   "2026-12-28": {
+    "short_label": "12/28（月）",
+    "meals": {
+     "昼食": {
+      "dishes": [
+       {
+        "name": "さばと豆腐のごま味噌煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "さばと豆腐のごま味噌煮（冷凍）",
+          "qty1_raw": "120ｇ",
+          "qty3_raw": "360ｇ",
+          "qty1_parsed": {
+           "value": 120.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "120ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "キャベツのツナあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "キャベツのツナあえ（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "山形のだし",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "山形のだし（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 かに"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 314.00kcal　蛋白質 15.90g　脂質 13.20g　炭水化物 33.10g　食塩相当量 2.10g",
+      "photo": "photos/9b96aeaf946b.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "メンチカツ＆ピザ風味コロッケ",
+        "method": "①コーンはゆでて水気をきる。\n②メンチカツとピザ風味コロッケは凍ったまま袋ごと沸騰したお湯に入れ、加熱し（メンチカツ5人用約25分、ピザ風味コロッケ5人用約15分）、ソースをかけ、①を添える。",
+        "ingredients": [
+         {
+          "name": "メンチカツ（油調済）（冷凍）",
+          "qty1_raw": "1コ",
+          "qty3_raw": "3コ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1コ"
+          }
+         },
+         {
+          "name": "ピザ風味コロッケ（油調済）（冷凍）",
+          "qty1_raw": "1コ",
+          "qty3_raw": "3コ",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "コ",
+           "approx": false,
+           "raw": "1コ"
+          }
+         },
+         {
+          "name": "　ソース",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "カーネルコーン（冷凍）",
+          "qty1_raw": "10ｇ",
+          "qty3_raw": "30ｇ",
+          "qty1_parsed": {
+           "value": 10.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "10ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分 小麦"
+        ]
+       },
+       {
+        "name": "大根とベーコンの洋風煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "大根とベーコンの洋風煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分 卵"
+        ]
+       },
+       {
+        "name": "ブロッコリーの辛し醤油",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "ブロッコリーの辛し醤油（冷凍）",
+          "qty1_raw": "35ｇ",
+          "qty3_raw": "105ｇ",
+          "qty1_parsed": {
+           "value": 35.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "35ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 337.00kcal　蛋白質 8.40g　脂質 20.20g　炭水化物 31.10g　食塩相当量 2.50g",
+      "photo": "photos/b5ec71160e5f.jpg"
+     }
+    },
+    "day_total": "エネルギー 651kcal\n蛋白質 24.3g\n脂質 33.4g\n炭水化物 64.2g\n食塩相当量 4.6g"
+   },
+   "2026-12-29": {
+    "short_label": "12/29（火）",
+    "meals": {
+     "昼食": {
+      "dishes": [
+       {
+        "name": "牛プルコギ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "牛プルコギ（冷凍）",
+          "qty1_raw": "120ｇ",
+          "qty3_raw": "360ｇ",
+          "qty1_parsed": {
+           "value": 120.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "120ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "ひじきとくわいのサラダ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "ひじきとくわいのサラダ（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "あさりと小松菜の煮びたし",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約5～7分）。",
+        "ingredients": [
+         {
+          "name": "あさりと小松菜の煮びたし（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 247.00kcal　蛋白質 7.30g　脂質 18.60g　炭水化物 11.80g　食塩相当量 2.00g",
+      "photo": "photos/93a71b4edeb0.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "塩豚肉じゃが",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "塩豚肉じゃが（冷凍）",
+          "qty1_raw": "120ｇ",
+          "qty3_raw": "360ｇ",
+          "qty1_parsed": {
+           "value": 120.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "120ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "油揚げとザーサイ煮",
+        "method": "①流水解凍する。※温める場合は、凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～7分）。",
+        "ingredients": [
+         {
+          "name": "油揚げとザーサイ煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "味付けオクラめかぶ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "味付けオクラめかぶ（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 220.00kcal　蛋白質 7.70g　脂質 12.70g　炭水化物 19.70g　食塩相当量 2.70g",
+      "photo": "photos/1d24e5ade405.jpg"
+     }
+    },
+    "day_total": "エネルギー 467kcal\n蛋白質 15.0g\n脂質 31.3g\n炭水化物 31.5g\n食塩相当量 4.7g"
+   },
+   "2026-12-30": {
+    "short_label": "12/30（水）",
+    "meals": {
+     "昼食": {
+      "dishes": [
+       {
+        "name": "赤魚の煮付け",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（約8分）。",
+        "ingredients": [
+         {
+          "name": "赤魚の煮付け（調理済）（冷凍）",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "1切"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "肉団子の白味噌煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6～7分）。",
+        "ingredients": [
+         {
+          "name": "肉団子の白味噌煮（冷凍）",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "ちくわのごま風味",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8分）。",
+        "ingredients": [
+         {
+          "name": "竹輪のごま風味(冷凍)",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 195.00kcal　蛋白質 17.90g　脂質 3.70g　炭水化物 22.50g　食塩相当量 2.50g",
+      "photo": "photos/49f681f9629f.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "チンジャオロース",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "チンジャオロース（冷凍）",
+          "qty1_raw": "120ｇ",
+          "qty3_raw": "360ｇ",
+          "qty1_parsed": {
+           "value": 120.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "120ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "なすのみぞれ煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "なすのみぞれ煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "ブロッコリーのコンソメ風味",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "ブロッコリーのコンソメ風味（冷凍）",
+          "qty1_raw": "35ｇ",
+          "qty3_raw": "105ｇ",
+          "qty1_parsed": {
+           "value": 35.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "35ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 287.00kcal　蛋白質 10.20g　脂質 18.70g　炭水化物 18.20g　食塩相当量 2.60g",
+      "photo": "photos/a271ef63d4c0.jpg"
+     }
+    },
+    "day_total": "エネルギー 482kcal\n蛋白質 28.1g\n脂質 22.4g\n炭水化物 40.7g\n食塩相当量 5.1g"
+   },
+   "2026-12-31": {
+    "short_label": "12/31（木）",
+    "meals": {
+     "昼食": {
+      "dishes": [
+       {
+        "name": "チキンの豆乳クリーム",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "チキンの豆乳クリーム（冷凍）",
+          "qty1_raw": "120ｇ",
+          "qty3_raw": "360ｇ",
+          "qty1_parsed": {
+           "value": 120.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "120ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "ペペロンチーノ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "ペペロンチーノ（冷凍）",
+          "qty1_raw": "60ｇ",
+          "qty3_raw": "180ｇ",
+          "qty1_parsed": {
+           "value": 60.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "60ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分 卵"
+        ]
+       },
+       {
+        "name": "お豆のくるみあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "お豆のくるみあえ（冷凍）",
+          "qty1_raw": "20ｇ",
+          "qty3_raw": "60ｇ",
+          "qty1_parsed": {
+           "value": 20.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "20ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 くるみ"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 246.00kcal　蛋白質 14.20g　脂質 8.00g　炭水化物 28.70g　食塩相当量 2.30g",
+      "photo": "photos/b1c53e4a3148.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "白身魚の揚げ煮（黒酢ソース）",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（約8分）。",
+        "ingredients": [
+         {
+          "name": "助宗たら揚げ煮（黒酢）（冷凍）",
+          "qty1_raw": "1切",
+          "qty3_raw": "3切",
+          "qty1_parsed": {
+           "value": 1.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "1切"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "冬瓜のかに風味餡かけ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "冬瓜のかに風味あんかけ(冷凍)",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵 かに"
+        ]
+       },
+       {
+        "name": "サラダ風ポテト卯の花",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "サラダ風ポテト卯の花(冷凍)",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 171.00kcal　蛋白質 11.60g　脂質 7.60g　炭水化物 14.30g　食塩相当量 1.40g ※麺の栄養量を含む・汁の塩分は1/2で算出",
+      "photo": "photos/38bd255924d6.jpg"
+     }
+    },
+    "day_total": "エネルギー 417kcal\n蛋白質 25.8g\n脂質 15.6g\n炭水化物 43.0g\n食塩相当量 3.7g"
+   },
+   "2027-01-01": {
+    "short_label": "1/1（金）",
+    "meals": {
+     "昼食": {
+      "dishes": [
+       {
+        "name": "麻婆豆腐",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "麻婆豆腐（冷凍）",
+          "qty1_raw": "120ｇ",
+          "qty3_raw": "360ｇ",
+          "qty1_parsed": {
+           "value": 120.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "120ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "ほうれん草のお浸し",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "ほうれん草のお浸し（冷凍）",
+          "qty1_raw": "40ｇ",
+          "qty3_raw": "120ｇ",
+          "qty1_parsed": {
+           "value": 40.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "40ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "豆腐干の中華あんかけ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約6分）。",
+        "ingredients": [
+         {
+          "name": "豆腐干の中華あんかけ（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 134.00kcal　蛋白質 7.10g　脂質 6.10g　炭水化物 13.00g　食塩相当量 1.80g",
+      "photo": "photos/7cedd0d0e896.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "スタミナポーク",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "スタミナポーク（冷凍）",
+          "qty1_raw": "120ｇ",
+          "qty3_raw": "360ｇ",
+          "qty1_parsed": {
+           "value": 120.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "120ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "彩り五穀ひじき",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "彩り五穀ひじき（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "オクラのごまあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "オクラのごま和え（冷凍）",
+          "qty1_raw": "25ｇ",
+          "qty3_raw": "75ｇ",
+          "qty1_parsed": {
+           "value": 25.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "25ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 325.00kcal　蛋白質 12.70g　脂質 21.30g　炭水化物 19.70g　食塩相当量 2.50g",
+      "photo": "photos/da11f8789565.jpg"
+     }
+    },
+    "day_total": "エネルギー 459kcal\n蛋白質 19.8g\n脂質 27.4g\n炭水化物 32.7g\n食塩相当量 4.3g"
+   },
+   "2027-01-02": {
+    "short_label": "1/2（土）",
+    "meals": {
+     "昼食": {
+      "dishes": [
+       {
+        "name": "ビビンバ",
+        "method": "①流水解凍し、温かいご飯にのせる。\n\n◎お好みでよく混ぜてお召し上がりください。",
+        "ingredients": [
+         {
+          "name": "簡単！ビビンバ丼の素（冷凍）",
+          "qty1_raw": "120ｇ",
+          "qty3_raw": "360ｇ",
+          "qty1_parsed": {
+           "value": 120.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "120ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "切干大根とツナのサラダ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "切干大根とツナのサラダ（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       },
+       {
+        "name": "穂先メンマと人参のあえもの",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "穂先メンマと人参の和え物(冷凍)",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 202.00kcal　蛋白質 9.60g　脂質 7.90g　炭水化物 23.30g　食塩相当量 3.30g",
+      "photo": "photos/ce9857932b69.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "焼きめばるの葱油あえ",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "焼きメバルのネギ油和え(冷凍)",
+          "qty1_raw": "2切",
+          "qty3_raw": "6切",
+          "qty1_parsed": {
+           "value": 2.0,
+           "unit": "切",
+           "approx": false,
+           "raw": "2切"
+          }
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "海鮮お好み焼き",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱し（5人用約10分）、お好みでマヨネーズ、ソースをかける。",
+        "ingredients": [
+         {
+          "name": "海鮮ミニお好み焼き（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         },
+         {
+          "name": "　マヨネーズ",
+          "qty1_raw": "4ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 4.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "4ｇ"
+          },
+          "own": true
+         },
+         {
+          "name": "　ソース",
+          "qty1_raw": "6ｇ",
+          "qty3_raw": "大1",
+          "qty1_parsed": {
+           "value": 6.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "6ｇ"
+          },
+          "own": true
+         }
+        ],
+        "allergens": [
+         "小麦 卵"
+        ]
+       },
+       {
+        "name": "ピーマンと春雨の炒め煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "ピーマンと春雨の炒め煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 345.00kcal　蛋白質 14.90g　脂質 24.00g　炭水化物 17.90g　食塩相当量 1.70g",
+      "photo": "photos/c92d59b5827e.jpg"
+     }
+    },
+    "day_total": "エネルギー 547kcal\n蛋白質 24.5g\n脂質 31.9g\n炭水化物 41.2g\n食塩相当量 5.0g"
+   },
+   "2027-01-03": {
+    "short_label": "1/3（日）",
+    "meals": {
+     "昼食": {
+      "dishes": [
+       {
+        "name": "肉団子の甘酢あん",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約12分）。",
+        "ingredients": [
+         {
+          "name": "肉団子の甘酢あん(冷凍)",
+          "qty1_raw": "120ｇ",
+          "qty3_raw": "360ｇ",
+          "qty1_parsed": {
+           "value": 120.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "120ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "いんげんのピーナッツあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "いんげんのピーナッツあえ（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 落花生"
+        ]
+       },
+       {
+        "name": "オクラとゆばのあえもの",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "オクラとゆばの和えもの（冷凍）",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 244.00kcal　蛋白質 9.50g　脂質 11.30g　炭水化物 25.90g　食塩相当量 2.60g",
+      "photo": "photos/ed83ba945f10.jpg"
+     },
+     "夕食": {
+      "dishes": [
+       {
+        "name": "豚肉と野菜のレモン風炒め",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約10分）。",
+        "ingredients": [
+         {
+          "name": "豚肉と野菜のレモン風炒め煮（冷凍）",
+          "qty1_raw": "110ｇ",
+          "qty3_raw": "330ｇ",
+          "qty1_parsed": {
+           "value": 110.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "110ｇ"
+          }
+         }
+        ],
+        "allergens": []
+       },
+       {
+        "name": "大根ときのこのあっさり煮",
+        "method": "①凍ったまま袋ごと沸騰したお湯に入れ、加熱する（5人用約8～10分）。",
+        "ingredients": [
+         {
+          "name": "大根ときのこのあっさり煮（冷凍）",
+          "qty1_raw": "50ｇ",
+          "qty3_raw": "150ｇ",
+          "qty1_parsed": {
+           "value": 50.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "50ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦 乳成分"
+        ]
+       },
+       {
+        "name": "菜の花のごまあえ",
+        "method": "①流水解凍する。",
+        "ingredients": [
+         {
+          "name": "菜の花のごまあえ(冷凍)",
+          "qty1_raw": "30ｇ",
+          "qty3_raw": "90ｇ",
+          "qty1_parsed": {
+           "value": 30.0,
+           "unit": "ｇ",
+           "approx": false,
+           "raw": "30ｇ"
+          }
+         }
+        ],
+        "allergens": [
+         "小麦"
+        ]
+       }
+      ],
+      "nutrition": "エネルギー 193.00kcal　蛋白質 6.50g　脂質 12.30g　炭水化物 15.80g　食塩相当量 1.60g",
+      "photo": "photos/6bbba9638e91.jpg"
+     }
+    },
+    "day_total": "エネルギー 437kcal\n蛋白質 16.0g\n脂質 23.6g\n炭水化物 41.7g\n食塩相当量 4.2g"
    }
   }
  }

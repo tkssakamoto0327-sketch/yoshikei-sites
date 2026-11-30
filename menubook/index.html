@@ -131,11 +131,6 @@ const range=(p,a,b)=>Array.from({length:b-a+1},(_,i)=>`${p}${String(a+i).padStar
 const stToc=[['表紙',1],['一覧',2],['冷凍弁当',5],['Smiley',6],['Standard',10],['Balance',14],['CUT',18],['FUN',22],['Timely',26],['オリジナル',28],['特集',29],['コレdo!',30]];
 const lvToc=d=>[['表紙',1],['献立一覧',2],...d.map((x,i)=>[x,i+3])];
 const ALL_WEEKS=[
-  {id:'w1123',mon:'2026-11-23',label:'11/23号',deadline:'11/18(水) 17:00',menus:{
-    smile:{pages:range('st',1,32),toc:stToc},
-    more:{pages:range('mo',1,14),toc:[]},
-    lovyu:{pages:range('lv',1,8),toc:lvToc(['23日 月','24日 火','25日 水','26日 木','27日 金','28日 土'])},
-    toku:{flyers:[{name:'The国産',pages:range('tk',1,4)},{name:'うまいもん通信',pages:range('tk',5,8)}]}}},
   {id:'w1130',mon:'2026-11-30',label:'11/30号',deadline:'11/25(水) 17:00',menus:{
     smile:{pages:range('st',1,32),toc:stToc},
     more:{pages:range('mo',1,16),toc:[]},

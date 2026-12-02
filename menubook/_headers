@@ -18,3 +18,9 @@
 
 /xmas/index.html
   Cache-Control: no-cache
+
+/newyear/
+  Cache-Control: no-cache
+
+/newyear/index.html
+  Cache-Control: no-cache

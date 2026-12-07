@@ -19,18 +19,6 @@ window.KONDATE = {
     { key: 'chokantanplus', name: '超簡単プラス',           color: '#B8CCE4' }
   ],
   weeks: [
-    { start: '2026-11-30', files: {
-      tezukuri: 'pdf/2026-11-30_tezukuri.pdf',
-      kantan: 'pdf/2026-11-30_kantan.pdf',
-      chokantan: 'pdf/2026-11-30_chokantan.pdf',
-      volume: 'pdf/2026-11-30_volume.pdf',
-      chokantanplus: 'pdf/2026-11-30_chokantanplus.pdf' },
-      xlsx: {
-      tezukuri: 'xlsx/2026-11-30_tezukuri.xlsx',
-      kantan: 'xlsx/2026-11-30_kantan.xlsx',
-      chokantan: 'xlsx/2026-11-30_kantan.xlsx',
-      chokantanplus: 'xlsx/2026-11-30_kantan.xlsx',
-      volume: 'xlsx/2026-11-30_volume.xlsx' } },
     { start: '2026-12-07', files: {
       tezukuri: 'pdf/2026-12-07_tezukuri.pdf',
       kantan: 'pdf/2026-12-07_kantan.pdf',
@@ -78,6 +66,18 @@ window.KONDATE = {
       kantan: 'xlsx/2026-12-28_kantan.xlsx',
       chokantan: 'xlsx/2026-12-28_kantan.xlsx',
       chokantanplus: 'xlsx/2026-12-28_kantan.xlsx',
-      volume: 'xlsx/2026-12-28_volume.xlsx' } }
+      volume: 'xlsx/2026-12-28_volume.xlsx' } },
+    { start: '2027-01-04', files: {
+      tezukuri: 'pdf/2027-01-04_tezukuri.pdf',
+      kantan: 'pdf/2027-01-04_kantan.pdf',
+      chokantan: 'pdf/2027-01-04_chokantan.pdf',
+      volume: 'pdf/2027-01-04_volume.pdf',
+      chokantanplus: 'pdf/2027-01-04_chokantanplus.pdf' },
+      xlsx: {
+      tezukuri: 'xlsx/2027-01-04_tezukuri.xlsx',
+      kantan: 'xlsx/2027-01-04_kantan.xlsx',
+      chokantan: 'xlsx/2027-01-04_kantan.xlsx',
+      chokantanplus: 'xlsx/2027-01-04_kantan.xlsx',
+      volume: 'xlsx/2027-01-04_volume.xlsx' } }
   ]
 };

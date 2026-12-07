@@ -140,11 +140,16 @@ const ALL_WEEKS=[
     smile:{pages:range('st',1,32),toc:stToc},
     more:{pages:range('mo',1,16),toc:[]},
     lovyu:{pages:range('lv',1,8),toc:lvToc(['14日 月','15日 火','16日 水','17日 木','18日 金','19日 土'])},
-    toku:{flyers:[{name:'食彩健美',pages:range('tk',1,2)},{name:'健康とやすらぎ通信',pages:range('tk',3,4)}]}}}
+    toku:{flyers:[{name:'食彩健美',pages:range('tk',1,2)},{name:'健康とやすらぎ通信',pages:range('tk',3,4)}]}}},
+  /* 年末年始の合併号：12/21週と12/28週を1冊にまとめた号（特販チラシなし）。1/4(月)5:00 まで表示 */
+  {id:'w1221',mon:'2026-12-21',weeks:2,label:'12/21・28号',deadline:'12/16(水) 17:00',menus:{
+    smile:{pages:range('st',1,52),toc:[['表紙',1],['一覧 12/21週',2],['冷凍弁当',5],['Smiley',6],['Standard',10],['Balance',14],['CUT',18],['FUN',22],['Timely',26],['オリジナル',28],['コレdo!',29],['特集',32],['一覧 12/28週',34],['冷凍弁当 ',37],['Smiley ',38],['Standard ',40],['Balance ',42],['CUT ',44],['FUN ',46],['Timely ',48],['風邪特集',49],['オリジナル ',50],['コレdo! ',51]]},
+    more:{pages:range('mo',1,24),toc:[]},
+    lovyu:{pages:range('lv',1,16),toc:[['表紙',1],['献立一覧 21〜26日',2],['21日 月',3],['22日 火',4],['23日 水',5],['24日 木',6],['25日 金',7],['26日 土',8],['Quick dining',9],['献立一覧 28〜30日',11],['28日 月',12],['29日 火',13],['30日 水',14]]}}}
 ];
 /* 自動削除：その号の翌週の月曜 5:00（日本時間）を過ぎたら表示しない
    例）10/12号 → 2026-10-19(月) 05:00 に消える */
-const expireAt=w=>new Date(w.mon+'T05:00:00+09:00').getTime()+7*24*3600*1000;
+const expireAt=w=>new Date(w.mon+'T05:00:00+09:00').getTime()+(w.weeks||1)*7*24*3600*1000;   // 合併号は weeks:2（2週分表示）
 const WEEKS=ALL_WEEKS.filter(w=>Date.now()<expireAt(w));
 /* 期間限定カタログ：締切日（until）の翌日0:00（日本時間）まで、表示中のすべての号の「期間限定」タブに並べる
    追加するときはここに {name, from:'YYYY-MM-DD'(受付開始・省略可), until:'YYYY-MM-DD'(締切), pages} を足す（並びは締切が近い順）

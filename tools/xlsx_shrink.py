@@ -32,7 +32,11 @@ def main():
     emfs = {i.filename: i for i in zi.infolist() if i.filename.startswith('xl/media/') and i.filename.lower().endswith('.emf')}
     new = {}
     for fn in emfs:
-        im = emf_to_image(zi.read(fn))
+        try:
+            im = emf_to_image(zi.read(fn))
+        except ValueError:   # 写真でない図形だけのEMF（1KB前後）はそのまま残す
+            print(f'  {fn}: ビットマップなし（そのまま残す）')
+            continue
         b = io.BytesIO()
         im.save(b, 'JPEG', quality=88, optimize=True)
         new[fn] = (fn[:-4] + '.jpeg', b.getvalue())

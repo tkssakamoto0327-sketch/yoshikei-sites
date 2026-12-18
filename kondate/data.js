@@ -90,6 +90,18 @@ window.KONDATE = {
       kantan: 'xlsx/2027-01-18_kantan.xlsx',
       chokantan: 'xlsx/2027-01-18_kantan.xlsx',
       chokantanplus: 'xlsx/2027-01-18_kantan.xlsx',
-      volume: 'xlsx/2027-01-18_volume.xlsx' } }
+      volume: 'xlsx/2027-01-18_volume.xlsx' } },
+    { start: '2027-01-25', files: {
+      tezukuri: 'pdf/2027-01-25_tezukuri.pdf',
+      kantan: 'pdf/2027-01-25_kantan.pdf',
+      chokantan: 'pdf/2027-01-25_chokantan.pdf',
+      volume: 'pdf/2027-01-25_volume.pdf',
+      chokantanplus: 'pdf/2027-01-25_chokantanplus.pdf' },
+      xlsx: {
+      tezukuri: 'xlsx/2027-01-25_tezukuri.xlsx',
+      kantan: 'xlsx/2027-01-25_kantan.xlsx',
+      chokantan: 'xlsx/2027-01-25_kantan.xlsx',
+      chokantanplus: 'xlsx/2027-01-25_kantan.xlsx',
+      volume: 'xlsx/2027-01-25_volume.xlsx' } }
   ]
 };

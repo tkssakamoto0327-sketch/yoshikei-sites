@@ -157,7 +157,6 @@ const PREVIEW=false;   // 確認用プレビューでは受付開始前（from�
 // プレビューはファイル数の上限（512）があるため、受付終了した号は載せない（Cloudflare版には影響なし）
 if(PREVIEW){for(let i=WEEKS.length-1;i>=0;i--){if(WEEKS.length>1&&Date.now()>=new Date(WEEKS[i].mon+'T17:00:00+09:00').getTime()-5*864e5)WEEKS.splice(i,1)}}
 const PERIOD_TOKU=[
-  {name:'北と南の美味しんぼ便り',from:'2026-11-09',until:'2026-12-15',pages:range('sp/oishinbo2026/ob',1,8)},
   {name:'濱伊のおせち',until:'2026-12-23',pages:range('sp/hamai2027/hm',1,2)}
 ];
 (()=>{

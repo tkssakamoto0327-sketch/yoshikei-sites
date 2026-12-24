@@ -136,7 +136,7 @@ const ALL_WEEKS=[
     smile:{pages:range('st',1,52),toc:[['表紙',1],['一覧 12/21週',2],['冷凍弁当',5],['Smiley',6],['Standard',10],['Balance',14],['CUT',18],['FUN',22],['Timely',26],['オリジナル',28],['コレdo!',29],['特集',32],['一覧 12/28週',34],['冷凍弁当 ',37],['Smiley ',38],['Standard ',40],['Balance ',42],['CUT ',44],['FUN ',46],['Timely ',48],['風邪特集',49],['オリジナル ',50],['コレdo! ',51]]},
     more:{pages:range('mo',1,23),toc:[]},
     lovyu:{pages:range('lv',1,16),toc:[['表紙',1],['献立一覧 21〜26日',2],['21日 月',3],['22日 火',4],['23日 水',5],['24日 木',6],['25日 金',7],['26日 土',8],['Quick dining',9],['献立一覧 28〜30日',11],['28日 月',12],['29日 火',13],['30日 水',14]]}}},
-  {id:'w0104',mon:'2027-01-04',label:'1/4号',deadline:'12/23(水) 17:00',menus:{
+  {id:'w0104',mon:'2027-01-04',label:'1/4号',deadline:'12/23(水) 17:00',close:'2026-12-23',menus:{
     smile:{pages:range('st',1,32),toc:stToc},
     more:{pages:range('mo',1,16),toc:[]},
     lovyu:{pages:range('lv',1,8),toc:[['表紙',1],['献立一覧',2],['お休み',3],['5日 火',4],['6日 水',5],['7日 木',6],['8日 金',7],['9日 土',8]]}}},
@@ -218,8 +218,8 @@ function renderTop(){
   const nowMon=WEEKS.find(w=>w.id===NOW_ID).mon;
   $('weeks').innerHTML='';
   WEEKS.forEach((w,i)=>{const b=document.createElement('button');
-    // 注文締切（その号の月曜の5日前＝水曜 17:00）前なら受付中
-    const open=Date.now()<new Date(w.mon+'T17:00:00+09:00').getTime()-5*24*3600*1000;
+    // 注文締切（通常はその号の月曜の5日前＝水曜 17:00。close 指定があればその日の 17:00）前なら受付中
+    const open=Date.now()<(w.close?new Date(w.close+'T17:00:00+09:00').getTime():new Date(w.mon+'T17:00:00+09:00').getTime()-5*24*3600*1000);   // close は年末年始などで締切が通常（月曜の5日前）と違う号だけ指定
     b.innerHTML=`<b>${w.label}</b><small>${open?'受付中':'受付終了'}</small>`;
     b.setAttribute('aria-label',`${w.label} ${open?'受付中':'受付終了'}`);b.setAttribute('aria-pressed',i===weekIdx);
     if(open)b.className='open';
